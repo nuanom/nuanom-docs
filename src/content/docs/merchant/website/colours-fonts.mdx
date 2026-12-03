@@ -1,0 +1,60 @@
+---
+title: Change colours and fonts
+description: Set your theme's colours and fonts to match your brand, or ask the AI to pick ones that go together.
+sidebar:
+  order: 6
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_colours_fonts_1_settings from '~/assets/merchant/colours-fonts/1-settings.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Each theme has its own colours and fonts. They apply across your whole site.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+- Your brand colours, if you have them (a colour code like `#0F7B3F` works).
+</BeforeYouBegin>
+
+## Change them yourself
+
+<Steps>
+
+1. Go to <UiPath path="Business › Customize" /> (on the website, **Customize** in the menu). Pick the theme you're working on.
+
+2. Open the actions menu (the circle with three dots) and tap **Colours & fonts**.
+
+   <Screenshot src={shot_merchant_colours_fonts_1_settings} alt="Colours & fonts screen with the tip about asking the AI at the top, then the Background, Panels and Text colour settings, and Save at the top right" />
+
+3. Change the colours and fonts you want. Tap **Use default** next to a setting to go back to the theme's own.
+
+4. Tap **Save**.
+
+5. Tap **Publish** on **Customize**.
+
+</Steps>
+
+## Or ask the AI
+
+You don't need to set these yourself. Close **Colours & fonts** and type in **Ask for a change** under the preview, for example "Use our brand green and a modern font." The AI picks colours and fonts that go together. Then publish.
+
+<Aside type="note">
+The settings you see depend on the theme. Changes stay in your draft until you publish.
+</Aside>
+
+## What happens next
+
+Customers see your colours and fonts on your website and your shop's app once you publish.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Customize your website" href="/merchant/website/customize/" />
+	<LinkCard title="Add your logo" href="/merchant/shop/logo/" />
+</CardGrid>

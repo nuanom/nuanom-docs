@@ -1,0 +1,33 @@
+---
+// Where something is in an app, always written the same way:
+// <UiPath path="Business › Settings › Delivery Options" />
+// Each step is bold and they're joined with ›, as the reader taps them.
+interface Props {
+  path: string;
+}
+const steps = Astro.props.path
+  .split(/\s*[›>]\s*/)
+  .map((step) => step.trim())
+  .filter(Boolean);
+---
+
+<span class="ui-path">
+  {
+    steps.map((step, i) => (
+      <>
+        {i > 0 && <span class="ui-path-sep" aria-hidden="true">›</span>}
+        <strong>{step}</strong>
+      </>
+    ))
+  }
+</span>
+
+<style>
+  .ui-path {
+    white-space: normal;
+  }
+  .ui-path-sep {
+    margin: 0 0.3em;
+    color: var(--sl-color-gray-3);
+  }
+</style>

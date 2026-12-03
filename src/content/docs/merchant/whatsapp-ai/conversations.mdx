@@ -1,0 +1,83 @@
+---
+title: Handle WhatsApp conversations
+description: See what the WhatsApp AI is talking about with customers, reply yourself, and tell it how to continue when it needs your help.
+sidebar:
+  order: 3
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_conversations_1_tabs from '~/assets/merchant/conversations/1-tabs.webp';
+import shot_merchant_conversations_2_conversation from '~/assets/merchant/conversations/2-conversation.webp';
+import shot_merchant_conversations_3_resolve from '~/assets/merchant/conversations/3-resolve.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="basic" />
+
+The AI answers customers by itself. When it can't (a complaint, or something someone has to check), it pauses that chat and asks you. You tell it how to continue.
+
+<BeforeYouBegin>
+- A paid plan, and your WhatsApp number connected (see [Connect your WhatsApp number](/merchant/whatsapp-ai/connect/)).
+- In the POS app, devices with the **WhatsApp AI Manager** role can do this too.
+</BeforeYouBegin>
+
+## The three tabs
+
+Go to <UiPath path="Business › WhatsApp AI Assistant" /> (on merchant.nuanom.com, **WhatsApp AI** in the menu).
+
+| Tab | What's in it |
+| --- | --- |
+| **Unresolved** (AI PAUSED) | Chats the AI handed to you. It won't reply until you resolve them. The number shows how many are waiting. |
+| **Ongoing** (AI RESPONDING) | Chats the AI is handling. You don't need to do anything. The number shows how many. |
+| **Resolved** (DONE) | Finished chats. |
+
+The number on the **WhatsApp AI Assistant** row on the **Business** tab (and next to **WhatsApp AI** in the website menu) is how many chats are in **Unresolved**.
+
+<Screenshot src={shot_merchant_conversations_1_tabs} alt="WhatsApp AI screen with the red dot (WhatsApp disconnected) and the Unresolved, Ongoing and Resolved tabs circled; Unresolved has a count of 1 and shows Kwame Asante's conversation with its summary" />
+
+## Resolve a conversation
+
+When a chat needs you, you get a "Customer needs assistance" notification.
+
+<Steps>
+
+1. Tap **Unresolved**, then tap the conversation. At the top you see the customer's number, a summary of what they want, and any **Related Orders**. Below is the whole chat.
+
+   <Screenshot src={shot_merchant_conversations_2_conversation} alt="Unresolved conversation with Kwame Asante (0241234567): a summary about his beige handbag order 2026-50, Related Orders (1), the chat, and Resolve circled at the top right" />
+
+2. Tap **Resolve** at the top right.
+
+3. Under **Instructions**, tell the AI how to continue, for example "Tell him his beige handbag order stays as it is and a rider will bring it tomorrow." Tap **Submit**. (The instruction in the picture is just an example.)
+
+   <Screenshot src={shot_merchant_conversations_3_resolve} alt="Resolve Conversation screen with an example instruction under Instructions and the Submit button circled at the top right" />
+
+</Steps>
+
+You'll see "Conversation resolved". The chat moves to **Ongoing**, and the AI answers the customer using your instructions.
+
+## Reply yourself
+
+You can also write to the customer from the conversation, without opening WhatsApp: type in **Type a message...** and send. Tap **+** to send a photo. Tap the customer's number to call them or open the chat in WhatsApp.
+
+If your WhatsApp number isn't connected, the box shows **WhatsApp disconnected** and you can't send messages until you [connect it again](/merchant/whatsapp-ai/connect/).
+
+## What happens next
+
+- **Customer**: sees your reply, or the AI's reply based on your instructions, in WhatsApp from your shop's number.
+- **The AI**: Nuanom moves a chat to **Resolved** once it has gone quiet and the customer's needs are taken care of. A chat left in **Unresolved** for 24 hours is moved to **Resolved** too, so answer them quickly.
+- **POS**: devices with the **WhatsApp AI Manager** role get the same alerts and can resolve chats.
+
+<Aside type="tip">
+If the AI asks for help about the same thing again and again, add the answer to your products or shop info, so it knows next time.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="A WhatsApp AI order, start to finish" href="/together/whatsapp-order/" />
+	<LinkCard title="Find an order" href="/merchant/orders/find-orders/" />
+	<LinkCard title="Disconnect WhatsApp" href="/merchant/whatsapp-ai/disconnect/" />
+</CardGrid>

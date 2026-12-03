@@ -1,0 +1,64 @@
+---
+title: Understand fees
+description: What Nuanom charges on payments and withdrawals for each plan, and how to pass payment fees on to customers.
+sidebar:
+  order: 3
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Nuanom takes a small percentage of each payment customers make through Nuanom, and a flat charge when you withdraw.
+
+## Payment fees
+
+The fee depends on where the order was made and your plan. It comes off the payment before it reaches your balance.
+
+| Where the order was made | Free | Basic 3-Months, Pro and Pro+ |
+| --- | --- | --- |
+| Your website or shop app | 3.99% | 2.99% |
+| POS app or Merchant app (payment link) | 2.99% | 1.99% |
+| WhatsApp AI | Not on Free | 2.99% |
+
+For example, a GH₵ 100 order on your website on a paid plan: Nuanom takes GH₵ 2.99 and GH₵ 97.01 goes to your Pending balance.
+
+**PAID DIRECT orders have no fee.** The customer paid you directly, so the money never passes through Nuanom.
+
+## Withdrawal charges
+
+| Withdraw to | Charge |
+| --- | --- |
+| Mobile Money | GH₵ 2 |
+| Bank account | GH₵ 10 |
+
+The charge comes from your Available balance, on top of the amount you withdraw. See [Withdraw your money](/merchant/money/settlement/).
+
+## Pass payment fees on to customers
+
+You can add the payment fee to what the customer pays, so you get the full price.
+
+<Steps>
+
+1. Go to <UiPath path="Business › Settings › Charge Customer Commission" />.
+2. Turn on the switch. It shows **Enabled**.
+
+</Steps>
+
+With this on, a GH₵ 100 item costs the customer GH₵ 102.99, and you get GH₵ 100.
+
+<Aside type="caution">
+Nuanom doesn't recommend this: extra fees at checkout can put customers off. It's usually better to raise your prices slightly to cover the fee.
+</Aside>
+
+See all plan prices on [Plans and upgrading](/start/plans/) or [nuanom.com/pricing](https://nuanom.com/pricing).
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Check your balance" href="/merchant/money/balance/" />
+	<LinkCard title="Plans and upgrading" href="/start/plans/" />
+</CardGrid>

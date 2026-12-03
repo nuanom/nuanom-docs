@@ -1,0 +1,62 @@
+---
+title: Print labels and packing lists
+description: Print delivery labels, packing lists and product quantities for a batch, and buy label printers and stickers from Nuanom.
+sidebar:
+  order: 8
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_print_labels_1_files from '~/assets/merchant/print-labels/1-files.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Nuanom makes printable files for every batch of delivery orders, so you don't have to write any delivery details by hand.
+
+<BeforeYouBegin>
+- Any plan.
+- A batch of orders (see [Deliver orders](/merchant/orders/deliver-orders/)).
+- For labels: a thermal label printer and 4×6 in (100×150 mm) stickers. For lists: an A4 printer.
+</BeforeYouBegin>
+
+## The files
+
+| File | Paper | Use it to |
+| --- | --- | --- |
+| **Delivery Labels PDF** | 4×6 in or 100×150 mm thermal stickers | Stick on each package: sender, customer, order details and a QR code the rider scans. |
+| **Delivery Labels with Products PDF** | 4×6 in or 100×150 mm thermal stickers | The same, with the products listed on the label. |
+| **Packing Lists PDF** | A4 | Check what goes in each package. |
+| **Product Quantities PDF** | A4 | Pick everything for the batch in one go: how many of each product. |
+
+## Print them
+
+<Steps>
+
+1. Go to <UiPath path="Orders › Batches" /> and tap the batch. For a finished batch, tap **View Completed Batches** first.
+
+2. Tap the file you need. It opens as a PDF. If you see "Generating assets. Check again soon.", wait a moment and open the batch again.
+
+   <Screenshot src={shot_merchant_print_labels_1_files} alt="Batch 46 (1 order, PROCESSING) with its four PDF links, Delivery Labels PDF circled" />
+
+3. Print it from the PDF viewer (Share › Print on a phone), choosing your label printer and the 4×6 in size for labels.
+
+</Steps>
+
+<Aside type="tip">
+If you cancel an order in a batch that's still being packed, its files are made again without that order. Print them again before packing.
+</Aside>
+
+## Buy printers and stickers
+
+Nuanom sells delivery label printers, label rolls and more. Go to <UiPath path="Business › Buy Shop Supplies" /> in the app, or click **Buy Shop Supplies** in the menu on merchant.nuanom.com. It opens [hardware.nuanom.shop](https://hardware.nuanom.shop).
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Deliver orders" href="/merchant/orders/deliver-orders/" />
+	<LinkCard title="Pick up an order (Carrier app)" href="/carrier/pick-up-an-order/" />
+</CardGrid>

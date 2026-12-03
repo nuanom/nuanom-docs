@@ -1,0 +1,72 @@
+---
+title: Getting paid
+description: How a customer's payment reaches your shop's balance, when it moves from Pending to Available, and how you withdraw it to Mobile Money or your bank.
+sidebar:
+  order: 4
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_together_getting_paid_1_balances from '~/assets/together/getting-paid/1-balances.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+When customers pay online (on your website, your app, a payment link from POS or the WhatsApp AI), Nuanom collects the money for you. It goes to your shop's balance, and you withdraw it when you like.
+
+{/* diagram: money flow — customer pays (Mobile Money / card) → Nuanom fee taken → PENDING balance → daily settlement each morning (payments over a day old) → AVAILABLE balance → Withdraw → Mobile Money (GH₵ 2 fee) or bank (GH₵ 10 fee) */}
+
+<Steps>
+
+1. **The customer pays.**
+   Yaw pays GH₵ 500 for an order with Mobile Money or a card. Payment always comes before delivery.
+
+2. **Nuanom takes its fee.**
+   The fee depends on where the order came from and your plan. On Pro, a website or app order is charged 2.99%, so GH₵ 485.05 goes to your balance. See [Plans and upgrading](/start/plans/) for every rate. To pass the fee on to customers instead, turn on <UiPath path="Business › Settings › Charge Customer Commission" />.
+
+3. **The money is Pending.**
+   It shows under **PENDING** in <UiPath path="Business › Account" />: money from orders that moves to Available when it settles.
+   [Your balance](/merchant/money/balance/)
+
+   <Screenshot src={shot_together_getting_paid_1_balances} alt="Merchant app Account screen with the AVAILABLE balance (GHS 2,450.00), the PENDING balance (GHS 380.00) circled (1), Withdraw at the top right, and the list of credits and debits" />
+
+4. **It settles into Available.**
+   Every morning, payments more than a day old move from **PENDING** to **AVAILABLE**. You get a "Revenue settlement" notification with the amount.
+
+5. **You withdraw.**
+   Tap **Withdraw**, then **To Mobile Money** or **To Bank**. Enter the details and amount, check them on **Confirm Withdrawal**, and type the passcode we send you.
+   [Withdraw your money](/merchant/money/settlement/)
+
+6. **The money arrives.**
+   You see "Withdrawal successful", and get a notification when the transfer completes. It can take a few minutes. If it fails, you get a "Withdrawal failed" notification and the money goes back to **AVAILABLE**.
+
+</Steps>
+
+## Fees for withdrawals
+
+- **To Mobile Money:** GH₵ 2 per withdrawal.
+- **To a bank:** GH₵ 10 per withdrawal.
+
+The fee comes from your Available balance, so leave enough for it. For example, to send GH₵ 1,000 to Mobile Money you need at least GH₵ 1,002 available.
+
+<Aside type="note">
+**PAID DIRECT** orders (cash, or Mobile Money paid straight to you) never reach your Nuanom balance. You already have that money. Track it with POS reconciliation: see [A walk-in sale at the counter](/together/counter-sale/).
+</Aside>
+
+<Aside type="caution">
+On the Free plan, withdrawals need approval first. Send your business registration details to support@nuanom.com.
+</Aside>
+
+## When a customer gets a refund
+
+If you cancel a paid order, the customer gets a full refund of what they paid, taken from your balance.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Withdraw your money" href="/merchant/money/settlement/" />
+	<LinkCard title="Your balance" href="/merchant/money/balance/" />
+	<LinkCard title="Troubleshooting" href="/help/troubleshooting/" />
+</CardGrid>

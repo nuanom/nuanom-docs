@@ -1,0 +1,80 @@
+---
+title: Cancel an order
+description: Cancel an order you can't fulfil, or cancel and recreate one with a mistake; paid orders are refunded to the customer from your balance.
+sidebar:
+  order: 5
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_cancel_an_order_1_cancel_button from '~/assets/merchant/cancel-an-order/1-cancel-button.webp';
+import shot_merchant_cancel_an_order_2_confirm from '~/assets/merchant/cancel-an-order/2-confirm.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Cancel an order when you can't fulfil it, or when the customer asks. If the customer paid with the payment link, Nuanom refunds everything they paid.
+
+<BeforeYouBegin>
+- Any plan.
+- The order must be less than 60 days old.
+- In the POS app, a device can cancel the orders it made until they're finished. Only devices with the **Orders Manager** role can cancel other orders, or COMPLETED and DELIVERED ones.
+</BeforeYouBegin>
+
+## Cancel an order
+
+<Steps>
+
+1. Open the order. If it's not in one of the **Orders** sections (for example, it's in a batch or already delivered), find it by the customer's mobile number or the order number. See [Find an order](/merchant/orders/find-orders/).
+
+2. Scroll down and tap **Cancel**.
+
+   <Screenshot src={shot_merchant_cancel_an_order_1_cancel_button} alt="Bottom of a COMPLETED order page, total GHS 600, PAID, with the red Cancel button circled under View Receipt and Confirm Delivery" />
+
+3. Read the message and tap **Cancel Order**. For a paid order it says "The customer gets a full refund of everything they paid, taken from your balance."
+
+   <Screenshot src={shot_merchant_cancel_an_order_2_confirm} alt="The Are you sure? dialog saying the customer gets a full refund taken from your balance, with the Cancel Order button circled" />
+
+</Steps>
+
+The order becomes CANCELED. Its products go back into stock.
+
+## Cancel and fix a mistake
+
+For an order that's UNPAID, NEEDS-APPROVAL or PREPARING (in-store), you can cancel it and start again with the same details:
+
+<Steps>
+
+1. Open the order and tap **Cancel & Recreate**.
+2. Tap **Cancel & Recreate** again to confirm. The order is canceled, and **Create Order** opens with its products, delivery, discount and customer filled in.
+3. Fix what was wrong, then create the order (see [Create an order](/merchant/orders/create-an-order/)).
+
+</Steps>
+
+## Refunds
+
+- **Paid with the payment link**: when you cancel, the customer gets back everything they paid, to the Mobile Money number or card they paid with. The order shows **REFUNDED** and **Refunded to** with their details. The money comes out of your Pending balance.
+- **PAID DIRECT**: Nuanom didn't take the payment, so it can't refund it. Give the money back yourself.
+- **The customer cancels**: customers can cancel their own order until it's in a batch (PROCESSING). Their refund is what they paid, minus Nuanom's fees.
+
+<Aside type="caution">
+If your Pending balance is less than the order's total (for example, after the morning settlement moved it to Available), you'll see "Business DOES NOT have enough funds. Order cannot be canceled." Contact [Nuanom support](https://nuanom.com/support).
+</Aside>
+
+## What happens next
+
+- **Customer**: gets a text (or email) and an app notification that the order was canceled, and that a refund was issued if they paid.
+- **POS**: the device that made the order is notified. The order no longer counts towards its reconciliation.
+- **Batches**: if the order was in a batch being packed, the batch's labels and packing lists are made again without it.
+- **You**: get an "Order canceled" notification when a customer or a POS cancels.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Find an order" href="/merchant/orders/find-orders/" />
+	<LinkCard title="Check your balance" href="/merchant/money/balance/" />
+	<LinkCard title="Understand order statuses" href="/merchant/orders/order-statuses/" />
+</CardGrid>

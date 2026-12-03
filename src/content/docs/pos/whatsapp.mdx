@@ -1,0 +1,75 @@
+---
+title: Reply on WhatsApp
+description: Answer the customers the shop's WhatsApp AI has handed over to you, and tell the AI how to carry on.
+sidebar:
+  order: 4
+---
+
+import { Steps, Tabs, TabItem, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_pos_whatsapp_1_unresolved from '~/assets/pos/whatsapp/1-unresolved.webp';
+import shot_pos_whatsapp_2_reply from '~/assets/pos/whatsapp/2-reply.webp';
+import shot_pos_whatsapp_3_resolve from '~/assets/pos/whatsapp/3-resolve.webp';
+
+<AppBadge app="pos" /> <PlanBadge from="basic" />
+
+WhatsApp AI answers the shop's customers on WhatsApp and takes their orders. When it needs a person, it pauses and the conversation waits for you. You can reply from POS.
+
+<BeforeYouBegin>
+- Your device needs the **WhatsApp AI Manager** role. Without it there's no **WhatsApp** tab: ask the owner.
+- The shop needs a paid plan with its WhatsApp number connected. Only the owner can connect or disconnect it, in the Merchant app.
+</BeforeYouBegin>
+
+## Reply to a customer
+
+<Steps>
+
+1. Open WhatsApp AI.
+
+   <Tabs syncKey="device">
+   <TabItem label="Phone app">
+   Tap the **WhatsApp** tab. The number on it is how many conversations are waiting for you.
+   </TabItem>
+   <TabItem label="Computer">
+   Click **WhatsApp AI** in the menu. The number next to it is how many conversations are waiting for you.
+   </TabItem>
+   </Tabs>
+
+2. Pick a section:
+   - **Unresolved** (AI PAUSED): waiting for a person. Start here.
+   - **Ongoing** (AI RESPONDING): the AI is still answering.
+   - **Resolved** (DONE): finished.
+
+   <Screenshot src={shot_pos_whatsapp_1_unresolved} alt="POS WhatsApp AI screen with the Unresolved (AI PAUSED), Ongoing (AI RESPONDING) and Resolved (DONE) sections, nothing waiting yet, and the WhatsApp tab circled (1)" />
+
+3. Tap a conversation to read it. At the top you see the customer, a summary of the conversation so far and any **Related Orders**.
+4. Type in **Type a message...** and tap send. To send a photo, tap **+** first.
+
+   <Screenshot src={shot_pos_whatsapp_2_reply} alt="An Unresolved conversation with Kwame Asante (0241234567) about a beige handbag order, with the message box showing WhatsApp disconnected and the send button circled (2)" />
+
+5. When you're done, tap **Resolve** at the top. In **Instructions**, tell the AI how to carry on, for example "Offer a free exchange. The customer can bring the bag to the Accra shop." Tap **Submit**.
+
+   <Screenshot src={shot_pos_whatsapp_3_resolve} alt="Resolve Conversation sheet with an example instruction typed in Instructions ('Offer a free exchange; … bring it to the Accra shop.') and Submit circled (3)" />
+
+</Steps>
+
+## What happens next
+
+- You see **Conversation resolved**. The conversation leaves **Unresolved** and the number on the tab goes down.
+- The AI takes over the conversation again and follows your instructions.
+- The owner sees the same conversations and replies in the Merchant app.
+
+<Aside type="tip">
+If the message box says **WhatsApp disconnected** (as in the pictures above), the shop's number isn't connected and you can't send messages. Tell the owner.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="WhatsApp AI conversations (for owners)" href="/merchant/whatsapp-ai/conversations/" />
+	<LinkCard title="Take an order" href="/pos/take-an-order/" />
+	<LinkCard title="Troubleshooting" href="/help/troubleshooting/" />
+</CardGrid>

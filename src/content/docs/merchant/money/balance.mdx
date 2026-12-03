@@ -1,0 +1,61 @@
+---
+title: Check your balance
+description: See how much money you can withdraw (Available), how much is still settling (Pending), and every transaction behind them.
+sidebar:
+  order: 1
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_balance_1_account from '~/assets/merchant/balance/1-account.webp';
+import shot_merchant_balance_2_transactions from '~/assets/merchant/balance/2-transactions.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+When customers pay with a payment link, on your website or app, or through the WhatsApp AI, the money goes into your Nuanom account. You have two balances:
+
+- **AVAILABLE**: money you can withdraw now.
+- **PENDING**: money from orders that hasn't settled yet. It moves to Available when it settles (see [Withdraw your money](/merchant/money/settlement/)).
+
+PAID DIRECT orders aren't in your balance: you already have that money.
+
+<BeforeYouBegin>
+- You need to be the shop owner. POS devices can't see the account.
+</BeforeYouBegin>
+
+<Steps>
+
+1. Go to <UiPath path="Business › Account" />. On merchant.nuanom.com, click **Account** in the menu.
+
+2. You see the **AVAILABLE** and **PENDING** cards side by side, for example GHS 2,450.00 and GHS 380.00. The list under them shows Available's transactions.
+
+   <Screenshot src={shot_merchant_balance_1_account} alt="Account screen with the AVAILABLE GHS 2,450.00 (selected) and PENDING GHS 380.00 cards circled, and Available's transactions below: withdrawal charges, a Mobile Money withdrawal and credits" />
+
+3. Tap **PENDING** to see its transactions instead. Tap **AVAILABLE** to go back.
+
+</Steps>
+
+## Read a transaction
+
+Each transaction shows its date and time (for example Nov 11, 2026 · 3:29 PM), **CREDIT** (money in, green) or **DEBIT** (money out, red), the amount, and what it was, for example:
+
+- Pending: "Earnings for order …" for an order's payment coming in, or a refund going out.
+- Available: "GHS 436.54 credited to your account." when Pending settles, a "Mobile money withdrawal to …", and its "Mobile money withdrawal charge".
+
+<Screenshot src={shot_merchant_balance_2_transactions} alt="PENDING selected, with its first transaction circled: a green CREDIT of GHS 116.41, Earnings for order, on Nov 11, 2026 · 3:29 PM" />
+
+<Aside type="note">
+When you cancel a paid order, the customer's refund comes out of your Pending balance. See [Cancel an order](/merchant/orders/cancel-an-order/).
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Withdraw your money" href="/merchant/money/settlement/" />
+	<LinkCard title="Understand fees" href="/merchant/money/fees/" />
+	<LinkCard title="Getting paid, start to finish" href="/together/getting-paid/" />
+</CardGrid>

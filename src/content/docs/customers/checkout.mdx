@@ -1,0 +1,95 @@
+---
+title: Check out and pay
+description: Choose how you get your order, enter who receives it, and pay with Mobile Money or a card through Paystack.
+sidebar:
+  order: 2
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import PlanBadge from '~/components/PlanBadge.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_customers_checkout_1_cart from '~/assets/customers/checkout/1-cart.webp';
+import shot_customers_checkout_2_delivery_options from '~/assets/customers/checkout/2-delivery-options.webp';
+
+**For shop owners:** this is how customers check out on your website and apps, and what they pay.
+
+<PlanBadge from="free" />
+
+## Check your cart
+
+<Steps>
+
+1. Tap the cart icon at the top of the page (in the shop's own app, the **Cart** tab).
+2. Check your products and how many of each. Tap **×** next to a product to remove it, or **Empty Cart** to start again.
+
+   <Screenshot src={shot_customers_checkout_1_cart} alt="Gadgets Shop cart with one DELBEST Q20 Jump Starter Kit (Color Black, GHS 700), Empty Cart, and the Quote card (Sub Total GHS 700, Transaction Fees GHS 0, Order Total GHS 700)" />
+
+</Steps>
+
+Under **Not included in your order** you'll see products you can't order now, with the reason, for example **Sold out** or **Only available in store**.
+
+## Choose a delivery option
+
+<Steps>
+
+1. Tap **1. Delivery Options**.
+2. In **Select Delivery Option**, choose one of the shop's options, for example **Accra** (GH₵ 0: you pay the rider when they call) or **Outside Greater Accra Region** (GH₵ 85, sent by bus).
+3. Under **Delivery Information**, write where to deliver, for example **East Legon, near the A&C Mall**.
+4. Tap **Done**.
+
+   <Screenshot src={shot_customers_checkout_2_delivery_options} alt="Select Delivery Option with Accra (GHS 0) selected over Outside Greater Accra Region (GHS 85), Delivery Information 'East Legon, near the A&C Mall', and Done circled (2)" />
+
+</Steps>
+
+The **Quote** card now shows your **Delivery** and the **Order Total**. Some shops charge less for delivery on bigger orders. You'll then see a line like **Free delivery on orders from GH₵ 500: add GH₵ 80 more**.
+
+If the shop passes its fees on to customers, you'll also see **Transaction Fees**.
+
+## Enter who receives it
+
+<Steps>
+
+1. Tap **2. Checkout**. If you're not logged in, log in with your mobile number or email and the passcode you receive.
+2. Enter the **Recipient's Name (required)** and **Recipient's Mobile (required)**, for example **Ama Mensah**, **+233241234567**. This is the person the rider calls.
+3. Add any **Instructions** for the shop or rider (optional).
+4. Tap **Create Order**.
+
+   {/* screenshot: customers/checkout/3-recipient | phone | Checkout: Recipient page with name, mobile and instructions filled in and Create Order highlighted */}
+
+</Steps>
+
+## Pay
+
+<Steps>
+
+1. You'll see **Order drafted! Make payment**. Tap **Pay for order**.
+2. On your order, tap **Pay Now**.
+
+   {/* screenshot: customers/checkout/4-pay-now | phone | order page with status DRAFT, "Draft order created / Make payment" message, NOT PAID and the Pay Now button highlighted */}
+
+3. Paystack's secure payment page opens. Pay with Mobile Money or a card, and approve the payment on your phone if asked.
+4. Paystack brings you back to your order. It now shows **PAID**.
+
+</Steps>
+
+<Aside type="caution">
+Your order isn't confirmed until you pay. Until then it shows **NOT PAID**. You can come back to it any time from **Orders** and tap **Pay Now**.
+</Aside>
+
+<Aside type="note">
+- If the shop has a minimum order, you'll see a message like **Minimum order amount is GHS 100** or **Minimum order quantity is 5 items** when you tap **Create Order**. Add more to your cart.
+- Preorder products and products in stock can't be in the same order.
+</Aside>
+
+## What happens next
+
+You get a text message (or an email, if you logged in with email) saying **Thanks for ordering from** the shop, with a link to your order. The shop owner gets a **New order** notification in the Merchant app and starts packing it.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Track an order and get a receipt" href="/customers/track-an-order/" />
+	<LinkCard title="Set delivery options" href="/merchant/shop/delivery-options/" />
+	<LinkCard title="Set a minimum order" href="/merchant/shop/minimum-order/" />
+	<LinkCard title="An online order, start to finish" href="/together/online-order/" />
+</CardGrid>

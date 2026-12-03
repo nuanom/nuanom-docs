@@ -1,0 +1,124 @@
+---
+title: Deliver orders
+description: Pack paid delivery orders in batches, print their delivery labels and packing lists, confirm packaging so customers get receipts, and hand them to a rider.
+sidebar:
+  order: 2
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_deliver_orders_1_to_deliver from '~/assets/merchant/deliver-orders/1-to-deliver.webp';
+import shot_merchant_deliver_orders_2_batches from '~/assets/merchant/deliver-orders/2-batches.webp';
+import shot_merchant_deliver_orders_4_batch_files from '~/assets/merchant/deliver-orders/4-batch-files.webp';
+import shot_merchant_deliver_orders_5_confirm_packaging from '~/assets/merchant/deliver-orders/5-confirm-packaging.webp';
+import shot_merchant_deliver_orders_3_create_batch from '~/assets/merchant/deliver-orders/3-create-batch.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Paid orders with delivery wait in <UiPath path="Orders › To Deliver" />. You pack them, mark them packed, and a rider takes them to the customer.
+
+The easiest way is a **batch**: a group of up to 100 orders you pack together. Nuanom makes the delivery labels and packing lists for the whole batch at once.
+
+<BeforeYouBegin>
+- Any plan.
+- In the POS app, only devices with the **Orders Manager** role can create and complete batches.
+- To print labels, a thermal label printer with 4×6 in (100×150 mm) stickers. See [Print labels and packing lists](/merchant/orders/print-labels/).
+</BeforeYouBegin>
+
+## 1. See what's waiting
+
+Go to <UiPath path="Orders › To Deliver" />. You see every paid delivery order (NEW) and preorder (PREORDER). The number on the section says how many.
+
+<Screenshot src={shot_merchant_deliver_orders_1_to_deliver} alt="Orders with the To Deliver (NEW/PREORDER) section circled, its count 1, and one NEW order: Ama Mensah, GHS 700, PAID DIRECT, Accra, East Legon, near the A&C Mall" />
+
+## 2. Create a batch
+
+<Steps>
+
+1. Go to <UiPath path="Orders › Batches" /> and tap **Create Batch**. For preorders, tap **Create Preorder Batch** instead.
+
+   <Screenshot src={shot_merchant_deliver_orders_2_batches} alt="Batches section with the Create Batch button circled above Create Preorder Batch and View Completed Batches, and batches # 45 (7 orders) and # 46 (1 order), both PROCESSING" />
+
+2. Read what will happen, then tap **Create** at the top right, and **Create** again to confirm.
+
+   Up to 100 NEW orders (oldest first) go into the batch and become PROCESSING. They leave **To Deliver**.
+
+   <Screenshot src={shot_merchant_deliver_orders_3_create_batch} alt="The Create Batch screen explaining up to 100 orders, PROCESSING, labels and packing lists, with Create at the top right circled" />
+
+3. Tap the new batch in the list, for example **# 46**, to open it.
+
+</Steps>
+
+<Aside type="caution">
+Once an order is in a batch, the customer can't cancel it any more. You still can (see [Cancel an order](/merchant/orders/cancel-an-order/)).
+</Aside>
+
+## 3. Print labels and pack
+
+The batch page shows the date, how many orders, and links to its files. While they're being made you'll see "Generating assets. Check again soon."
+
+<Steps>
+
+1. Tap a file to open it, then print or share it:
+   - **Delivery Labels PDF (4x6in or 100x150mm thermal stickers)**: one label per order, with the sender, the customer, the order details and a QR code for the rider.
+   - **Delivery Labels with Products PDF**: the same labels, with the products listed.
+   - **Packing Lists PDF (A4 papers)**: what goes in each package.
+   - **Product Quantities PDF (A4 papers)**: how many of each product to pick for the whole batch.
+
+   <Screenshot src={shot_merchant_deliver_orders_4_batch_files} alt="Batch 46: its date, 1 order, the PROCESSING label, and the four PDF links with Delivery Labels PDF circled, then Confirm Packaging Completed, Remove Batch and the batch's order" />
+
+2. Pick the products, pack each order and stick its label on the package.
+
+</Steps>
+
+## 4. Confirm packaging
+
+<Steps>
+
+1. When every package in the batch is ready, open the batch and tap **Confirm Packaging Completed**.
+
+2. Tap **Confirm**. The orders become COMPLETED and each customer is sent a receipt.
+
+   <Screenshot src={shot_merchant_deliver_orders_5_confirm_packaging} alt="Batch 46 with the Confirm Packaging Completed dialog, Customers will be sent receipts., and its Confirm button circled" />
+
+</Steps>
+
+The batch moves to **View Completed Batches**, at the top of **Batches**.
+
+## 5. Hand the packages to a rider
+
+Your rider opens the Carrier app and scans the QR code on each label, then confirms pickup. The order becomes PICKED and shows in <UiPath path="Orders › Delivering" />, with the rider's name and number on the order. When they hand it over, they confirm delivery and it becomes DELIVERED.
+
+If you deliver it yourself, open the order and tap **Confirm Delivery**, then **Yes, Delivered**.
+
+## Do one order without a batch
+
+Open an order in **To Deliver** and tap **Confirm Packaging Completed**, then **Yes, Completed**. It becomes COMPLETED and the customer gets a receipt. Use this for a single urgent order. Batches don't make labels for orders done this way.
+
+## Take orders back out of a batch
+
+Open the batch and tap **Remove Batch**, then **Remove**. Its orders go back to **To Deliver** as NEW (or PREORDER), and the batch is canceled. To take out just one order, cancel it: its batch files are made again without it.
+
+## What happens next
+
+- **Customer**: gets a receipt by text or email when you confirm packaging, and another message when the order is delivered.
+- **Rider**: sees the order in the Carrier app after scanning its label. See [Pick up an order](/carrier/pick-up-an-order/) and [Deliver an order](/carrier/deliver-an-order/).
+- **POS**: staff with the **Orders Manager** role see the same batches and can complete them.
+- **You**: get a notification when the batch is completed, when a rider picks up an order, and when it's delivered.
+
+## Watch
+
+<iframe width="100%" style="aspect-ratio: 16/9;" src="https://www.youtube.com/embed/PR1IrD-qcA0" title="Managing orders" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Print labels and packing lists" href="/merchant/orders/print-labels/" />
+	<LinkCard title="An online order, start to finish" href="/together/online-order/" />
+	<LinkCard title="Understand order statuses" href="/merchant/orders/order-statuses/" />
+	<LinkCard title="Pick up an order (Carrier app)" href="/carrier/pick-up-an-order/" />
+</CardGrid>

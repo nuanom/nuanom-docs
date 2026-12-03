@@ -1,0 +1,66 @@
+---
+title: Find products
+description: Search your products by name, SKU or barcode, or filter and sort the list, to find a product quickly.
+sidebar:
+  order: 5
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_find_products_1_search from '~/assets/merchant/find-products/1-search.webp';
+import shot_merchant_find_products_2_filters from '~/assets/merchant/find-products/2-filters.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Search, scan or filter to find a product among all of yours.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+- To scan: a barcode or SKU QR code on the product, and a camera.
+</BeforeYouBegin>
+
+## Search or scan
+
+<Steps>
+
+1. Go to **Products** and tap the magnifying glass at the top right.
+
+2. Type in **Search products...**, for example **speaker**, then tap **Search**.
+
+   <Screenshot src={shot_merchant_find_products_1_search} alt="Search Products screen with speaker typed, the QR code scan icon next to the box, and two results: a Mini Visible Bluetooth Speaker at GHS 300 and the Lenovo K3 Portable Speaker, OUT OF STOCK" />
+
+3. Or tap the QR code icon next to the box and point the camera at a barcode or SKU QR code. The search starts by itself.
+
+</Steps>
+
+If nothing matches, you'll see "No products match" and what you searched for.
+
+<Aside type="tip">
+Print SKU QR codes from a product's price row: tap **View QR Code PDF**. Stick them on your shelves or items, then scan to find the product.
+</Aside>
+
+## Filter and sort
+
+<Steps>
+
+1. On **Products**, tap the **All** filter at the top left to see one department or category.
+
+2. Tap **Filters** above the list. Tick **Out of stock only** to see what to restock, or pick an order: **Newest first**, **Oldest first**, **Name (A-Z)** or **Name (Z-A)**.
+
+   <Screenshot src={shot_merchant_find_products_2_filters} alt="Filters screen with Out of stock only unticked, Newest first selected under Sort, Clear all filters, and Apply at the top right" />
+
+3. Tap **Apply**.
+
+</Steps>
+
+The number of products shows next to **Filters**.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Edit or delete a product" href="/merchant/products/edit-or-delete/" />
+	<LinkCard title="Organize products into departments and categories" href="/merchant/products/departments-categories/" />
+</CardGrid>

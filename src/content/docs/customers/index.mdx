@@ -1,0 +1,67 @@
+---
+title: What your customers see
+description: How customers shop with you on your shop website and, on Pro+, your own apps, so you can help them and send them the right page.
+sidebar:
+  order: 0
+---
+
+import { Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import PlanBadge from '~/components/PlanBadge.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_customers_index_1_website_home from '~/assets/customers/index/1-website-home.webp';
+import shot_customers_index_2_app_tabs from '~/assets/customers/index/2-app-tabs.webp';
+
+**For shop owners:** these pages show what your customers see. Send one to a customer who needs help.
+
+Every Nuanom shop has a shop website. On Pro+, the shop can also have its own apps for iPhone and Android. Customers browse, add to their cart, pay and track their orders in the same way on both.
+
+## The shop website
+
+The shop website is at your shop's own address, for example **gadgets.nuanom.shop**, or at your own domain, for example **www.gadgetsshop.com**.
+
+- Customers don't need an app or a Nuanom account. They log in with their mobile number (or email) when they check out.
+- The shop's colours, fonts and theme are set by the shop. So headers and the home page can look different from shop to shop.
+
+<Screenshot src={shot_customers_index_1_website_home} alt="Gadgets Shop website home page on a phone, with the logo and the WhatsApp, search, cart and menu icons in the header, a banner and Shop the collections" />
+
+## The shop's own apps <PlanBadge from="proplus" />
+
+On Pro+, the shop can have its own app on the App Store and Google Play, with the shop's name and logo. If the shop has apps, the website menu shows **Download App**.
+
+The apps have three tabs: **Home**, **Cart** and **Account**.
+
+<Screenshot src={shot_customers_index_2_app_tabs} alt="Gadgets Shop's own app on iPhone on the Home tab, with the Home, Cart and Account tabs circled (2)" />
+
+## What's the same, and what's different
+
+| | Website | Shop's own apps |
+|---|---|---|
+| Browse, search and product pages | Yes | Yes |
+| Cart, delivery options and checkout | Yes | Yes |
+| Pay with Paystack | Yes | Yes |
+| Orders, receipts and reviews | Yes | Yes |
+| Text messages (SMS) or emails about orders | Yes | Yes |
+| Notifications on the phone | No | Yes |
+
+## Logging in
+
+Customers log in with a passcode, not a password.
+
+1. Choose **Mobile** or **Email**, enter it, then tap **Send Passcode**.
+2. Enter the passcode. If it doesn't come, look under **Didn't get it?** and tap **Send on WhatsApp** or **Call me**.
+
+Messages about orders go to this mobile number or email.
+
+<Aside type="tip">
+If your shop is closed, customers see your closed message (or **Shop is closed**) instead of your products. They can't order online until you open it again.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Browse and search a shop" href="/customers/shop-and-search/" />
+	<LinkCard title="Check out and pay" href="/customers/checkout/" />
+	<LinkCard title="Share your shop and products" href="/merchant/website/share-links/" />
+	<LinkCard title="Your own mobile apps" href="/merchant/website/your-own-apps/" />
+	<LinkCard title="Use your own domain" href="/merchant/website/custom-domain/" />
+</CardGrid>

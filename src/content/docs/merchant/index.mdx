@@ -1,0 +1,84 @@
+---
+title: Get the Merchant app
+description: Download the Nuanom Merchant app on your phone, or use merchant.nuanom.com on a computer, to run your shop.
+sidebar:
+  order: 0
+---
+
+import { Steps, Tabs, TabItem, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_get_the_app_2_website_menu from '~/assets/merchant/get-the-app/2-website-menu.webp';
+import shot_merchant_get_the_app_3_business_tab from '~/assets/merchant/get-the-app/3-business-tab.webp';
+import shot_merchant_get_the_app_1_log_in from '~/assets/merchant/get-the-app/1-log-in.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+The Merchant app is where you run your shop: your products, orders, money, website, shop app and team. It is called **Nuanom** in the app stores.
+
+<BeforeYouBegin>
+- A phone (Android or iPhone), or a computer with a web browser.
+- The mobile number you will sign in with. Nuanom sends a passcode to it.
+</BeforeYouBegin>
+
+## Get the app
+
+<Tabs syncKey="device">
+<TabItem label="Phone app">
+<Steps>
+
+1. Download the app:
+   - **Android**: [Nuanom on Google Play](https://play.google.com/store/apps/details?id=com.nuanom.apps.merchant)
+   - **iPhone**: [Nuanom on the App Store](https://apps.apple.com/gh/app/nuanom/id6470391999)
+
+2. Open the app and sign in with your mobile number and the passcode Nuanom sends you.
+
+   <Screenshot src={shot_merchant_get_the_app_1_log_in} alt="Log in screen with GH (+233) and a mobile number filled in, and the Send Passcode button circled" />
+
+3. Create your business, or pick it if you already have one. See [Create a business](/merchant/shop/create-a-business/).
+
+</Steps>
+</TabItem>
+<TabItem label="Computer">
+<Steps>
+
+1. Go to [merchant.nuanom.com](https://merchant.nuanom.com).
+
+2. Sign in with your mobile number and the passcode Nuanom sends you.
+
+3. Pick your business. The menu on the left has the same screens as the app: **Orders**, **Products**, **WhatsApp AI**, **Reports**, **Account**, **POS**, **Customize** and **Settings**.
+
+   <Screenshot src={shot_merchant_get_the_app_2_website_menu} alt="merchant.nuanom.com signed in to Gadgets Shop, with the menu on the left (Orders, Products, WhatsApp AI, Reports, Account, POS, Customize, Settings) circled" device="computer" />
+
+</Steps>
+</TabItem>
+</Tabs>
+
+<Aside type="note">
+You create a new business in the phone app. After that you can run it from the phone app or from merchant.nuanom.com.
+</Aside>
+
+## What's in the app
+
+The app has four tabs at the bottom:
+
+- **Orders**: new orders, orders to deliver, and order history.
+- **Products**: everything you sell.
+- **Notifications**: new orders, deliveries and messages.
+- **Business**: your website links, open or close your shop, **Getting Started**, **WhatsApp AI Assistant**, **Reports**, **Account**, **POS**, **Customize** and **Settings**.
+
+<Screenshot src={shot_merchant_get_the_app_3_business_tab} alt="Business tab of Gadgets Shop: the OPEN pill, the links and website links, Switch Business, who is online now, then Getting Started, WhatsApp AI Assistant and Reports, with the Orders, Products, Notifications and Business tabs at the bottom" />
+
+## Plans
+
+Every business starts on the Free plan. The plans are Free, Basic 3-Months, Pro and Pro+. To see what each plan includes, or to upgrade, go to **Business › Settings** and tap **Upgrade**. See [Plans and upgrading](/start/plans/).
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Create a business" href="/merchant/shop/create-a-business/" />
+	<LinkCard title="Set up your shop" href="/start/set-up-your-shop/" />
+	<LinkCard title="Add a product" href="/merchant/products/add-a-product/" />
+</CardGrid>

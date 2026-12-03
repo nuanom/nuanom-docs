@@ -1,0 +1,84 @@
+---
+title: Set a minimum order and wholesale quantities
+description: Set the smallest order customers can place, and the quantities that unlock your wholesale prices.
+sidebar:
+  order: 5
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_minimum_order_1_settings from '~/assets/merchant/minimum-order/1-settings.webp';
+import shot_merchant_minimum_order_2_min_order from '~/assets/merchant/minimum-order/2-min-order.webp';
+import shot_merchant_minimum_order_3_wholesale from '~/assets/merchant/minimum-order/3-wholesale.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Two settings help shops that sell in bulk:
+
+- **Minimum Order Values**: the smallest order customers can place, by amount or by number of items.
+- **Minimum Wholesale Quantities**: how many items a customer must buy to get your wholesale prices.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+- For wholesale: wholesale prices on your products. You set them when you [add a product](/merchant/products/add-a-product/), under **Price & Availability**.
+</BeforeYouBegin>
+
+## Set a minimum order
+
+<Steps>
+
+1. Go to <UiPath path="Business › Settings" />. On merchant.nuanom.com, click **Settings** in the menu.
+
+2. Tap **Minimum Order Values**.
+
+   <Screenshot src={shot_merchant_minimum_order_1_settings} alt="Settings screen for Gadgets Shop with Minimum Order Values and Minimum Wholesale Quantities circled" />
+
+3. Enter a **Min Order Amount (GHS)**, the smallest cart value customers can order, for example 200.
+
+4. You can also enter a **Min Order Quantity**, the smallest number of items, for example 6. Leave a box empty if you don't need it.
+
+   <Screenshot src={shot_merchant_minimum_order_2_min_order} alt="Min Order Values screen with the empty Min Order Amount (GHS) box circled and the Min Order Quantity box under it" />
+
+5. Tap **Update**.
+
+</Steps>
+
+## Set wholesale quantities
+
+Each product can have up to three wholesale prices: **Wholesale Price Tier 1**, **Tier 2** and **Tier 3**. Each tier should be cheaper than the one before. Here you set how many items unlock each tier.
+
+<Steps>
+
+1. In **Settings**, tap **Minimum Wholesale Quantities**.
+
+2. Set the quantities for the whole cart: **Min Cart Quantity (Tier 1)**, **(Tier 2)** and **(Tier 3)**. For example 10 and 20 items in total. Leave a tier empty if you don't need it.
+
+3. Set the quantities for one product: **Min Per-Product Quantity (Tier 1)**, **(Tier 2)** and **(Tier 3)**. For example 5 of the same product.
+
+   <Screenshot src={shot_merchant_minimum_order_3_wholesale} alt="Min Wholesale Quantities screen with Min Cart Quantity Tier 1 at 10, Tier 2 at 20, Tier 3 empty and Min Per-Product Quantity Tier 1 at 5" />
+
+4. Tap **Update**.
+
+</Steps>
+
+<Aside type="note">
+Set Tier 1 before Tier 2, and Tier 2 before Tier 3. Each tier needs a bigger quantity than the one before. You can use only the cart quantities, only the per-product quantities, or both.
+</Aside>
+
+## What happens next
+
+- Customers can't place an order below your minimum on your website or app. They see a message like "Minimum order amount is GHS 200".
+- When a customer's cart reaches a cart quantity, or they buy enough of one product, they get that tier's wholesale price on products that have one. Whichever gives the deeper tier applies.
+- Products without a wholesale price keep their normal (or sale) price.
+- The WhatsApp AI follows the same rules when it takes orders.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Add a product" href="/merchant/products/add-a-product/" />
+	<LinkCard title="Set delivery options" href="/merchant/shop/delivery-options/" />
+</CardGrid>

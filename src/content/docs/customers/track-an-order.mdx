@@ -1,0 +1,87 @@
+---
+title: Track an order and get a receipt
+description: See where your order is, what messages you'll get, confirm it arrived and download your receipt.
+sidebar:
+  order: 3
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import PlanBadge from '~/components/PlanBadge.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_customers_track_an_order_1_orders from '~/assets/customers/track-an-order/1-orders.webp';
+import shot_customers_track_an_order_2_order from '~/assets/customers/track-an-order/2-order.webp';
+import shot_customers_track_an_order_3_receipt from '~/assets/customers/track-an-order/3-receipt.webp';
+
+**For shop owners:** this is what customers see and receive after they pay.
+
+<PlanBadge from="free" />
+
+## Open your order
+
+<Steps>
+
+1. Tap the link in the text message or email the shop sent you. Or open the menu and tap **Orders** (in the shop's own app: **Account › Orders**), then tap the order.
+
+   <Screenshot src={shot_customers_track_an_order_1_orders} alt="Orders page on the Gadgets Shop website with a list of PROCESSING orders, each marked PAID, and a Reviews button at the top" />
+
+2. At the top you'll see the order's status (for example **PROCESSING**), the date and the **Order Number**, with a short message about where it is and what comes next.
+
+   <Screenshot src={shot_customers_track_an_order_2_order} alt="Order 2026-68 with status PROCESSING, Batch 45, the message 'Packaging in progress, Next: Confirm dispatch', the recipient and products" />
+
+</Steps>
+
+## What the messages on your order mean
+
+| You see | What it means | What comes next |
+|---|---|---|
+| **Draft order created** | You haven't paid yet. | **Make payment** |
+| **Payment confirmed** | You paid. The shop has your order. | **Batch processing and packaging** |
+| **Packaging in progress** | The shop is packing it. | **Confirm dispatch** |
+| **Packaged and dispatched** | It's packed and on its way. | **Confirm delivery** |
+| **Assigned to dispatch/carrier** | A rider has it. | **Confirm delivery** |
+| **Received successfully** | It was delivered. | — |
+
+Once a rider is on the way, **Delivery Information** shows the **Carrier** with their name and number, and photos or notes from pickup and delivery.
+
+## Messages you'll get
+
+All go to the mobile number or email you logged in with (by text message, or email if you logged in with email). In the shop's own app you also get a notification on your phone.
+
+- After you pay: **Thanks for ordering from** the shop, with a link to your order.
+- When a rider picks it up: **Package from** the shop **dispatched**.
+- When it's delivered: **Package from** the shop **delivered. Download receipt.**
+
+## Confirm you received it
+
+<Steps>
+
+1. When your package arrives, open your order and tap **Package Received**.
+2. In **Confirm package received**, tap **Received**. Your order shows **DELIVERED**.
+
+</Steps>
+
+## Get your receipt
+
+Your receipt is a PDF. Once your order is packed and sent, picked up or delivered, open your order and tap **View Receipt** to view or download it.
+
+<Screenshot src={shot_customers_track_an_order_3_receipt} alt="Order 2026-64 with status DELIVERED and the message 'Received successfully', the recipient and products" />
+
+## Cancel an order
+
+You can cancel while the order is not yet paid or not yet packed: open it and tap **Cancel**, then confirm. If you already paid, you get a refund minus the commission and transaction fees. Mobile Money refunds usually arrive within 1–7 days, card refunds within 7–21 days. Once packing has started, contact the shop.
+
+<Aside type="tip">
+To send your order to someone else, tap **Copy Order Link**.
+</Aside>
+
+## What happens next
+
+The shop owner sees each step in the Merchant app, and gets a notification when the order is delivered, saying the customer has been notified. After delivery, you can review what you bought.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Leave a review" href="/customers/reviews/" />
+	<LinkCard title="Order statuses" href="/merchant/orders/order-statuses/" />
+	<LinkCard title="An online order, start to finish" href="/together/online-order/" />
+</CardGrid>

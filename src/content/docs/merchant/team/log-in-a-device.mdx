@@ -1,0 +1,56 @@
+---
+title: Log in a POS device
+description: Get a login code for a POS device and use it to sign in to the Nuanom POS app or pos.nuanom.com.
+sidebar:
+  order: 2
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_log_in_a_device_1_code from '~/assets/merchant/log-in-a-device/1-code.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Staff don't need their own account or passcode. You give them a short code, and they enter it on the device they'll sell on.
+
+<BeforeYouBegin>
+- A POS device created for them (see [Set up POS devices](/merchant/team/pos-devices/)).
+- The sales device: a phone or tablet with the **Nuanom POS** app ([Android](https://play.google.com/store/apps/details?id=com.nuanom.apps.pos), [iPhone](https://apps.apple.com/gh/app/nuanom-pos/id6754317027)), or a computer with a browser.
+</BeforeYouBegin>
+
+<Steps>
+
+1. Go to <UiPath path="Business › POS" /> and tap the device, for example **Counter 1**.
+
+2. Tap **Log In POS**. You see the **Login Code**.
+
+   <Screenshot src={shot_merchant_log_in_a_device_1_code} alt="Log In POS screen with the eight-digit Login Code in large digits, 'Tap code to copy', 'This code expires in 5 minutes.' and the How to log in on the sales device steps" />
+
+3. On the sales device:
+   - **Phone or tablet**: open the **Nuanom POS** app and enter the code.
+   - **Computer**: go to pos.nuanom.com and enter the code.
+
+   Tap the code to copy it if you're sending it to a staff member.
+
+</Steps>
+
+The code expires in 5 minutes. If it runs out, tap **Log In POS** again for a new one.
+
+## What happens next
+
+The device opens the POS app for your shop, showing what its roles allow. Staff can start taking orders: see [Take an order](/pos/take-an-order/).
+
+<Aside type="tip">
+To sign a device out (for example, a lost phone or a staff member who left), open the device and tap **Log Out POS**, then **Log Out**. Changing a device's roles also signs it out, so give staff a new code after you change them.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Take an order (POS)" href="/pos/take-an-order/" />
+	<LinkCard title="Reconcile a POS device" href="/merchant/team/reconcile/" />
+</CardGrid>

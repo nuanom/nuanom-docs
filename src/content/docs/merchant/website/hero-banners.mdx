@@ -1,0 +1,66 @@
+---
+title: Add hero banners
+description: Put big pictures at the top of your home page that link to your products, a department or a single product.
+sidebar:
+  order: 5
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_hero_banners_1_list from '~/assets/merchant/hero-banners/1-list.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Hero banners are the large pictures at the top of your home page. Each one links somewhere, for example to your new arrivals or a sale.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+- A good-quality wide (landscape) picture for each banner.
+</BeforeYouBegin>
+
+## Add a banner
+
+<Steps>
+
+1. Go to <UiPath path="Business › Customize" /> (on the website, **Customize** in the menu). Pick the theme you're working on.
+
+2. Open the actions menu (the circle with three dots) and tap **Hero banners**.
+
+3. Tap **Add** at the top right.
+
+   <Screenshot src={shot_merchant_hero_banners_1_list} alt="Hero Banners screen listing two banners, 'Shop quality products at the best prices' and 'Shop tote bags and all your heart desires', with the Add button circled at the top right" />
+
+4. Add the **Image (required)**.
+
+5. Add a **Title (optional)** to show on the picture, for example "New Kente collection". Choose its **Text Align (optional)** and **Text Color (optional)** if you like.
+
+6. Under **Link (required)**, tap **Link All Products**, **Link Dept/Category** or **Link Product**, and pick where it goes.
+
+   {/* screenshot: merchant/hero-banners/2-new-banner | phone | New Hero Banner screen with an image, Title "New Kente collection" and the three link buttons */}
+
+7. Tap **Add** at the top right.
+
+8. Go back to **Customize** and tap **Publish**.
+
+</Steps>
+
+To change a banner, tap it, then tap **Save**. To remove it, tap **Delete**. To change the order, touch and hold a banner and drag it.
+
+<Aside type="caution">
+Banners go into the theme's draft. Customers only see them after you tap **Publish**.
+</Aside>
+
+## What happens next
+
+Customers see your banners at the top of your home page on your website and app. Tapping one takes them to its link.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Add an announcement bar" href="/merchant/website/announcement-bar/" />
+	<LinkCard title="Organize products into departments and categories" href="/merchant/products/departments-categories/" />
+</CardGrid>

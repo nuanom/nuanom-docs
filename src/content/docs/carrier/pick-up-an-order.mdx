@@ -1,0 +1,64 @@
+---
+title: Pick up an order
+description: Scan the QR code on a package's label and confirm the pickup, so the shop and the customer know it's on its way.
+sidebar:
+  order: 1
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_carrier_pick_up_an_order_1_scan from '~/assets/carrier/pick-up-an-order/1-scan.webp';
+import shot_carrier_pick_up_an_order_2_order from '~/assets/carrier/pick-up-an-order/2-order.webp';
+import shot_carrier_pick_up_an_order_3_confirm from '~/assets/carrier/pick-up-an-order/3-confirm.webp';
+
+<AppBadge app="carrier" />
+
+Every package from a Nuanom shop has a label with a QR code. Scan it when you collect the package, to add it to your **Picked Orders**.
+
+<BeforeYouBegin>
+- You're signed in to Nuanom Carrier. See [Get started with the Carrier app](/carrier/).
+- The shop has packed the order and printed its label. See [Deliver orders](/merchant/orders/deliver-orders/).
+</BeforeYouBegin>
+
+<Steps>
+
+1. On **Picked Orders**, tap the blue QR code button at the bottom right.
+
+   The first time, the app asks to use the camera. Tap **Continue** and allow it.
+
+2. Point the camera at the QR code on the label. The order opens.
+
+   <Screenshot src={shot_carrier_pick_up_an_order_1_scan} alt="Scan Code screen the first time, asking 'We need your permission to show the camera' with a Continue button" />
+
+3. Check the shop, customer, products and delivery details.
+4. Tap **Confirm Pickup**.
+
+   <Screenshot src={shot_carrier_pick_up_an_order_2_order} alt="Order 2026-75 for Ama Mensah (ama@example.com): one DELBEST Q20 Jump Starter Kit, delivery to Accra (East Legon, near the A&C Mall), with Confirm Pickup circled (2)" />
+
+5. If you want, add photos under **Images (optional)** and a **Note (optional)**, for example "Picked up at the shop, sealed box".
+6. Tap **Picked**. You see **Pickup confirmed**.
+
+   <Screenshot src={shot_carrier_pick_up_an_order_3_confirm} alt="Confirm Pickup sheet with one photo of the jump starter kit, the note 'Picked up at the shop, sealed box', and Picked circled (3)" />
+
+</Steps>
+
+Scan every package you collect, so your list matches what you're carrying.
+
+## What happens next
+
+- The order is on your **Picked Orders** list until you deliver it.
+- The customer gets a text that their package was dispatched.
+- The shop gets a notification that you picked it up, and sees the order under **Delivering** with your name, number, photos and note.
+
+<Aside type="tip">
+**Order Not Found**? The code may not be a Nuanom label, or the order no longer exists. Ask the shop.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Deliver an order" href="/carrier/deliver-an-order/" />
+	<LinkCard title="An online order, start to finish" href="/together/online-order/" />
+</CardGrid>

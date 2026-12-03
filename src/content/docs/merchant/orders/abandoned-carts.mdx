@@ -1,0 +1,57 @@
+---
+title: Follow up abandoned carts
+description: See what signed-in customers left in their cart without ordering, and contact them by call or WhatsApp to win the sale.
+sidebar:
+  order: 7
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_abandoned_carts_1_list from '~/assets/merchant/abandoned-carts/1-list.webp';
+import shot_merchant_abandoned_carts_2_contact from '~/assets/merchant/abandoned-carts/2-contact.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+An abandoned cart is a cart a customer filled on your website or app but didn't order. Nuanom reminds them once by itself. You can also see the cart and contact them.
+
+<BeforeYouBegin>
+- Any plan.
+- Only carts of customers who were signed in show here (Nuanom needs their number or email).
+- In the POS app, only devices with the **Orders Viewer** or **Orders Manager** role see **Abandoned**.
+</BeforeYouBegin>
+
+<Steps>
+
+1. Go to <UiPath path="Orders › Abandoned" />. A cart shows here once it has been left alone for 3 hours. The most recently changed carts are at the top. Each shows when it changed, the customer, the number of items, the total, and whether a reminder was sent.
+
+   <Screenshot src={shot_merchant_abandoned_carts_1_list} alt="Orders with the Abandoned (NOT ORDERED) section circled, listing two carts: ama@example.com, 1 item, GHS 145, reminder sent by email 2 days ago; and 0241234567, 1 item, GHS 60, reminder sent by SMS 16 days ago" />
+
+2. Tap a cart to see the products, the delivery they chose and the total.
+
+   <Screenshot src={shot_merchant_abandoned_carts_2_contact} alt="Abandoned cart page: the customer's number 0241234567, changed and reminded by SMS 16 days ago, one 2 in 1 tote bag at GHS 60, and the GHS 60 total" />
+
+3. Tap the customer's number and choose **Call or Email**, **WhatsApp** or **Copy**.
+
+</Steps>
+
+If the customer has since ordered or emptied the cart, the page says "This cart is no longer available".
+
+## What happens next
+
+- **Customer**: about an hour after they last changed their cart, Nuanom sends them one text (or email): "You left items in your cart. Complete your order", with a link that puts the items back in their cart.
+- **You**: orders placed from a reminder show as **Recovered carts** in your reports. See [See your reports](/merchant/money/reports/).
+
+<Aside type="note">
+Abandoned carts aren't counted in the number on the **Orders** tab.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="See your reports" href="/merchant/money/reports/" />
+	<LinkCard title="Share your shop and products" href="/merchant/website/share-links/" />
+</CardGrid>

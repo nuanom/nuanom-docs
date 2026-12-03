@@ -1,0 +1,80 @@
+---
+title: View or manage products
+description: Check prices and stock from the counter, or add and edit products if your device has the Products Manager role.
+sidebar:
+  order: 3
+---
+
+import { Steps, Tabs, TabItem, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_pos_products_1_list from '~/assets/pos/products/1-list.webp';
+import shot_pos_products_2_create from '~/assets/pos/products/2-create.webp';
+
+<AppBadge app="pos" /> <PlanBadge from="free" />
+
+The **Products** tab shows the shop's products, so you can answer a customer's question about price or stock without asking the owner.
+
+<BeforeYouBegin>
+- **Products Viewer**: you can look at products, but not change them.
+- **Products Manager**: you can also add, edit and delete products, and start or stop a shop sale.
+- No **Products** tab? Ask the owner for one of these roles. See [Set up POS devices](/merchant/team/pos-devices/).
+</BeforeYouBegin>
+
+## Find a product
+
+<Steps>
+
+1. Open **Products**.
+2. Narrow the list:
+   - Tap **All** at the top left to pick a department or category.
+   - Tap **Filters** to show only out-of-stock products or change the order.
+   - Tap the magnifying glass to search by product name.
+
+   <Screenshot src={shot_pos_products_1_list} alt="POS Products tab with All, Filters and 297 products at the top, the product list (including the DELBEST Q20 Jump Starter Kit at GHS 700), and the magnifying glass circled (1)" />
+
+3. Tap a product to see its pictures, variants, prices and stock.
+
+</Steps>
+
+## Add or edit a product
+
+Only with **Products Manager**.
+
+<Tabs syncKey="device">
+<TabItem label="Phone app">
+<Steps>
+
+1. On **Products**, tap **+** at the top right. **Create Product** opens.
+2. Fill in the product and save, the same way as in the Merchant app. See [Add a product](/merchant/products/add-a-product/).
+3. To change a product, tap it in the list and edit it.
+
+</Steps>
+</TabItem>
+<TabItem label="Computer">
+<Steps>
+
+1. On **Products**, click **Create** at the top right.
+2. Fill in the product and save, the same way as on merchant.nuanom.com. See [Add a product](/merchant/products/add-a-product/).
+3. To change a product, click it in the list and edit it.
+
+</Steps>
+</TabItem>
+</Tabs>
+
+<Screenshot src={shot_pos_products_2_create} alt="POS Products tab header with the magnifying glass, the % (shop sale) button and the + button circled (2)" />
+
+To start or stop a sale on the whole shop, tap the **%** button at the top and choose **Enable Shop Sale** or **Disable Shop Sale**.
+
+## What happens next
+
+Changes you make show straight away on the shop's website and apps, and in the Merchant app. The product's logs show your device's name.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Take an order" href="/pos/take-an-order/" />
+	<LinkCard title="Add a product" href="/merchant/products/add-a-product/" />
+</CardGrid>

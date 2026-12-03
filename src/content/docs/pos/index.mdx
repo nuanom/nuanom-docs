@@ -1,0 +1,112 @@
+---
+title: Get started with POS
+description: Download Nuanom POS, log in with the code from your shop owner, and see what your roles let you do at the counter.
+sidebar:
+  order: 0
+---
+
+import { Steps, Tabs, TabItem, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_pos_index_1_enter_code from '~/assets/pos/index/1-enter-code.webp';
+import shot_pos_index_2_orders from '~/assets/pos/index/2-orders.webp';
+import shot_pos_index_3_orders_computer from '~/assets/pos/index/3-orders-computer.webp';
+
+<AppBadge app="pos" /> <PlanBadge from="free" />
+
+POS (point of sale) is the app your shop's staff use at the counter. You take orders, send payment links and receipts, and keep track of the money you collect.
+
+<BeforeYouBegin>
+- The shop owner creates a POS device for you in the Merchant app or on merchant.nuanom.com, and gives you a **Login Code**. See [Set up POS devices](/merchant/team/pos-devices/).
+- The code is 8 digits and expires in 5 minutes. Log in soon after you get it.
+- A phone or tablet with Nuanom POS, or a computer with a web browser.
+</BeforeYouBegin>
+
+## Download Nuanom POS
+
+- **Android**: [Download on Google Play](https://play.google.com/store/apps/details?id=com.nuanom.apps.pos)
+- **iOS**: [Download on the App Store](https://apps.apple.com/gh/app/nuanom-pos/id6754317027)
+
+On a computer you don't need to download anything. Go to [pos.nuanom.com](https://pos.nuanom.com).
+
+## Log in with your code
+
+<Tabs syncKey="device">
+<TabItem label="Phone app">
+<Steps>
+
+1. Open Nuanom POS. You see **Enter code**.
+
+   <Screenshot src={shot_pos_index_1_enter_code} alt="POS Enter code screen with the empty code field circled (1) above the Log In button" />
+
+2. Type the 8-digit **Login Code** the owner gave you, for example **48203915**.
+3. Tap **Log In**. The app opens on **Orders**.
+
+   <Screenshot src={shot_pos_index_2_orders} alt="POS Orders tab after logging in, with the POS (UNPAID) section selected and the Orders, Products, WhatsApp, Notifications and Account tabs at the bottom" />
+
+</Steps>
+</TabItem>
+<TabItem label="Computer">
+<Steps>
+
+1. Go to [pos.nuanom.com](https://pos.nuanom.com). You see **Enter code**.
+2. Type the 8-digit **Login Code** the owner gave you.
+3. Click **Log In**. The **Orders** page opens, with the menu on the left.
+
+   <Screenshot src={shot_pos_index_3_orders_computer} alt="POS website Orders page for Gadgets Shop (device Afia), with the red menu on the left (Orders, Products, WhatsApp AI, Reconciliation) circled (3)" device="computer" />
+
+</Steps>
+</TabItem>
+</Tabs>
+
+<Aside type="tip">
+Code expired? Ask the owner to tap **Log In POS** again for a new one. See [Log in a device](/merchant/team/log-in-a-device/).
+</Aside>
+
+## What you see depends on your roles
+
+The shop owner chooses roles for each POS device. Every device can create orders and see the orders it made. Roles add more:
+
+| Role | What it adds |
+| --- | --- |
+| No role | **Orders** with only this device's orders. You can create orders and cancel your own orders before they're finished. |
+| **Orders Viewer** | All the shop's orders, plus the **Batches** and **Abandoned** sections. You can look but not change them. |
+| **Orders Manager** | All the shop's orders, and you can **Approve Order**, **Confirm Packaging Completed**, **Confirm Delivery** and cancel orders. Your PAID DIRECT orders don't need approval. |
+| **Products Viewer** | The **Products** tab, read-only. |
+| **Products Manager** | The **Products** tab, and you can add, edit and delete products and start a shop sale. |
+| **WhatsApp AI Manager** | The **WhatsApp** tab (**WhatsApp AI** on a computer), to reply to customers. |
+
+If you don't see a tab or button you need, ask the owner to add the role to your device.
+
+When the owner changes your device's roles, Nuanom POS signs that device out. Ask the owner for a new **Login Code** (they tap **Log In POS**) and log in again to see your new roles. See [Log in a device](/merchant/team/log-in-a-device/).
+
+## Where things are
+
+<Tabs syncKey="device">
+<TabItem label="Phone app">
+
+The tabs at the bottom: **Orders**, **Products**, **WhatsApp**, **Notifications** and **Account**. Products and WhatsApp only show with their roles. **Account** shows the shop, your POS name and your **Reconciliation Summary**.
+
+</TabItem>
+<TabItem label="Computer">
+
+The menu on the left: **Orders**, **Products**, **WhatsApp AI** and **Reconciliation**, and **Logout** at the bottom. Products and WhatsApp AI only show with their roles. **Reconciliation** is the same as the app's **Account** tab. There are no notifications on the computer.
+
+</TabItem>
+</Tabs>
+
+## What happens next
+
+The owner sees your device's name on every order you create ("Sold by …"), and in their notifications.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Take an order" href="/pos/take-an-order/" />
+	<LinkCard title="Find and manage orders" href="/pos/manage-orders/" />
+	<LinkCard title="A walk-in sale at the counter" href="/together/counter-sale/" />
+	<LinkCard title="Running a team" href="/together/running-a-team/" />
+</CardGrid>

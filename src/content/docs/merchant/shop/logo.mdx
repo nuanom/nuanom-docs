@@ -1,0 +1,68 @@
+---
+title: Add your logo
+description: Upload a square logo and a wide logo, so your brand shows on your website, app, browser tab and receipts.
+sidebar:
+  order: 4
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_logo_1_square from '~/assets/merchant/logo/1-square.webp';
+import shot_merchant_logo_2_wide from '~/assets/merchant/logo/2-wide.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Your shop can have two logos. Both are optional:
+
+- **Square logo**: equal width and height. Your icon in the browser tab, your app and on receipts.
+- **Wide logo**: wider than it is tall, usually with your shop name in it. Your website header shows it instead of the square logo and name.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+- Your logo pictures on your phone or computer. A wide logo works best 3 to 5 times as wide as it is tall.
+</BeforeYouBegin>
+
+## Upload your logos
+
+<Steps>
+
+1. Go to <UiPath path="Business › Settings › Edit Info" />. On merchant.nuanom.com, click **Settings** in the menu, then **Edit Info**.
+
+2. Under **Square logo (optional)**, add your square logo picture.
+
+   <Screenshot src={shot_merchant_logo_1_square} alt="Update Business screen with the Gadgets Shop square logo circled under Square logo (optional)" />
+
+3. Under **Wide logo (optional)**, add your wide logo picture.
+
+   <Screenshot src={shot_merchant_logo_2_wide} alt="Update Business screen with the Gadgets Shop wide logo, which includes the shop name, circled under Wide logo (optional)" />
+
+</Steps>
+
+Your logos save by themselves. You'll see **Business updated**.
+
+<Aside type="tip">
+Put a logo in the wrong box and the app helps: if the other box is empty, it moves the logo there and says so, for example **That's a wide logo, so it's now your wide logo**. If not, a note under the logo says what fits.
+</Aside>
+
+To remove a logo, remove its picture from the box. Without a wide logo, your website header shows your square logo and your shop name.
+
+## What happens next
+
+- Your website and app show your logo in the header.
+- Customers see your square logo in their browser tab and on their receipts.
+
+## Colours
+
+Your shop's colours and fonts are part of your website's theme. See [Change colours and fonts](/merchant/website/colours-fonts/).
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Change colours and fonts" href="/merchant/website/colours-fonts/" />
+	<LinkCard title="Customize your website" href="/merchant/website/customize/" />
+	<LinkCard title="Update your shop info" href="/merchant/shop/shop-info/" />
+</CardGrid>

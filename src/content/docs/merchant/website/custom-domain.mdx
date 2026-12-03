@@ -1,0 +1,68 @@
+---
+title: Use your own domain
+description: Connect a domain you own, like gadgetsshop.com, so your website opens there instead of at nuanom.shop.
+sidebar:
+  order: 7
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_custom_domain_1_domain from '~/assets/merchant/custom-domain/1-domain.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="basic" />
+
+Every shop has a free address like `gadgets.nuanom.shop`. On a paid plan you can use a domain you own instead, like `gadgetsshop.com`.
+
+<BeforeYouBegin>
+- A paid plan: Basic 3-Months, Pro or Pro+. See [Plans and upgrading](/start/plans/).
+- A domain you've bought from a domain registrar, such as Namecheap. Nuanom doesn't sell domains.
+- Access to your registrar account, to add DNS records (settings that point your domain to Nuanom).
+</BeforeYouBegin>
+
+## Connect your domain
+
+<Steps>
+
+1. Go to <UiPath path="Business › Settings › Domain" />. On merchant.nuanom.com, click **Settings** in the menu, then **Domain**.
+
+   <Screenshot src={shot_merchant_custom_domain_1_domain} alt="Domain screen saying 'Your website opens at gadgets.nuanom.shop', with the Use a domain you own steps and the empty example.com box" />
+
+2. Type your domain without `www`, for example `gadgetsshop.com`, and tap **Save**. `www.gadgetsshop.com` will redirect to it.
+
+3. The screen shows the DNS records to add, with their **Type**, **Host** and **Value**, and how to add them at Namecheap.
+
+   {/* screenshot: merchant/custom-domain/2-records | phone | Domain screen after saving: the domain with "Not connected", the records table (Type, Host, Value) and the Check again button */}
+
+4. In your registrar account, remove any other `@` and `www` records (including parking pages and redirects), then add the records shown.
+
+5. Back in the app, tap **Check again**. Changes can take a few minutes to an hour.
+
+</Steps>
+
+When it works, your domain shows **Connected**.
+
+## Change or remove your domain
+
+- **Change**: tap **Change**, type the new domain, then tap **Save**.
+- **Remove**: tap **Remove**, then **Remove** again. Your website goes back to your nuanom.shop address only.
+
+<Aside type="note">
+If your plan ends, a domain you already connected keeps working. You need a paid plan again to change it.
+</Aside>
+
+## What happens next
+
+- Customers who visit your domain see your website.
+- Your links in the app (**WEBSITE LINK** and product links) use your domain.
+- If your domain stops working, you get a **Domain not connected** notification. Tap it to see the records to fix.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Share your shop and products" href="/merchant/website/share-links/" />
+	<LinkCard title="Get your own mobile apps" href="/merchant/website/your-own-apps/" />
+</CardGrid>

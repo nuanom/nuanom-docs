@@ -1,0 +1,58 @@
+---
+title: Run a shop sale
+description: Turn on the sale prices of all your products at once, and turn them off again when the sale ends.
+sidebar:
+  order: 4
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_shop_sale_1_sale_menu from '~/assets/merchant/shop-sale/1-sale-menu.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+A shop sale turns on **On Sale** for every product that has a sale price, in one go. Turn it off and they go back to their normal prices.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+- Sale prices on your products: in each product's **Price & Availability**, a **Sale Price in GHS** lower than the price, for example GH₵ 700 instead of GH₵ 850. See [Edit or delete a product](/merchant/products/edit-or-delete/).
+</BeforeYouBegin>
+
+## Start a sale
+
+<Steps>
+
+1. Go to **Products**.
+
+2. Tap the sale icon (a receipt with a %) at the top right.
+
+   <Screenshot src={shot_merchant_shop_sale_1_sale_menu} alt="Products tab with the sale icon (a receipt with a %) at the top right circled, and products on sale such as the DELBEST Q20 jump starter at GHS 700 instead of GHS 850" />
+
+3. Tap **Enable Shop Sale**, then confirm.
+
+</Steps>
+
+You'll see **Sale Enabled** and how many products changed.
+
+## End the sale
+
+Tap the sale icon again, tap **Disable Shop Sale**, then confirm. You'll see **Sale Disabled**.
+
+<Aside type="note">
+Products without a sale price don't change. To put one product on sale by itself, turn on **On Sale** in its price row instead.
+</Aside>
+
+## What happens next
+
+- Customers see the sale price, with the normal price crossed out, on your website and app.
+- The POS app and the WhatsApp AI charge the sale price.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Add an announcement bar" href="/merchant/website/announcement-bar/" />
+	<LinkCard title="Add hero banners" href="/merchant/website/hero-banners/" />
+</CardGrid>

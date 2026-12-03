@@ -1,0 +1,67 @@
+---
+title: Understand order statuses
+description: What each order status in the Merchant app means, where you find the order, and what moves it to the next status.
+sidebar:
+  order: 0
+---
+
+import { Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_order_statuses_1_order_label from '~/assets/merchant/order-statuses/1-order-label.webp';
+import shot_merchant_order_statuses_2_orders_badge from '~/assets/merchant/order-statuses/2-orders-badge.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Every order has a status, shown in capitals on a coloured label, for example **NEW** or **DELIVERED**. The status tells you where the order is and what needs to happen next.
+
+## Where you see the status
+
+- On each order in the **Orders** tab, and on the order's page.
+- On the order's page, a box under the status says what has happened and what comes **Next**, for example "Packaged and dispatched. Next: Confirm delivery".
+- The sections at the top of **Orders** group orders by status. Each section shows its status under its name, for example **To Deliver** with NEW/PREORDER.
+
+<Screenshot src={shot_merchant_order_statuses_1_order_label} alt="Page of order 2026-65 for Kwame Asante with the green COMPLETED label at the top right and the box Packaged and dispatched, Next: Confirm delivery" />
+
+## The statuses
+
+| Status | What it means | Where you find it | What moves it on |
+| --- | --- | --- | --- |
+| **UNPAID** | You or a POS created the order and sent the customer a payment link. They haven't paid yet. | <UiPath path="Orders › POS" /> | The customer pays: it becomes PREPARING (no delivery) or NEW (with delivery). Not paid within 3 hours: CANCELED. |
+| **NEEDS-APPROVAL** | Staff on a POS created a PAID DIRECT order, and their device doesn't have the **Orders Manager** role. | <UiPath path="Orders › POS" /> | You (or an Orders Manager) tap **Approve Order**: it becomes PREPARING or NEW. |
+| **PREPARING** | A paid order without delivery. The customer collects it in your shop. | <UiPath path="Orders › In-Store" /> | You tap **Confirm Delivery** when the customer has it: DELIVERED. |
+| **NEW** | A paid order with delivery, waiting to be packed. | <UiPath path="Orders › To Deliver" /> | You create a batch: PROCESSING. Or you tap **Confirm Packaging Completed** on the order: COMPLETED. |
+| **PREORDER** | Like NEW, for preorder products. | <UiPath path="Orders › To Deliver" /> | You create a preorder batch: PROCESSING. |
+| **PROCESSING** | The order is in a batch, being packed. Customers can't cancel it any more, but you can. | <UiPath path="Orders › Batches" /> | You tap **Confirm Packaging Completed** on the batch: COMPLETED. **Remove Batch** puts it back to NEW or PREORDER. |
+| **COMPLETED** | Packed and sent off. The customer has been sent a receipt. | <UiPath path="Orders › Order History" /> | A rider confirms pickup in the Carrier app: PICKED. Or you tap **Confirm Delivery**: DELIVERED. |
+| **PICKED** | A rider has picked up the order and is delivering it. | <UiPath path="Orders › Delivering" /> | The rider (or you) confirms delivery: DELIVERED. If nobody confirms delivery within 24 hours, Nuanom marks it COMPLETED. |
+| **DELIVERED** | The customer has the order. They've been sent a receipt. | <UiPath path="Orders › Order History" /> | Nothing. This is the end. |
+| **CANCELED** | The customer, you or a POS canceled the order, or it wasn't paid in time. | Search for it | Nothing. If it was paid, the customer was refunded. |
+
+**Delivering** only shows in the sections when a rider has orders out for delivery.
+
+<Aside type="note" title="Orders customers haven't paid for">
+When a customer orders on your website or app, the order waits for payment as a draft. Drafts don't show in the Merchant app. If the customer doesn't pay within 3 hours, Nuanom cancels it. If a customer left items in their cart without ordering, see [Follow up abandoned carts](/merchant/orders/abandoned-carts/).
+</Aside>
+
+## Who can cancel
+
+- **Customers** can cancel their own order while it's UNPAID, NEEDS-APPROVAL, PREPARING, NEW or PREORDER. Once it's PROCESSING (in a batch), only you can.
+- **You** can cancel an order at any status until it's CANCELED, up to 60 days after it was made. See [Cancel an order](/merchant/orders/cancel-an-order/).
+
+## The number on the Orders tab
+
+The number on the **Orders** tab (or next to **Orders** in the menu on merchant.nuanom.com) counts everything waiting for you: orders in **POS**, **In-Store**, **To Deliver** and **Delivering**, plus open batches. It doesn't count abandoned carts.
+
+<Screenshot src={shot_merchant_order_statuses_2_orders_badge} alt="Orders with To Deliver selected (count 1, one NEW order from Ama Mensah) and the badge 2 on the Orders tab at the bottom circled" />
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Create an order" href="/merchant/orders/create-an-order/" />
+	<LinkCard title="Deliver orders" href="/merchant/orders/deliver-orders/" />
+	<LinkCard title="Find an order" href="/merchant/orders/find-orders/" />
+	<LinkCard title="Words used in Nuanom" href="/help/glossary/" />
+</CardGrid>

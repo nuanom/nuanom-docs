@@ -1,0 +1,72 @@
+---
+title: Find an order
+description: Search for any order by the customer's mobile number, email or order number, and look back at past orders in Order History with filters.
+sidebar:
+  order: 6
+---
+
+import { Steps, Tabs, TabItem, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_find_orders_1_search from '~/assets/merchant/find-orders/1-search.webp';
+import shot_merchant_find_orders_2_filters from '~/assets/merchant/find-orders/2-filters.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+The **Orders** sections only show orders that still need something done. To find any other order, search for it, or look through Order History.
+
+## Search for an order
+
+<Steps>
+
+1. Open search.
+
+   <Tabs syncKey="device">
+   <TabItem label="Phone app">
+   Go to the **Orders** tab and tap the magnifying glass at the top right.
+   </TabItem>
+   <TabItem label="Computer">
+   On merchant.nuanom.com, click **Orders**, then click the magnifying glass at the top right.
+   </TabItem>
+   </Tabs>
+
+2. Type the customer's mobile number or email, or the order number, in **Mobile, email or order number**. For an order from this year, the number after the dash is enough: **456** finds order 2026-456.
+
+   <Screenshot src={shot_merchant_find_orders_1_search} alt="Search Orders screen with the empty Mobile, email or order number box and the Search button under it" />
+
+3. Tap **Search**. Every matching order shows, whatever its status, including CANCELED ones.
+
+</Steps>
+
+## Look through Order History
+
+<Steps>
+
+1. Tap the clock at the top of **Orders** (top left in the phone app). **Order History** shows COMPLETED and DELIVERED orders, newest first.
+
+2. Tap the filter button at the top right to filter:
+   - **Status**: tick the statuses you want, for example PROCESSING to see orders in batches.
+   - **Source**: where the order came from: **WhatsApp AI**, **Website**, **Android App**, **iOS App** or **POS**.
+   - **Date range**: **From** and **To** dates.
+   - **Sort**: **Newest first** or **Oldest first**.
+
+3. Tap **Apply**. To start again, open the filters and tap **Clear all filters**.
+
+   <Screenshot src={shot_merchant_find_orders_2_filters} alt="Order History Filters with nothing ticked yet: Status (blank means COMPLETED and DELIVERED), Source and Date range, with the Apply button at the top right circled" />
+
+</Steps>
+
+## On an order's page
+
+- **View Logs** shows everything that happened to the order and when, for example who created, approved or canceled it.
+- **View Receipt** opens the receipt, once there is one.
+- **Copy Order Link** copies the link to the customer's order page.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Understand order statuses" href="/merchant/orders/order-statuses/" />
+	<LinkCard title="Cancel an order" href="/merchant/orders/cancel-an-order/" />
+	<LinkCard title="See your reports" href="/merchant/money/reports/" />
+</CardGrid>

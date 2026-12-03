@@ -1,0 +1,82 @@
+---
+title: Withdraw your money
+description: Send your Available balance to a Mobile Money number or a bank account, and know when Pending money settles.
+sidebar:
+  order: 2
+---
+
+import { Steps, Tabs, TabItem, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_settlement_1_withdraw_menu from '~/assets/merchant/settlement/1-withdraw-menu.webp';
+import shot_merchant_settlement_2_momo_form from '~/assets/merchant/settlement/2-momo-form.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+You can withdraw your **AVAILABLE** balance to Mobile Money or to a bank account at any time.
+
+## When money settles
+
+Money from orders first goes to **PENDING**. Every morning, Nuanom settles it: payments more than a day old move from Pending to **AVAILABLE** (newer ones wait for the next morning), and you get a "Revenue settlement" notification saying how much was credited.
+
+<BeforeYouBegin>
+- You need to be the shop owner, with your phone to get a passcode by SMS.
+- On the Free plan, withdrawals open once Nuanom has approved your business: send your business registration details to support@nuanom.com. Paid plans can withdraw straight away.
+- Your Available balance must cover the amount plus the withdrawal charge: GH₵ 2 to Mobile Money, GH₵ 10 to a bank.
+</BeforeYouBegin>
+
+## Withdraw
+
+<Steps>
+
+1. Go to <UiPath path="Business › Account" />. On merchant.nuanom.com, click **Account** in the menu.
+
+2. Tap **Withdraw** at the top right and choose **To Mobile Money** or **To Bank**.
+
+   <Screenshot src={shot_merchant_settlement_1_withdraw_menu} alt="Account screen with the Withdraw menu open and its two choices, To Mobile Money and To Bank, circled" />
+
+3. Fill in where the money goes:
+
+   <Tabs>
+   <TabItem label="To Mobile Money">
+   Enter the **Mobile (required)** number, choose the **MoMo Network (required)** (**MTN**, **Vodafone** or **Airtel Tigo**), and the **Amount in GHS (required)**, for example 500. Tap **Withdraw**.
+   </TabItem>
+   <TabItem label="To Bank">
+   Choose the **Bank (required)**, enter the **Account Number (required)** and the **Amount in GHS (required)**, for example 2,000. Tap **Withdraw**.
+   </TabItem>
+   </Tabs>
+
+   To use a number or account you've sent to before, tap **Recents** at the top right.
+
+   <Screenshot src={shot_merchant_settlement_2_momo_form} alt="Empty MoMo Withdrawal form with Mobile (required), MoMo Network (required) and Amount in GHS (required), the Withdraw button below, and Recents at the top right" />
+
+4. Check the account holder's **Name** and the details on **Confirm Withdrawal**, then tap **Withdraw**.
+
+   {/* screenshot: merchant/settlement/3-confirm | phone | Confirm Withdrawal showing Name "Abena Owusu Enterprise", Mobile, Network MTN, Amount GHS 500.00; highlight Withdraw */}
+
+5. Enter the passcode Nuanom texts you in **Passcode (required)** and tap **Verify Passcode**. If the text doesn't come, you can ask for it another way, for example by WhatsApp or a call.
+
+6. You'll see "Withdrawal successful. Might take a few minutes for funds to settle". Tap **OK**.
+
+</Steps>
+
+## What happens next
+
+- The amount and the charge leave your Available balance straight away.
+- When the money arrives, you get a "Mobile money withdrawal successful" or "Bank withdrawal successful" notification.
+- If the withdrawal fails, the amount and the charge go back to your Available balance.
+
+<Aside type="caution">
+If Nuanom can't find the Mobile Money account, you'll see "Unknown MoMo account". Check the number and the network.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Check your balance" href="/merchant/money/balance/" />
+	<LinkCard title="Understand fees" href="/merchant/money/fees/" />
+	<LinkCard title="Getting paid, start to finish" href="/together/getting-paid/" />
+</CardGrid>

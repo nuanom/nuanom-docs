@@ -1,0 +1,58 @@
+---
+title: Log out of POS
+description: Log out of Nuanom POS at the end of a shift or before you hand the phone or computer to someone else.
+sidebar:
+  order: 6
+---
+
+import { Steps, Tabs, TabItem, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_pos_log_out_1_logout from '~/assets/pos/log-out/1-logout.webp';
+
+<AppBadge app="pos" /> <PlanBadge from="free" />
+
+Log out when you stop using a phone or computer for the shop.
+
+<BeforeYouBegin>
+- To log in again, you'll need a new **Login Code** from the owner.
+</BeforeYouBegin>
+
+<Tabs syncKey="device">
+<TabItem label="Phone app">
+<Steps>
+
+1. Tap the **Account** tab.
+2. Scroll down and tap **Logout** followed by your POS name, for example **Logout Afia**.
+3. Tap **Logout** again to confirm.
+
+   <Screenshot src={shot_pos_log_out_1_logout} alt="POS Account tab with the Logout dialog ('Are you sure you want to log out?') open over Logout Afia, and the dialog's Logout button circled (1)" />
+
+</Steps>
+</TabItem>
+<TabItem label="Computer">
+<Steps>
+
+1. Click **Logout** at the bottom of the menu on the left.
+2. Click **Logout** again to confirm.
+
+</Steps>
+</TabItem>
+</Tabs>
+
+## What happens next
+
+You see **Enter code** again. Your device stays in the shop, with its orders and reconciliation. The owner can also log a device out from the Merchant app with **Log Out POS**.
+
+<Aside type="danger">
+Don't tap **Delete POS** unless the owner asks you to. It deletes the device for good, and only works when it has no PAID DIRECT orders waiting for reconciliation.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Get started with POS" href="/pos/" />
+	<LinkCard title="Log in a device (for owners)" href="/merchant/team/log-in-a-device/" />
+</CardGrid>

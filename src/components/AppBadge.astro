@@ -1,0 +1,12 @@
+---
+// Which app a page or step is in, shown under the title.
+import { Badge } from "@astrojs/starlight/components";
+
+import { APPS } from "../lib/labels";
+
+interface Props {
+  app: keyof typeof APPS;
+}
+---
+
+<Badge text={APPS[Astro.props.app]} variant="note" size="medium" />

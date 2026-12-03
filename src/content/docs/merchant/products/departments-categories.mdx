@@ -1,0 +1,75 @@
+---
+title: Organize products into departments and categories
+description: Group your products into departments, categories and subcategories, so customers can browse your website and app by type.
+sidebar:
+  order: 3
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_departments_categories_1_filter_menu from '~/assets/merchant/departments-categories/1-filter-menu.webp';
+import shot_merchant_departments_categories_2_add_department from '~/assets/merchant/departments-categories/2-add-department.webp';
+import shot_merchant_departments_categories_3_tree from '~/assets/merchant/departments-categories/3-tree.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Departments, categories and subcategories group your products in three levels. For example: **Apparel & Accessories › Clothing › Dresses**, or **Arts & Entertainment › Hobbies & Creative Arts › Musical Instruments**.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+- A plan for your groups, for example departments **Apparel & Accessories**, **Arts & Entertainment** and **Electronics**.
+</BeforeYouBegin>
+
+## Add departments and categories
+
+<Steps>
+
+1. Go to **Products**. Tap the filter at the top left (it says **All**), then tap **Manage Departments & Categories** at the bottom of the list.
+
+   <Screenshot src={shot_merchant_departments_categories_1_filter_menu} alt="Products tab with the All dropdown open, listing Apparel & Accessories, its Clothing category and subcategories such as Activewear, Dresses and Shorts" />
+
+2. Tap **+ Add Department**, enter its **Name (required)**, for example **Apparel & Accessories**, then tap the tick (✓).
+
+   <Screenshot src={shot_merchant_departments_categories_2_add_department} alt="Add Department screen with an empty Name (required) box and the tick at the top right" />
+
+3. Under the department, tap **+ Add Category**, enter a name, for example **Clothing**, and tap the tick (✓).
+
+4. Under the category, tap **+ Add Subcategory** if you need a third level, for example **Dresses**.
+
+   <Screenshot src={shot_merchant_departments_categories_3_tree} alt="Departments screen: + Add Department, then departments in blue (Apparel & Accessories, Arts & Entertainment, Clutches), categories in green (Clothing, Hobbies & Creative Arts) and the subcategory Musical Instruments in orange, each with a pencil and an X" />
+
+</Steps>
+
+To rename one, tap the pencil next to it. To delete one, tap the **X** next to it, then **Delete**. Deleting a department also deletes its categories and subcategories.
+
+## Put products in a department
+
+<Steps>
+
+1. Open a product (or start a new one).
+
+2. Tap **Set Department / Category** (or the department it's in now).
+
+3. Pick the department, category or subcategory.
+
+   {/* screenshot: merchant/departments-categories/4-pick | phone | Select Department / Category screen with Phones › Apple selected */}
+
+</Steps>
+
+The product saves by itself. Do this for each product.
+
+## What happens next
+
+- Customers can browse your website and app by department and category.
+- In the Merchant app, the **All** filter on **Products** lets you see one department or category at a time. Your POS staff can do the same.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Add a product" href="/merchant/products/add-a-product/" />
+	<LinkCard title="Find products" href="/merchant/products/find-products/" />
+	<LinkCard title="Add hero banners" href="/merchant/website/hero-banners/" />
+</CardGrid>

@@ -1,0 +1,70 @@
+---
+title: Create a business
+description: Create your business in the Merchant app and choose its web address, so you can start adding products and taking orders.
+sidebar:
+  order: 0
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_create_a_business_1_select_business from '~/assets/merchant/create-a-business/1-select-business.webp';
+import shot_merchant_create_a_business_2_name_slug from '~/assets/merchant/create-a-business/2-name-slug.webp';
+
+<AppBadge app="merchant" /> <PlanBadge from="free" />
+
+Your business is your shop on Nuanom. It gets its own website at `your-slug.nuanom.shop` straight away.
+
+<BeforeYouBegin>
+- The Merchant app on your phone, signed in. See [Get the Merchant app](/merchant/).
+- A name for your business, for example **Ama's Fabrics**.
+- Your logo, if you have one (you can add it later).
+- You can have one business on the Free plan. To create another, upgrade the first one to a paid plan.
+</BeforeYouBegin>
+
+## Create your business
+
+<Steps>
+
+1. Open the **Select Business** screen. The first time you sign in, the app opens it for you. Later, go to <UiPath path="Business › Switch Business" />.
+
+2. Tap **Create Business**.
+
+   <Screenshot src={shot_merchant_create_a_business_1_select_business} alt="Select Business screen listing Another shop and Gadgets Shop, with Create Business circled under the list" />
+
+3. Enter your business name under **Name (required)**. The app fills in the **Slug** from the name.
+
+4. Check the **Slug (required)**. It is the first part of your web address: the slug `amas-fabrics` gives `https://amas-fabrics.nuanom.shop`. Use lowercase letters, numbers and dashes only.
+
+   <Screenshot src={shot_merchant_create_a_business_2_name_slug} alt="Empty Create Business screen showing the Name (required) and Slug (required) boxes, the URL line under the slug and the Square logo (optional) picker" />
+
+5. Add a **Square logo (optional)** and a **Wide logo (optional)** if you have them. See [Add your logo](/merchant/shop/logo/).
+
+6. Tick **I acknowledge and accept all the terms and conditions**.
+
+7. Tap **Create**, then tap **Create** again to confirm.
+
+   {/* screenshot: merchant/create-a-business/3-confirm | phone | The "Create Business" confirm alert with Cancel and Create */}
+
+</Steps>
+
+<Aside type="caution">
+The slug can't be changed later, and no other business can use it. Choose it carefully. You can still use your own domain later. See [Use your own domain](/merchant/website/custom-domain/).
+</Aside>
+
+## What happens next
+
+- The app opens the **Business** tab for your new business and starts the **Getting Started** guide, which walks you through delivery options, contact info, products and your website.
+- Your website is live at `your-slug.nuanom.shop`, on the Free plan.
+- Nuanom sends you a welcome SMS.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Set up your shop" href="/start/set-up-your-shop/" />
+	<LinkCard title="Set delivery options" href="/merchant/shop/delivery-options/" />
+	<LinkCard title="Add a product" href="/merchant/products/add-a-product/" />
+</CardGrid>

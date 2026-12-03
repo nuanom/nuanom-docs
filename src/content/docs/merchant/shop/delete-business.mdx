@@ -1,0 +1,66 @@
+---
+title: Delete a business
+description: Disable a business you no longer need; Nuanom keeps it for 90 days, then deletes it for good.
+sidebar:
+  order: 8
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_delete_business_1_delete_button from '~/assets/merchant/delete-business/1-delete-button.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Deleting a business turns it off straight away and deletes it for good after 90 days.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+- Your balance must be GH₵ 5 or less. Withdraw your money first. See [Your balance](/merchant/money/balance/).
+- If you're on a paid plan, it must end within 7 days.
+- The passcode goes to the shop owner's mobile number (the number that created the business). Have that phone with you.
+</BeforeYouBegin>
+
+<Aside type="danger">
+After you delete a business, its website stops working, its WhatsApp AI is disconnected and its address (slug) is freed. Only Nuanom support can bring it back within the 90 days.
+</Aside>
+
+## Delete your business
+
+<Steps>
+
+1. Go to <UiPath path="Business › Settings" />. On merchant.nuanom.com, click **Settings** in the menu.
+
+2. Scroll to the bottom and tap **Delete** followed by your business name, for example **Delete Gadgets Shop**.
+
+   <Screenshot src={shot_merchant_delete_business_1_delete_button} alt="Bottom of the Settings screen with the red Delete Gadgets Shop button circled" />
+
+3. Read the message, then tap **Delete Business**.
+
+4. Enter the **Passcode (required)** sent to the owner's mobile number.
+
+   {/* screenshot: merchant/delete-business/2-passcode | phone | Delete Business screen with the passcode box and the Delete Business button */}
+
+5. Tap **Delete Business**.
+
+</Steps>
+
+## What happens next
+
+- The business is disabled and shows **DISABLED** on the **Business** tab.
+- The owner gets an SMS and a notification with the date it will be deleted.
+- Customers can no longer open its website or app or place orders.
+
+<Aside type="note">
+If you see a message about your balance or your plan, do that first, then try again.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Switch business" href="/merchant/shop/switch-business/" />
+	<LinkCard title="Troubleshooting" href="/help/troubleshooting/" />
+</CardGrid>

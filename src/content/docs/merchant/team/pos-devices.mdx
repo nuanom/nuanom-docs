@@ -1,0 +1,87 @@
+---
+title: Set up POS devices
+description: Create a POS device for each staff member or counter, and choose its roles so staff see and do only what they need.
+sidebar:
+  order: 1
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_pos_devices_1_all_pos from '~/assets/merchant/pos-devices/1-all-pos.webp';
+import shot_merchant_pos_devices_2_create from '~/assets/merchant/pos-devices/2-create.webp';
+import shot_merchant_pos_devices_3_device from '~/assets/merchant/pos-devices/3-device.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+A POS (point of sale) device is how your staff sell for your shop: they use the **Nuanom POS** app on a phone or tablet, or pos.nuanom.com on a computer. You create one POS device for each staff member or counter and choose what it can do.
+
+<BeforeYouBegin>
+- You need to be the shop owner.
+- How many POS devices you can have depends on your plan: Free 1, Basic 3-Months 3, Pro 30, Pro+ 120. See [Plans and upgrading](/start/plans/).
+- Decide a name for each device. Staff names work well, for example **Afia** or **Kofi**, or a counter, for example **Counter 1**.
+</BeforeYouBegin>
+
+## Create a POS device
+
+<Steps>
+
+1. Go to <UiPath path="Business › POS" />. On merchant.nuanom.com, click **POS** in the menu. You see **All POS**.
+
+2. Tap **+** at the top right (or **Create your first POS** if you have none).
+
+   <Screenshot src={shot_merchant_pos_devices_1_all_pos} alt="All POS listing Afia (Orders Manager, Products Manager, WhatsApp AI Manager) and Counter 1 (Orders Viewer), with the + button circled at the top right" />
+
+3. Enter a **Name**, for example **Afia**.
+
+4. Under **Roles**, tap each role this device needs (see the table below).
+
+   <Screenshot src={shot_merchant_pos_devices_2_create} alt="Create POS screen with Name 'Afia', Orders Manager, Products Manager and WhatsApp AI Manager ticked, and the Create button circled at the top right" />
+
+5. Tap **Create**. You'll see "POS created successfully".
+
+</Steps>
+
+If you've reached your plan's limit, you'll see a message like "Your free plan allows 1 POS device." Upgrade to add more.
+
+## Roles
+
+With no roles, a device can create orders and see only the orders it made. Add roles for more:
+
+| Role | What the device can do |
+| --- | --- |
+| **Orders Manager** | See all the shop's orders, and approve, pack (Confirm Packaging Completed), deliver (Confirm Delivery) and cancel them. Create and complete batches. Its own PAID DIRECT orders don't need approval. Gets every order notification. |
+| **Orders Viewer** | See all the shop's orders, batches and abandoned carts, without changing them. |
+| **Products Manager** | See, add and edit the shop's products. |
+| **Products Viewer** | See the shop's products without editing them. |
+| **WhatsApp AI Manager** | Read, reply to and resolve the shop's WhatsApp AI conversations. Gets WhatsApp AI alerts. |
+
+<Aside type="caution">
+A device without **Orders Manager** that creates a PAID DIRECT order has to wait for you to approve it. See [Approve orders from POS](/merchant/orders/approve-pos-orders/).
+</Aside>
+
+## Change or delete a device
+
+Tap the device in **All POS** to see its **Name**, **Roles** and **Reconciliation Summary**. Then:
+
+- **Update POS**: change the name or roles, then tap **Save**. Changing the roles signs the device out of POS, so staff need a new **Log In POS** code to log in again. See [Log in a POS device](/merchant/team/log-in-a-device/).
+- **Log Out POS**: sign the device out. Staff need a new code to log in again.
+- **Delete POS**: remove the device for good. This can't be undone.
+
+<Screenshot src={shot_merchant_pos_devices_3_device} alt="POS device Afia showing its Name, its Roles (Orders Manager, Products Manager, WhatsApp AI Manager) and its Reconciliation Summary (Total Orders 0, Total Amount GHS 0)" />
+
+## What happens next
+
+Log the device in, so staff can start selling: see [Log in a POS device](/merchant/team/log-in-a-device/). What staff see depends on the roles: see [Find and manage orders](/pos/manage-orders/).
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Log in a POS device" href="/merchant/team/log-in-a-device/" />
+	<LinkCard title="Reconcile a POS device" href="/merchant/team/reconcile/" />
+	<LinkCard title="Running a team" href="/together/running-a-team/" />
+	<LinkCard title="The POS app" href="/pos/" />
+</CardGrid>

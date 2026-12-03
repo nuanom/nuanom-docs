@@ -1,0 +1,61 @@
+---
+title: Add an announcement bar
+description: Show short messages, like free delivery or a sale, in a bar at the top of your website and app.
+sidebar:
+  order: 4
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_announcement_bar_1_menu from '~/assets/merchant/announcement-bar/1-menu.webp';
+import shot_merchant_announcement_bar_2_messages from '~/assets/merchant/announcement-bar/2-messages.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+The announcement bar is a thin bar at the top of your home page, on your website and app. It shows up to five short messages, one after another.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+- Your messages, for example "Same or next day deliveries" or "Nationwide delivery".
+</BeforeYouBegin>
+
+## Add your messages
+
+<Steps>
+
+1. Go to <UiPath path="Business › Customize" /> (on the website, **Customize** in the menu). Pick the theme you're working on.
+
+2. Open the actions menu (the circle with three dots) and tap **Announcement bar**.
+
+   <Screenshot src={shot_merchant_announcement_bar_1_menu} alt="Customize actions menu open over the preview, with Announcement bar circled" />
+
+3. Turn on **Enabled**.
+
+4. Tap **Add Message**, type your **Message**, then tap **Add**.
+
+   <Screenshot src={shot_merchant_announcement_bar_2_messages} alt="Announcement Bar screen with Enabled turned on, a preview of the bar, the messages 'Same or next day deliveries' and 'Nationwide delivery', and Add Message" />
+
+5. Add more messages if you like, up to five. To reorder them, touch and hold one and drag it. To change or remove one, tap it.
+
+6. Go back to **Customize** and tap **Publish**.
+
+</Steps>
+
+<Aside type="caution">
+Your messages go into the theme's draft. Customers only see them after you tap **Publish**.
+</Aside>
+
+## What happens next
+
+Customers see the bar at the top of your home page, on your website and in your shop's own app. To hide it, turn off **Enabled** and publish.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Add hero banners" href="/merchant/website/hero-banners/" />
+	<LinkCard title="Run a shop sale" href="/merchant/products/shop-sale/" />
+</CardGrid>

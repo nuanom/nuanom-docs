@@ -1,0 +1,150 @@
+---
+title: Add a product
+description: Add a product with photos, a name and description (AI can write them), variants like colour and size, prices and stock, so customers can buy it.
+sidebar:
+  order: 1
+---
+
+import { Steps, Tabs, TabItem, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_add_a_product_1_products_plus from '~/assets/merchant/add-a-product/1-products-plus.webp';
+import shot_merchant_add_a_product_1_products_create from '~/assets/merchant/add-a-product/1-products-create.webp';
+import shot_merchant_add_a_product_2_images from '~/assets/merchant/add-a-product/2-images.webp';
+import shot_merchant_add_a_product_3_name_description from '~/assets/merchant/add-a-product/3-name-description.webp';
+import shot_merchant_add_a_product_4_variant from '~/assets/merchant/add-a-product/4-variant.webp';
+import shot_merchant_add_a_product_5_price from '~/assets/merchant/add-a-product/5-price.webp';
+import shot_merchant_add_a_product_6_save from '~/assets/merchant/add-a-product/6-save.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+A product is something you sell, like a phone or a dress. Each product has photos, a name, variants (like colour or size) and a price and stock count for each variant.
+
+<iframe width="100%" style="aspect-ratio: 16/9;" src="https://www.youtube.com/embed/f0GGhBnnJHo" title="How to upload products to your shop" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+- Clear, well-lit photos of the product. You need at least one; you can add up to 20.
+- The price and how many you have of each variant, for example **Black — GH₵ 850, 10 in stock**.
+- Your plan's product limit: Free has up to 25 products, Basic 3-Months up to 400, Pro and Pro+ up to 4,800. See [Plans and upgrading](/start/plans/).
+</BeforeYouBegin>
+
+## 1. Start a new product
+
+<Tabs syncKey="device">
+<TabItem label="Phone app">
+
+Go to the **Products** tab and tap **+** at the top right. The **Create Product** screen opens.
+
+<Screenshot src={shot_merchant_add_a_product_1_products_plus} alt="Products tab listing 297 products, with the + button at the top right circled" />
+
+</TabItem>
+<TabItem label="Computer">
+
+Click **Products** in the menu, then click **Create** at the top right.
+
+<Screenshot src={shot_merchant_add_a_product_1_products_create} alt="merchant.nuanom.com Products page of Gadgets Shop listing 297 products, with the Create button at the top right circled" device="computer" />
+
+</TabItem>
+</Tabs>
+
+## 2. Fill in the product
+
+<Steps>
+
+1. Add your photos at the top. The first photo is the main one. On the phone you can also add one video.
+
+   <Screenshot src={shot_merchant_add_a_product_2_images} alt="Product screen with two photos of the DELBEST Q20 jump starter added, Add image and Add video, the name and description below, and the AI box at the bottom" />
+
+2. Tap **Name and description (required)**. On **Product Name & Description**:
+   - Enter the **Name (required)**, for example **DELBEST Q20 26000mAh Multi Function Lithium Jump Starter Kit**.
+   - Add a **Description (recommended)**, for example "Jumps all vehicles up to 6.7L in displacement."
+   - Add a **Brand (optional)**. If you add a brand, leave it out of the name, or it shows twice. Here the brand, DELBEST, is already in the name, so **Brand** stays empty.
+
+   Then tap the tick (✓) at the top right.
+
+   <Screenshot src={shot_merchant_add_a_product_3_name_description} alt="Product Name & Description screen with the jump starter's Name and Description filled in, a Generate with AI button above each, Brand left empty, and the tick at the top right" />
+
+3. Tap **Set Department / Category** and pick where the product belongs, for example **Electronics**. See [Organize products into departments and categories](/merchant/products/departments-categories/).
+
+4. Tick **Preorder** if customers order it before you have it in stock. Tick **Unavailable online (in store only)** if you only sell it in your shop.
+
+5. Under **Variants (required)**, tap **Add**. Pick a variant under **Select Variant (required)**, for example **Color**, and enter its choices, for example **Black** and **White**. Tap **Add choice** for each extra choice, then tap the tick (✓).
+
+   <Screenshot src={shot_merchant_add_a_product_4_variant} alt="Product Variant screen with Color selected, Choice 1 Black and Choice 2 White, Add choice below and the tick at the top right" />
+
+   Every product needs at least one variant with one choice. If it has none, use something like **Size: One size**.
+
+6. Under **Price & Availability**, tap **Add**. Pick the variant choices, then enter:
+   - **Quantity (required)**: how many you have.
+   - **Price in GHS (required)**, for example 850.
+   - Any of the optional prices: **Sale Price in GHS** (with **On Sale** turned on), for example 700, **Wholesale Price Tier 1 in GHS** to **Tier 3**, and **Cost Price in GHS** (only you see it).
+   - A **Stock Keeping Unit (optional)**: type your own or tap **Generate SKU**.
+   - A **Barcode (optional)**: type it or tap **Scan Barcode**.
+
+   Then tap the tick (✓).
+
+   <Screenshot src={shot_merchant_add_a_product_5_price} alt="Price & Availability screen for Color Black: Quantity 10, Price in GHS 850, On Sale on, Sale Price 700 and Wholesale Price Tier 1 800" />
+
+7. Repeat step 6 for each combination you sell, for example **White**.
+
+8. Save the product: on the phone, tap the tick (✓) at the top right; on the computer, click **Save**.
+
+   <Screenshot src={shot_merchant_add_a_product_6_save} alt="Product screen for the DELBEST Q20 jump starter with its photos, name and description, and the AI box at the bottom" />
+
+</Steps>
+
+<Aside type="caution">
+Once you've added a price, you can't change the variants, only add to them. To change them, remove all prices (and turn off variant photos) first.
+</Aside>
+
+## Let AI write the name and description
+
+On **Product Name & Description**, tap **Generate with AI** above the name or the description. The AI looks at your first photo. Tap **Accept** to use what it wrote. For the description, enter a name first.
+
+<video autoplay loop muted playsinline width="720" height="720" style="max-width: 100%; height: auto;">
+  <source src="https://nuanom.com/assets/ai-descriptions_720p.mp4" type="video/mp4" />
+  Your browser does not support the video tag.
+</video>
+
+You can also use the AI box at the bottom of the screen, **Describe your product**. Tell it about the product or send photos, and it fills in the form for you. Check what it filled in before you save.
+
+<Aside type="note">
+The AI can also make product photos. You get some free AI photos each week; the box shows how many are left. Extra ones are charged to your shop balance, and the AI asks you first.
+</Aside>
+
+## Show a photo for each colour
+
+<Steps>
+
+1. Next to a variant, tap the photo icon.
+
+2. Turn on **Show images?**.
+
+3. Add photos for each choice, for example the black jump starter under **Black**. Then tap the tick (✓).
+
+   {/* screenshot: merchant/add-a-product/7-variant-images | phone | Color images screen with Show images? on and photos under Black and Blue */}
+
+</Steps>
+
+Only one variant per product can have its own photos.
+
+## What happens next
+
+- Customers see the product on your website and app. Customers with your shop's own app (Pro+) get a **New products** notification a little later. **Preorder** products show a **PREORDER** label. In-store-only products show "Available in store only, not for online orders." and can't be added to the cart.
+- Your staff can sell it in the [POS app](/pos/take-an-order/), and you can add it when you [create an order](/merchant/orders/create-an-order/).
+- The WhatsApp AI can tell customers about it and take orders for it.
+- When a product sells, its stock goes down by itself. At 0 it shows **OUT OF STOCK**.
+
+If you've reached your plan's limit, saving shows "Too many products". Upgrade, or delete products you no longer sell.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Share your shop and products" href="/merchant/website/share-links/" />
+	<LinkCard title="Edit or delete a product" href="/merchant/products/edit-or-delete/" />
+	<LinkCard title="Organize products into departments and categories" href="/merchant/products/departments-categories/" />
+	<LinkCard title="Import or export products" href="/merchant/products/import-export/" />
+</CardGrid>

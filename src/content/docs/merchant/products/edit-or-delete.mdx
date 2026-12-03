@@ -1,0 +1,92 @@
+---
+title: Edit or delete a product
+description: Change a product's photos, prices or stock, update many prices at once, repost it, or delete it when you stop selling it.
+sidebar:
+  order: 2
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_edit_or_delete_1_products_list from '~/assets/merchant/edit-or-delete/1-products-list.webp';
+import shot_merchant_edit_or_delete_2_edit_price from '~/assets/merchant/edit-or-delete/2-edit-price.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+You can change anything about a product after you add it. Changes save by themselves.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+- A product to change. See [Add a product](/merchant/products/add-a-product/).
+</BeforeYouBegin>
+
+## Edit a product
+
+<Steps>
+
+1. Go to **Products** and tap the product. Use **Filters** or search to find it. See [Find products](/merchant/products/find-products/).
+
+   <Screenshot src={shot_merchant_edit_or_delete_1_products_list} alt="Products tab listing 297 products with OUT OF STOCK and AVAILABLE labels and prices, such as the DELBEST Q20 jump starter at GHS 700 (was GHS 850), with Filters at the top" />
+
+2. Make your changes: photos, name and description, department, **Preorder**, variants or prices.
+
+3. To change a price or stock count, tap its row under **Price & Availability**, change it, then tap the tick (✓).
+
+   <Screenshot src={shot_merchant_edit_or_delete_2_edit_price} alt="Update Price & Availability screen for Color Black with the Quantity (required) box, 10, circled, then Price 850, On Sale on and Sale Price 700" />
+
+</Steps>
+
+Your changes save as you make them. You don't need a Save button.
+
+<Aside type="tip">
+Ask the AI box at the bottom of the product, **Ask for a change**: "Make the sale price GH₵ 650 and add 5 White in stock." It can change prices, stock, sizes, the description or photos.
+</Aside>
+
+## Change many prices at once
+
+If a product has more than one price row, tap **Bulk** next to **Price & Availability**. On **Bulk Update Prices**, fill in only what you want to change, for example **Update Price in GHS** or **On Sale**, then tap the tick (✓). Empty boxes keep their current values.
+
+{/* screenshot: merchant/edit-or-delete/3-bulk | phone | Bulk Update Prices screen with Update Price in GHS filled in */}
+
+## Remove one price row
+
+Tap the row under **Price & Availability**, tap **Delete** at the bottom, then confirm.
+
+## Repost a product
+
+Reposting brings a product back to the top as if it were new. Tap **Repost** at the bottom of the product, then **Repost** again. Customers with your shop's own mobile app get a notification a little later.
+
+## Delete a product
+
+<Steps>
+
+1. Open the product and scroll to the bottom.
+
+2. Tap **Delete**, then tap **Delete** again in **Delete product?**.
+
+   {/* screenshot: merchant/edit-or-delete/4-delete | phone | The Delete product? dialog with Cancel and Delete */}
+
+</Steps>
+
+<Aside type="caution">
+Deleting can't be undone. To stop selling something for a while, set its quantity to 0 instead: it shows **OUT OF STOCK** and you keep the product.
+</Aside>
+
+## See what changed
+
+Tap **View Logs** at the bottom of a product to see its history of changes.
+
+## What happens next
+
+- Customers see the new photos, prices and stock on your website and app straight away.
+- The POS app and the WhatsApp AI use the new prices and stock too.
+- A deleted product disappears from your website, app and POS.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Run a shop sale" href="/merchant/products/shop-sale/" />
+	<LinkCard title="Find products" href="/merchant/products/find-products/" />
+</CardGrid>

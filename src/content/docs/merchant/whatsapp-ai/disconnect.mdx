@@ -1,0 +1,49 @@
+---
+title: Disconnect WhatsApp
+description: Stop the WhatsApp AI Assistant answering your shop's WhatsApp number by disconnecting it from Nuanom.
+sidebar:
+  order: 4
+---
+
+import { Steps, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="basic" />
+
+Disconnect your number when you want to answer customers yourself again, or to change the number the AI uses.
+
+<BeforeYouBegin>
+- You need to be the shop owner. POS devices can't disconnect WhatsApp.
+</BeforeYouBegin>
+
+<Steps>
+
+1. Go to <UiPath path="Business › WhatsApp AI Assistant" />. On merchant.nuanom.com, click **WhatsApp AI** in the menu.
+
+2. Tap **Disconnect** at the top right.
+
+   {/* screenshot: merchant/disconnect/1-disconnect | phone | WhatsApp AI with the green dot and Disconnect at the top right highlighted */}
+
+3. The message says which number you're disconnecting. Tap **Disconnect**.
+
+   {/* screenshot: merchant/disconnect/2-confirm | phone | Disconnect WhatsApp dialog "You are about to disconnect 0241234567 from WhatsApp." with Disconnect highlighted */}
+
+</Steps>
+
+The dot next to **WhatsApp AI** turns red, and **Connect** shows again.
+
+## What happens next
+
+- **Customers**: their messages reach your WhatsApp as normal, but the AI no longer answers.
+- **You**: your past conversations stay on the WhatsApp AI screen. You can't send messages from Nuanom until you connect again ("WhatsApp is disconnected. Reconnect it to send messages.").
+- To use the AI again, or with another number, see [Connect your WhatsApp number](/merchant/whatsapp-ai/connect/).
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Connect your WhatsApp number" href="/merchant/whatsapp-ai/connect/" />
+	<LinkCard title="WhatsApp AI Assistant" href="/merchant/whatsapp-ai/" />
+</CardGrid>

@@ -1,0 +1,84 @@
+---
+title: Troubleshooting
+description: Fixes for common problems in the Nuanom apps, with the exact messages you see, from a missing passcode to a failed withdrawal.
+sidebar:
+  order: 1
+---
+
+import { Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import UiPath from '~/components/UiPath.astro';
+
+Find the message you see, then follow the fix. Still stuck? [Contact support](/help/contact-support/).
+
+## The passcode didn't arrive
+
+You signed in with your mobile number but no SMS came.
+
+- **Wait 15 seconds.** Under the passcode, **Didn't get it?** shows two buttons: **Send on WhatsApp** and **Call me**. Each sends the same passcode another way.
+- **Check the number** on the **Verify passcode** screen. If it's wrong, close the app and start again.
+- **"… was sent a passcode less than a minute ago."** You asked for a new passcode while the last one still works. Use the last one, or **Send on WhatsApp** / **Call me**. A passcode lasts 5 minutes.
+- **"Invalid passcode for mobile …"** The passcode is wrong. Check the latest SMS and type it again. You have 3 tries.
+- **"Max attempts reached verifying …"** You typed a wrong passcode 3 times. Wait 5 minutes, then ask for a new one.
+- **"User not allowed to log in. Contact admin"** [Contact support](/help/contact-support/).
+
+See [Sign in](/start/sign-in/).
+
+## The POS login code doesn't work
+
+- **"Invalid or expired login number"** A POS **Login Code** works once, for 5 minutes. Ask the owner for a new one: they open your device in <UiPath path="Business › POS" /> and tap **Log In POS**.
+- **"Code must be exactly 8 digits"** Check you typed all 8 digits.
+- **You were logged out of POS by yourself.** Someone logged in to the same POS device somewhere else, or the owner tapped **Log Out POS**. Ask the owner for a new code.
+
+See [Get started with POS](/pos/).
+
+## You can't create an order
+
+- **"Subscription Required — A shop subscription is required to create orders."** Your paid plan has ended. Renew it on the **Plans** screen that opens (<UiPath path="Business › Settings › Upgrade" />). Your shop soon moves to the Free plan, where you can create orders again.
+- **"Business is disabled"** [Contact support](/help/contact-support/).
+- **"Minimum order amount is GHS …"** The products in the order cost less than your minimum. Add more, or change it in <UiPath path="Business › Settings › Minimum Order Values" />.
+- **"Total price must be greater than zero"** Add a product, or an amount with **Other Item(s)**.
+- **"You have too many unpaid/canceled orders. Please try again later."** The customer's number has had many orders in the last day that were never paid. Wait, or use a different customer number if it was a mistake.
+
+See [Create an order](/merchant/orders/create-an-order/).
+
+## Your WhatsApp AI disconnected
+
+You got **WhatsApp disconnected** ("+233… is no longer connected."), or the reply box says **WhatsApp disconnected**.
+
+- **Your plan ended, or you're on the Free plan.** WhatsApp AI is on paid plans. After the notice "will be disconnected in 24 hours", it disconnects. Upgrade in <UiPath path="Business › Settings › Upgrade" />, then connect again.
+- **The phone unlinked it.** Someone removed the linked device in WhatsApp on the shop's phone. Connect again in <UiPath path="Business › WhatsApp AI Assistant" /> with **Connect**.
+
+When connecting, you may see:
+
+- **"WhatsApp AI is on paid plans. Upgrade in the Nuanom app (Business > Settings > Upgrade) to connect it."** Upgrade first.
+- **"Add at least one product, about info, a call contact and a WhatsApp contact before connecting the WhatsApp AI assistant"** (or some of these). Add what's missing: products, your **About** info, and the **Call Number** and **WhatsApp Number** in <UiPath path="Business › Settings › Contact Info" />.
+
+See [WhatsApp AI Assistant](/merchant/whatsapp-ai/).
+
+## A withdrawal failed
+
+- **"Withdrawal failed" notification, "Funds have been reversed."** The transfer didn't go through. The money is back in **AVAILABLE**. Check the details and try again.
+- **"Insufficient funds"** Your **AVAILABLE** balance must cover the amount plus the fee (GH₵ 2 to Mobile Money, GH₵ 10 to a bank). Money in **PENDING** can't be withdrawn yet.
+- **"Unknown MoMo account"** The number isn't registered for Mobile Money on that network. Check the number and **MoMo Network**.
+- **"Your account is not approved for withdrawals. Send your business registration details to support@nuanom.com to get approved."** On the Free plan, withdrawals need approval first. Send the details, or upgrade.
+
+See [Getting paid](/together/getting-paid/) and [Withdraw your money](/merchant/money/settlement/).
+
+## You reached your plan's limit
+
+- **"Too many products. FREE plan is limited to 25 products. Upgrade in your Nuanom app's settings or contact Nuanom support."** Each plan allows a number of products: 25 on Free, 400 on Basic 3-Months, 4,800 on Pro and Pro+. Upgrade, or delete products you no longer sell.
+- **"Your free plan allows 1 POS device. Upgrade in Business > Settings > Upgrade to add more."** Upgrade for more devices (3 on Basic 3-Months, 30 on Pro, 120 on Pro+), or delete a device you don't use.
+- **"You already have a business on FREE plan. Upgrade to a paid plan to create more businesses."** On the Free plan you can have one business.
+
+See [Plans and upgrading](/start/plans/).
+
+<Aside type="tip">
+In the Merchant app, tap the **?** icon (or **Guide**) on a screen for help with it.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Order statuses and words" href="/help/glossary/" />
+	<LinkCard title="Contact support" href="/help/contact-support/" />
+</CardGrid>

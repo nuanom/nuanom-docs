@@ -1,35 +1,54 @@
 ---
-title: User Guides
-description: All the information you need to win at e-commerce using Nuanom.
+title: Nuanom Help
+description: Step-by-step guides for the Nuanom apps — run your shop with the Merchant app, sell at the counter with POS, and deliver orders with the Carrier app.
 template: splash
 hero:
-  tagline: All the information you need to win at e-commerce using Nuanom.
-  image:
-    file: ../../assets/manage-products.png
+  title: How can we help?
+  tagline: Simple, step-by-step guides for running your shop on Nuanom — your own website and shop app, at the counter and on the road.
   actions:
-    - text: Get Started
-      link: /intro
+    - text: Set up your shop
+      link: /merchant/
       icon: right-arrow
       variant: primary
-    - text: Visit nuanom.com
-      link: https://nuanom.com
+    - text: What is Nuanom?
+      link: /start/what-is-nuanom/
+      variant: minimal
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-## Next steps
+## Who are you?
 
-<CardGrid stagger>
-	<Card title="Update shop info" icon="pencil">
-		Tell customers more about your shop and how to reach you. [Update shop info](/guides/merchant/shop-info)
+<CardGrid>
+	<Card title="I run a shop" icon="star">
+		Add products, take orders, get paid and grow — with the Merchant app or merchant.nuanom.com.
+
+		[Merchant app guides](/merchant/)
 	</Card>
-	<Card title="Customize your shop" icon="open-book">
-		Make your shop look unique. [Customize shop](/guides/merchant/customize-shop)
+	<Card title="I work at the counter" icon="list-format">
+		Take orders and payments in the shop with the POS app, using the code your shop owner gives you.
+
+		[POS app guides](/pos/)
 	</Card>
-	<Card title="Set delivery options" icon="setting">
-		Modify delivery options available to your customers at checkout. [Configure delivery options](/guides/merchant/delivery-options)
-	</Card>
-	<Card title="Upload products" icon="add-document">
-		Showcase your products and receive orders. [Add products](/guides/merchant/upload-products)
+	<Card title="I deliver orders" icon="rocket">
+		Pick up orders from shops and deliver them to customers with the Carrier app.
+
+		[Carrier app guides](/carrier/)
 	</Card>
 </CardGrid>
+
+## Popular tasks
+
+<CardGrid>
+	<LinkCard title="Add a product" description="Photos, price, variants and stock." href="/merchant/products/add-a-product/" />
+	<LinkCard title="Create an order" description="Sell in person or on WhatsApp, with a payment link or paid directly." href="/merchant/orders/create-an-order/" />
+	<LinkCard title="Manage and deliver orders" description="From a new order to packing, batches and your rider." href="/merchant/orders/deliver-orders/" />
+	<LinkCard title="Set delivery options" description="Where you deliver and what it costs." href="/merchant/shop/delivery-options/" />
+	<LinkCard title="Set up POS devices" description="Give your staff the POS app and what they're allowed to do." href="/merchant/team/pos-devices/" />
+	<LinkCard title="Withdraw your money" description="Move your balance to Mobile Money or your bank." href="/merchant/money/settlement/" />
+	<LinkCard title="Get your own shop app" description="Your shop on Google Play and the App Store, with your name, logo and colours (Pro+)." href="/merchant/website/your-own-apps/" />
+</CardGrid>
+
+## How the apps work together
+
+A customer orders on your website or your shop's own app on their phone, or chats with your WhatsApp AI. You see the order in the **Merchant app**, your staff sell at the counter with **POS**, your rider delivers it with the **Carrier app**, and the money lands in your shop's balance, ready to withdraw. [Learn how it fits together](/start/what-is-nuanom/).

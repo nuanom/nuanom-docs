@@ -1,0 +1,70 @@
+---
+title: See your reports
+description: See your sales for today, this week, month or year, download a custom date range as a CSV, and check the value of your stock.
+sidebar:
+  order: 4
+---
+
+import { Steps, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_reports_1_reports from '~/assets/merchant/reports/1-reports.webp';
+import shot_merchant_reports_2_custom from '~/assets/merchant/reports/2-custom.webp';
+import shot_merchant_reports_3_stock_value from '~/assets/merchant/reports/3-stock-value.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Reports show how much you've sold, how customers paid, and where orders came from.
+
+<BeforeYouBegin>
+- Any plan.
+</BeforeYouBegin>
+
+## Sales at a glance
+
+Go to <UiPath path="Business › Reports" />. On merchant.nuanom.com, click **Reports** in the menu.
+
+<Screenshot src={shot_merchant_reports_1_reports} alt="Reports with the Today period picker circled, the total and order count, ELECTRONIC, DIRECT and DELIVERY lines, the AI, Android, iOS, Web and POS sources, Recovered carts, and the Last 7 Days chart below" />
+
+- At the top, tap the period (**Today**, **This Week**, **This Month** or **This Year**) to change it. You see the total received and the number of orders.
+- **ELECTRONIC**: what you received from payments through Nuanom, after fees.
+- **DIRECT**: PAID DIRECT orders.
+- **DELIVERY**: delivery charges, and how many deliveries.
+- Under them, the amount and number of orders from each source: **AI** (WhatsApp AI), **Android**, **iOS**, **Web** and **POS**. **Recovered carts** shows orders placed after an abandoned cart reminder (see [Follow up abandoned carts](/merchant/orders/abandoned-carts/)).
+- The chart shows **Last 7 Days**, **Last 4 Weeks**, **Last 12 Months** or **Last 10 Years**: tap its title to change it.
+- **Best Selling Last** shows your best-selling products. It updates every 4 hours.
+
+## Custom report (CSV)
+
+<Steps>
+
+1. On **Reports**, under **More Reports**, tap **Custom Report**.
+
+2. Choose the **From** and **To** dates, for example 25 Nov 2026 to 2 Dec 2026.
+
+   <Screenshot src={shot_merchant_reports_2_custom} alt="Custom Report with From 25 Nov 2026 and To 2 Dec 2026, the Total with ELECTRONIC, DIRECT, DELIVERY and each source, and the start of the Daily Breakdown chart" />
+
+3. You see the totals, a **Daily Breakdown** chart and the **Products Sold**.
+
+4. Tap **Download CSV** under the chart to get the daily breakdown as a spreadsheet, or the one under **Products Sold** for the products list. Open it in Excel or Google Sheets.
+
+</Steps>
+
+## Stock value
+
+On **Reports**, under **More Reports**, tap **Stock Value**. Under **Inventory Overview** you see:
+
+- **Total Stock Value**: what all your stock is worth at your prices.
+- **Total Products**, **Product Listings**, **Listings on Sale**, **Out of Stock** and **Total Quantity**.
+
+<Screenshot src={shot_merchant_reports_3_stock_value} alt="Stock Value's Inventory Overview: Total Stock Value GHS 15,578,805, Total Products 297, Product Listings 1472, Listings on Sale 95 (green), Out of Stock 714 (red) and Total Quantity 6301" />
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Check your balance" href="/merchant/money/balance/" />
+	<LinkCard title="Find an order" href="/merchant/orders/find-orders/" />
+</CardGrid>

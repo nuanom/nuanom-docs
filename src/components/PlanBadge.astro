@@ -1,0 +1,13 @@
+---
+// Which plans a feature is on: the lowest plan that has it.
+// Plans: Free, Basic 3-Months, Pro and Pro+.
+import { Badge } from "@astrojs/starlight/components";
+
+import { PLANS } from "../lib/labels";
+
+interface Props {
+  from: keyof typeof PLANS;
+}
+---
+
+<Badge text={PLANS[Astro.props.from]} variant="caution" size="medium" />
