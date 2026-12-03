@@ -1,0 +1,98 @@
+---
+title: Set delivery options
+description: Choose the places you deliver to and what each costs, including lower prices for bigger orders, so customers see the right delivery fee at checkout.
+sidebar:
+  order: 2
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_delivery_options_1_list from '~/assets/merchant/delivery-options/1-list.webp';
+import shot_merchant_delivery_options_2_add from '~/assets/merchant/delivery-options/2-add.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Delivery options are the ways you get orders to customers and what each one costs. Customers pick one at checkout.
+
+A new business starts with three example options: **Accra, Tema & Kasoa**, **Outside Greater Accra Region** and **Pick up**. Change them to suit your shop.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+- Your delivery areas and prices, for example **Accra — GH₵ 0** (the customer pays the rider), **Outside Greater Accra Region — GH₵ 85**, **Pick up — GH₵ 0**.
+</BeforeYouBegin>
+
+## Add a delivery option
+
+<Steps>
+
+1. Go to <UiPath path="Business › Settings › Delivery Options" />. On merchant.nuanom.com, click **Settings** in the menu, then **Delivery Options**.
+
+   <Screenshot src={shot_merchant_delivery_options_1_list} alt="Delivery Options screen listing Accra (GHS 0) and Outside Greater Accra Region (GHS 85), with the Add button circled at the top right and the Ask for a change AI box at the bottom" />
+
+2. Tap **Add** at the top right.
+
+3. Enter a **Title (required)**, for example **Kumasi**, and a **Description** if you like, for example "Delivered by bus within 2 days."
+
+4. Enter the **Price in GHS (required)**. If the option is free, like **Pick up**, enter 0.
+
+   <Screenshot src={shot_merchant_delivery_options_2_add} alt="Empty Delivery Option screen with the Title (required), Description and Price in GHS (required) boxes, Add a lower price, and Add at the top right" />
+
+5. Tap **Add** at the top right.
+
+</Steps>
+
+Your delivery options save by themselves.
+
+## Charge less for bigger orders
+
+You can charge a lower delivery fee once an order's items reach an amount, for example GH₵ 40 instead of GH₵ 50 on orders from GH₵ 500.
+
+<Steps>
+
+1. Tap the delivery option to open it.
+
+2. Under **Lower price for bigger orders**, tap **Add a lower price**.
+
+3. Enter the order amount in **Orders from GHS** (for example 500) and the lower fee in **Delivery GHS** (for example 40). Enter 0 for free delivery.
+
+   {/* screenshot: merchant/delivery-options/3-lower-price | phone | Delivery Option screen for Kumasi with one lower price row: Orders from GHS 500, Delivery GHS 40 */}
+
+4. Add more rows for bigger orders if you like, for example free delivery on orders from GH₵ 1,000.
+
+5. Tap **Update** at the top right.
+
+</Steps>
+
+The list shows each lower price under the option, for example "GHS 40.00 on orders from GHS 500.00".
+
+## Change, reorder or delete options
+
+- **Change**: tap the option, make your changes, then tap **Update**.
+- **Reorder**: touch and hold an option, then drag it up or down. Customers see them in this order.
+- **Delete**: tap the option, tap **Delete** at the bottom, then tap **Delete** again.
+
+## Let the AI set them up
+
+At the bottom of the **Delivery Options** screen is an AI box, **Ask for a change**. Send it your places and fees, typed or as a photo of your price list, and say how to arrange them. It can also change fees or reset to Nuanom's defaults.
+
+For example: "Accra free, customer pays the rider. Outside Greater Accra 85 by bus. Kumasi 50, pick up free. Put pick up first."
+
+{/* screenshot: merchant/delivery-options/4-ai | phone | Delivery Options AI bar with the reply card listing the changes it made */}
+
+## What happens next
+
+- Customers see your delivery options and prices at checkout on your website and app. A lower price applies by itself when their order reaches the amount.
+- Your staff see the same options when they create an order with delivery in the [POS app](/pos/take-an-order/), and so do you when you [create an order](/merchant/orders/create-an-order/).
+- The WhatsApp AI quotes these fees to customers.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Set a minimum order and wholesale quantities" href="/merchant/shop/minimum-order/" />
+	<LinkCard title="Deliver orders" href="/merchant/orders/deliver-orders/" />
+	<LinkCard title="Add a product" href="/merchant/products/add-a-product/" />
+</CardGrid>

@@ -1,0 +1,87 @@
+---
+title: Take an order
+description: Create an order at the counter and send the customer a payment link, or record a payment you already took with PAID DIRECT.
+sidebar:
+  order: 1
+---
+
+import { Steps, Tabs, TabItem, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_pos_take_an_order_1_create_button from '~/assets/pos/take-an-order/1-create-button.webp';
+import shot_pos_take_an_order_2_add_products from '~/assets/pos/take-an-order/2-add-products.webp';
+import shot_pos_take_an_order_3_delivery from '~/assets/pos/take-an-order/3-delivery.webp';
+import shot_pos_take_an_order_4_paid_direct from '~/assets/pos/take-an-order/4-paid-direct.webp';
+import shot_pos_take_an_order_5_create from '~/assets/pos/take-an-order/5-create.webp';
+
+<AppBadge app="pos" /> <PlanBadge from="free" />
+
+Create an order for a customer in the shop or on the phone. Either send them a payment link, or mark it **PAID DIRECT** when they've already paid you (cash or Mobile Money to the shop) and send a receipt.
+
+<BeforeYouBegin>
+- Any POS device can take orders. No role is needed.
+- The shop's plan must be active. If it has ended, you see **Subscription Required**: ask the owner to renew.
+- Have the customer's name and mobile number (or email) ready, for example **Ama Mensah, 0241234567**.
+</BeforeYouBegin>
+
+## Create the order
+
+<Steps>
+
+1. Open **Create Order**.
+
+   <Tabs syncKey="device">
+   <TabItem label="Phone app">
+   On **Orders**, tap the blue **+** button at the bottom right. (You can also tap **Create Order** on the **Account** tab.)
+   </TabItem>
+   <TabItem label="Computer">
+   On **Orders**, click **Create** at the top right.
+   </TabItem>
+   </Tabs>
+
+   <Screenshot src={shot_pos_take_an_order_1_create_button} alt="POS Orders tab with the blue + button at the bottom right circled (1)" />
+
+2. Under **Products (optional)**, tap **Add products**. Search or scroll, tap **Add** on each product, then tap **Done**.
+
+   <Screenshot src={shot_pos_take_an_order_2_add_products} alt="Add Products sheet searched for 'jump', with the DELBEST Q20 26000mAh Jump Starter Kit at GHS 700 and its Add button circled (2)" />
+
+3. To charge for something that isn't a product, go to **Other Item(s) (optional)** and tap **Set amount & description**. Enter the **Amount in GHS** and a **Description (optional)**.
+4. If the order will be delivered, go to **Delivery (optional)**, tap **Select delivery option**, pick one (for example **Accra**, GH₵ 0, where the customer pays the rider), add any **Delivery Info (optional)** such as "East Legon, near the A&C Mall", and tap the tick. Leave it empty if the customer takes the order with them.
+
+   <Screenshot src={shot_pos_take_an_order_3_delivery} alt="Select Delivery Option sheet with Accra (GHS 0) selected over Outside Greater Accra Region (GHS 85), and Delivery Info 'East Legon, near the A&C Mall'" />
+
+5. To give a discount, tap **No discount applied** under **Discount (optional)** and enter the amount in **Reduce by (GHS)**.
+6. Choose how the customer pays:
+   - **PAID DIRECT** off: the customer gets a payment link to pay online.
+   - **PAID DIRECT** on: the customer has already paid you. Nuanom records it and sends a receipt.
+
+   <Screenshot src={shot_pos_take_an_order_4_paid_direct} alt="Create Order scrolled down, with the PAID DIRECT switch turned on and circled (4), the 'Customer will be sent a receipt' text and TOTAL: GHS 700" />
+
+7. Enter the **Customer Name** and **Customer Mobile or Email**.
+8. Tap **Create & Send Payment Link** (or **Create & Send Receipt** when PAID DIRECT is on). You see **Order created**.
+
+   <Screenshot src={shot_pos_take_an_order_5_create} alt="Bottom of Create Order with Customer Name Ama Mensah, Customer Mobile or Email 0241234567, and Create & Send Receipt circled (5)" />
+
+</Steps>
+
+<Aside type="caution">
+Only turn on **PAID DIRECT** when you have the money in hand. It counts towards your [reconciliation](/pos/reconciliation/), and the owner checks it against what you hand over.
+</Aside>
+
+## What happens next
+
+- **Payment link**: the customer gets a text (or email) from your shop with a link to pay. The order waits in **Orders › POS** as UNPAID. Once they pay, it moves to **In-Store** (no delivery) or **To Deliver** (with delivery). An order that isn't paid is canceled after about 3 hours.
+- **PAID DIRECT**: if your device has the **Orders Manager** role, the order goes straight to **In-Store** or **To Deliver**. If not, it waits in **Orders › POS** as NEEDS-APPROVAL until the owner or an Orders Manager approves it. See [Approve orders from POS](/merchant/orders/approve-pos-orders/).
+- The owner gets a notification for each new paid order, with your device's name.
+- The customer gets a link to their receipt when the order is finished (delivered or completed). A receipt also shows on the order as **View Receipt**.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Find and manage orders" href="/pos/manage-orders/" />
+	<LinkCard title="Check your reconciliation" href="/pos/reconciliation/" />
+	<LinkCard title="A walk-in sale at the counter" href="/together/counter-sale/" />
+	<LinkCard title="Order statuses" href="/merchant/orders/order-statuses/" />
+</CardGrid>

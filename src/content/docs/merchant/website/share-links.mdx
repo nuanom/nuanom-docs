@@ -1,0 +1,79 @@
+---
+title: Share your shop and products
+description: Copy or share links to your website, your links page and single products, so customers can order from a chat or a social media post.
+sidebar:
+  order: 1
+---
+
+import { Steps, Tabs, TabItem, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_share_links_1_business_links from '~/assets/merchant/share-links/1-business-links.webp';
+import shot_merchant_share_links_2_product_menu from '~/assets/merchant/share-links/2-product-menu.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+When customers ask about a product in a DM or on WhatsApp, send them its link. They can see the photos and price and order straight away. You have three kinds of links:
+
+- **Website link**: your whole shop, for example `https://gadgets.nuanom.shop` (or your own domain).
+- **Links link**: your links page (`/links`), with buttons to your website, app, WhatsApp, phone and social pages. Good for your Instagram or TikTok bio.
+- **Product link**: one product.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer. The website and links-page links are on the app's **Business** tab.
+- Products added. See [Add a product](/merchant/products/add-a-product/).
+</BeforeYouBegin>
+
+## Share your website or links page
+
+<Tabs syncKey="device">
+<TabItem label="Phone app">
+<Steps>
+
+1. Go to the **Business** tab. Under your shop's name are **LINKS LINK** and **WEBSITE LINK**.
+
+2. Tap the link you want to share.
+
+   <Screenshot src={shot_merchant_share_links_1_business_links} alt="Business tab for Gadgets Shop with the WEBSITE LINK tapped and its menu (Copy Link, Share, Preview) circled" />
+
+3. Tap **Copy Link** to paste it somewhere, or **Share** to send it in WhatsApp, Instagram or another app.
+
+</Steps>
+</TabItem>
+<TabItem label="Computer">
+
+Your website address is `https://your-slug.nuanom.shop`, or your own domain. To check it, click **Settings** in the menu, then **Domain**: the top line says "Your website opens at …". Your links page is the same address with `/links` at the end.
+
+</TabItem>
+</Tabs>
+
+## Share a product
+
+<Steps>
+
+1. Go to **Products** and open the product.
+
+2. Tap the **⋮** menu at the top right.
+
+   <Screenshot src={shot_merchant_share_links_2_product_menu} alt="Product screen for the DELBEST Q20 jump starter with the ⋮ menu open and its options Copy Link, Share Link and Preview circled" />
+
+3. Tap **Copy Link** or **Share Link**.
+
+</Steps>
+
+You'll see **Copied Link!** when you copy. Shared product links include the product's name.
+
+## What happens next
+
+- Customers who open a product link see the product on your website and can add it to their cart and order.
+- Orders from your website (and your shop's own app, on Pro+) show in your **Orders** tab, and you get a notification. See [An online order](/together/online-order/).
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Preview your website" href="/merchant/website/preview/" />
+	<LinkCard title="Add your contact info" href="/merchant/shop/contact-info/" />
+	<LinkCard title="Use your own domain" href="/merchant/website/custom-domain/" />
+</CardGrid>

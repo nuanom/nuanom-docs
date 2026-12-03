@@ -1,0 +1,127 @@
+---
+title: Find and manage orders
+description: See the orders waiting in each section, search and look back at past orders, and approve, pack, deliver or cancel them if your role allows.
+sidebar:
+  order: 2
+---
+
+import { Steps, Tabs, TabItem, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_pos_manage_orders_1_sections from '~/assets/pos/manage-orders/1-sections.webp';
+import shot_pos_manage_orders_2_order from '~/assets/pos/manage-orders/2-order.webp';
+import shot_pos_manage_orders_3_confirm from '~/assets/pos/manage-orders/3-confirm.webp';
+
+<AppBadge app="pos" /> <PlanBadge from="free" />
+
+The **Orders** tab shows orders that still need something done, in sections. What you see and can do depends on your device's roles.
+
+<BeforeYouBegin>
+- No role: you see only the orders your device created.
+- **Orders Viewer**: you see all the shop's orders, but can't change them.
+- **Orders Manager**: you see all the shop's orders and can approve, pack, deliver and cancel them.
+- Don't see what you need? Ask the owner to add the role to your device. See [Set up POS devices](/merchant/team/pos-devices/).
+</BeforeYouBegin>
+
+## The Orders sections
+
+Swipe along the sections at the top of **Orders**. Each shows how many orders are in it.
+
+| Section | What's in it |
+| --- | --- |
+| **POS** (UNPAID) | Orders waiting for payment, and PAID DIRECT orders waiting for approval. |
+| **In-Store** (PREPARING) | Paid orders without delivery, being got ready for the customer. |
+| **To Deliver** (NEW/PREORDER) | Paid orders with delivery, waiting to be packed. |
+| **Delivering** (PICKED) | Orders a rider has picked up. Only shows when there are some. |
+| **Batches** (PROCESSING) | Orders grouped for packing. Only with **Orders Viewer** or **Orders Manager**. |
+| **Abandoned** (NOT ORDERED) | Customers' carts that weren't ordered. Only with **Orders Viewer** or **Orders Manager**. |
+
+The number on the **Orders** tab (or next to **Orders** in the menu on a computer) is the total waiting in these sections, not counting Abandoned.
+
+<Screenshot src={shot_pos_manage_orders_1_sections} alt="POS Orders tab with the section menu (POS, In-Store, To Deliver) circled (1), and one NEEDS-APPROVAL PAID DIRECT order for Ama Mensah, GHS 700, under POS" />
+
+## Open an order
+
+Tap an order to see the customer, products, total and status. A box near the top says where the order is and what happens next, for example "Packaged and dispatched" and "Next: Confirm delivery".
+
+At the bottom you can:
+
+- Tap **View QR Code** or **Copy Order Link** to share the order with the customer.
+- Tap **View Logs** to see everything that happened to the order.
+- Tap **View Receipt** once there is one.
+
+<Screenshot src={shot_pos_manage_orders_2_order} alt="A COMPLETED order's page showing 'Packaged and dispatched, Next: Confirm delivery', the customer 0241234567 (Ama) and two products" />
+
+## What each role can do with an order
+
+| Button | When it shows | Who sees it |
+| --- | --- | --- |
+| **Approve Order** | A PAID DIRECT order waiting for approval (NEEDS-APPROVAL). | Orders Manager |
+| **Confirm Packaging Completed** | A delivery order that's paid and waiting to be packed. | Orders Manager |
+| **Confirm Delivery** | An order that's ready for the customer or out with a rider. | Orders Manager |
+| **Cancel & Recreate** | An order that isn't paid, is waiting for approval, or is being prepared, and has no shipment. Cancels it and opens a new one with the same details for you to fix. | Orders Manager, or the device that created it |
+| **Cancel** | Most orders until they're finished. | Orders Manager (any order), or the device that created it (until it's finished) |
+
+If you don't see **Approve Order**, ask the owner for the **Orders Manager** role.
+
+### Approve, pack or deliver an order
+
+<Steps>
+
+1. Open the order.
+2. Tap **Approve Order**, **Confirm Packaging Completed** or **Confirm Delivery**.
+3. Tap **Yes, Approve**, **Yes, Completed** or **Yes, Delivered** to confirm.
+
+   <Screenshot src={shot_pos_manage_orders_3_confirm} alt="'Are you sure?' dialog after Confirm Delivery, saying it will mark the order as DELIVERED and send the customer a notification, with Yes, Delivered circled (3)" />
+
+</Steps>
+
+<Aside type="caution">
+Cancelling a paid order refunds the customer everything they paid, taken from the shop's balance.
+</Aside>
+
+### Batches
+
+With **Orders Manager**, you can also make batches in **Batches**: **Create Batch** and **Create Preorder Batch**, then **Confirm Packaging Completed** or **Remove Batch** on a batch. See [Deliver orders](/merchant/orders/deliver-orders/).
+
+## Search and history
+
+<Tabs syncKey="device">
+<TabItem label="Phone app">
+<Steps>
+
+1. To find an order, tap the magnifying glass at the top right of **Orders**, enter the customer's **Mobile, email or order number**, and tap **Search**.
+2. To see finished orders, tap the clock at the top left. **Order History** opens. With **Orders Viewer** or **Orders Manager**, tap the filter button to filter by status, source and date.
+
+</Steps>
+</TabItem>
+<TabItem label="Computer">
+<Steps>
+
+1. To find an order, click the magnifying glass at the top right of **Orders**, enter the customer's **Mobile, email or order number**, and click **Search**.
+2. To see finished orders, click the clock at the top right. **Order History** opens. Click the filter button to filter by status and date.
+
+</Steps>
+</TabItem>
+</Tabs>
+
+Without an orders role, history shows only your device's completed and delivered orders.
+
+## What happens next
+
+- **Approve Order**: the order moves to **In-Store** or **To Deliver**, and the owner gets a "New order" notification saying who approved it.
+- **Confirm Packaging Completed**: the order is marked COMPLETED and the customer gets a link to their receipt.
+- **Confirm Delivery**: the order is marked DELIVERED and the customer gets a message with their receipt.
+- Every action is added to the order's logs with your device's name.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Order statuses" href="/merchant/orders/order-statuses/" />
+	<LinkCard title="Approve orders from POS (for owners)" href="/merchant/orders/approve-pos-orders/" />
+	<LinkCard title="Take an order" href="/pos/take-an-order/" />
+	<LinkCard title="An online order, start to finish" href="/together/online-order/" />
+</CardGrid>

@@ -1,0 +1,60 @@
+---
+title: Pay with a payment link
+description: Pay for an order a shop created for you, using the link they sent by text message or email.
+sidebar:
+  order: 5
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import PlanBadge from '~/components/PlanBadge.astro';
+
+**For shop owners:** when you create an order in the Merchant app or POS and tap **Create & Send Payment Link**, this is what your customer gets.
+
+<PlanBadge from="free" />
+
+A payment link is a link to your order on the shop's website. You open it and pay. You don't need to log in or have an app.
+
+## What you get
+
+A text message to the mobile number the shop entered (or an email, if they entered an email), like this:
+
+> Kofi Gadgets order. Pay using link below.
+> Order info: https://kofigadgets.nuanom.shop/account/orders/…
+
+## Pay
+
+<Steps>
+
+1. Tap the link. Your order opens on the shop's website, with the products, delivery and **Total**, marked **NOT PAID**.
+
+   {/* screenshot: customers/payment-links/1-order | phone | an UNPAID order opened from a payment link on the gadgets shop website, "Draft order created / Make payment" message and NOT PAID total */}
+
+2. Check the order, then tap **Pay Now**.
+
+   {/* screenshot: customers/payment-links/2-pay-now | phone | the same order scrolled down with the Pay Now button highlighted */}
+
+3. Paystack's secure payment page opens. Pay with Mobile Money or a card, and approve the payment on your phone if asked.
+4. Paystack brings you back to your order. It now shows **PAID**.
+
+</Steps>
+
+<Aside type="tip">
+Something wrong on the order, like the wrong product or price? Don't pay. Contact the shop and ask them to change it. You can also cancel it yourself with **Cancel** while it's not paid.
+</Aside>
+
+## What happens next
+
+You get a text message saying **Thanks for ordering from** the shop. The shop owner gets a **New order** notification in the Merchant app, and the order moves on like any online order. You can then track it and get your receipt.
+
+<Aside type="note">
+If the shop marked the order **PAID DIRECT** (you paid them in cash or by Mobile Money directly), you don't get a payment link. You get a text message with a link to your receipt once the shop completes the order.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Track an order and get a receipt" href="/customers/track-an-order/" />
+	<LinkCard title="Create an order" href="/merchant/orders/create-an-order/" />
+	<LinkCard title="Take an order on POS" href="/pos/take-an-order/" />
+	<LinkCard title="Glossary" href="/help/glossary/" />
+</CardGrid>

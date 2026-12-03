@@ -1,0 +1,69 @@
+---
+title: Preview your website
+description: Open your live website or a single product page to see what customers see.
+sidebar:
+  order: 2
+---
+
+import { Steps, Tabs, TabItem, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_preview_1_preview from '~/assets/merchant/preview/1-preview.webp';
+import shot_merchant_preview_2_view_live_site from '~/assets/merchant/preview/2-view-live-site.webp';
+import shot_merchant_preview_3_product_preview from '~/assets/merchant/preview/3-product-preview.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Check your website as customers see it, for example after you add products or change your theme.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+</BeforeYouBegin>
+
+## Open your website
+
+<Tabs syncKey="device">
+<TabItem label="Phone app">
+<Steps>
+
+1. Go to the **Business** tab and tap your **WEBSITE LINK**.
+
+2. Tap **Preview**. Your website opens inside the app.
+
+   <Screenshot src={shot_merchant_preview_1_preview} alt="Business tab for Gadgets Shop with the WEBSITE LINK menu open (Copy Link, Share, Preview) and Preview circled" />
+
+</Steps>
+</TabItem>
+<TabItem label="Computer">
+<Steps>
+
+1. Click **Customize** in the menu.
+
+2. Click the actions menu (the circle with three dots) at the top right, then **View live site**.
+
+   <Screenshot src={shot_merchant_preview_2_view_live_site} alt="Customize screen with the actions menu open and View live site circled at the bottom of the menu" device="computer" />
+
+</Steps>
+</TabItem>
+</Tabs>
+
+## Open one product
+
+Open the product in **Products**, tap the **⋮** menu at the top right, then tap **Preview**.
+
+<Screenshot src={shot_merchant_preview_3_product_preview} alt="The DELBEST Q20 26000mAh Jump Starter Kit page on the Gadgets Shop website, priced GHS 700, with the ADD TO CART button circled" />
+
+<Aside type="tip">
+If your shop has [its own app](/merchant/website/your-own-apps/) (Pro+), the app shows the same published theme, products and banners.
+
+To see theme changes before they go live, use the preview in **Customize** instead. Preview and **View live site** show only what's published. See [Customize your website](/merchant/website/customize/).
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Customize your website" href="/merchant/website/customize/" />
+	<LinkCard title="Share your shop and products" href="/merchant/website/share-links/" />
+</CardGrid>

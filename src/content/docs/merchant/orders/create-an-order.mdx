@@ -1,0 +1,116 @@
+---
+title: Create an order
+description: Make an order for a customer in the shop or on WhatsApp, then send them a payment link or record that they've already paid you (PAID DIRECT).
+sidebar:
+  order: 1
+---
+
+import { Steps, Tabs, TabItem, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_create_an_order_1_plus_button from '~/assets/merchant/create-an-order/1-plus-button.webp';
+import shot_merchant_create_an_order_2_add_products from '~/assets/merchant/create-an-order/2-add-products.webp';
+import shot_merchant_create_an_order_3_delivery from '~/assets/merchant/create-an-order/3-delivery.webp';
+import shot_merchant_create_an_order_4_paid_direct from '~/assets/merchant/create-an-order/4-paid-direct.webp';
+import shot_merchant_create_an_order_5_create from '~/assets/merchant/create-an-order/5-create.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Customers usually order on your website or app. You can also make an order for them yourself: for a customer at your counter, or one who ordered by phone or WhatsApp. Your staff do the same in the POS app (see [Take an order](/pos/take-an-order/)).
+
+When you create an order, you choose how the customer pays:
+
+- **Payment link**: Nuanom texts (or emails) the customer a link. They pay on the order's page.
+- **PAID DIRECT**: the customer has already paid you another way, for example cash or Mobile Money to your own number. Nuanom just records the order and sends a receipt.
+
+<BeforeYouBegin>
+- Any plan. Your plan must not have expired: if it has, the app says **Subscription Required** and opens your plans.
+- Add your products first (see [Add a product](/merchant/products/add-a-product/)). For something that isn't in your shop yet, use **Other Item(s)**.
+- For delivery, set up your delivery options (see [Set delivery options](/merchant/shop/delivery-options/)).
+- Have the customer's name and mobile number (or email) ready.
+</BeforeYouBegin>
+
+## Create the order
+
+<Steps>
+
+1. Open the create order screen.
+
+   <Tabs syncKey="device">
+   <TabItem label="Phone app">
+   Go to the **Orders** tab and tap **+** at the top right.
+   </TabItem>
+   <TabItem label="Computer">
+   On merchant.nuanom.com, click **Orders** in the menu, then click **Create** at the top right.
+   </TabItem>
+   </Tabs>
+
+   <Screenshot src={shot_merchant_create_an_order_1_plus_button} alt="Orders tab with the + button at the top right circled" />
+
+2. Tap **Add products**. Search for a product by name, brand or category (for example "jump starter"), set the quantity, then tap **Add**. Add as many products as you need, then tap **Done**.
+
+   In the phone app, you can also tap the QR code button next to the search to scan a product's SKU or barcode sticker.
+
+   <Screenshot src={shot_merchant_create_an_order_2_add_products} alt="Add Products screen searching jump starter: the DELBEST Q20 26000mAh Jump Starter Kit at GHS 700 with quantity 1 and its Add button circled, and the QR code scan button next to the search" />
+
+3. Optional: under **Other Item(s) (optional)**, tap **Set amount & description** to charge for something that isn't a product in your shop. Enter the **Amount in GHS** and a description, for example GH₵ 50, "Gift wrapping", then tap the check mark.
+
+4. Optional: under **Delivery (optional)**, tap **Select delivery option**, choose one, for example **Accra** (GH₵ 0: the customer pays the rider), and add any **Delivery Info (optional)**, such as the address or a landmark. Tap the check mark.
+
+   Orders with delivery go to the **To Deliver** section. Orders without delivery go to the **In-Store** section.
+
+   <Screenshot src={shot_merchant_create_an_order_3_delivery} alt="Select Delivery Option with Accra (GHS 0) selected over Outside Greater Accra Region (GHS 85), Delivery Info East Legon, near the A&C Mall, and the check mark at the top right" />
+
+5. Optional: under **Discount (optional)**, tap **No discount applied**, enter how much to take off in **Reduce by (GHS)**, for example 20, then tap the check mark.
+
+6. Choose how the customer pays:
+
+   - Leave **PAID DIRECT** off to send a payment link. The screen says "Customer will be sent payment link."
+   - Turn **PAID DIRECT** on if the customer has already paid you. The total is crossed out, and the screen says "Customer will be sent a receipt."
+
+   <Screenshot src={shot_merchant_create_an_order_4_paid_direct} alt="Bottom of Create Order with the PAID DIRECT switch circled (off, Customer will be sent payment link.), TOTAL GHS 700, and empty Customer Name and Customer Mobile or Email fields" />
+
+7. Enter the **Customer Name** and **Customer Mobile or Email**, for example Ama Mensah, 0241234567.
+
+8. Tap **Create & Send Payment Link** (or **Create & Send Receipt** with PAID DIRECT on). You'll see "Order created".
+
+   <Screenshot src={shot_merchant_create_an_order_5_create} alt="Create Order with TOTAL GHS 700, Customer Name Ama Mensah and Customer Mobile 0241234567, and the Create & Send Payment Link button circled" />
+
+</Steps>
+
+## What happens next
+
+**With a payment link:**
+
+- The customer gets a text (or email) from your shop: "Pay using link below", with a link to the order.
+- The order shows in <UiPath path="Orders › POS" /> as UNPAID. Open it and tap **View QR Code** if the customer is with you: they can scan it to pay. **Copy Order Link** copies the link to send on WhatsApp.
+- When they pay, the customer gets a confirmation, you get a "New order" notification, and the order moves to **In-Store** (PREPARING) or **To Deliver** (NEW).
+- If they don't pay within 3 hours, Nuanom reminds them and then cancels the order.
+
+**With PAID DIRECT:**
+
+- The order goes straight to **In-Store** (PREPARING) or **To Deliver** (NEW).
+- The customer gets their receipt when you confirm delivery (in-store) or confirm packaging (delivery).
+- PAID DIRECT orders made on a POS device are counted on that device until you reconcile it (see [Reconcile a POS device](/merchant/team/reconcile/)).
+
+Then: [Hand over an in-store order](/merchant/orders/in-store-orders/) or [Deliver orders](/merchant/orders/deliver-orders/).
+
+<Aside type="tip">
+Made a mistake on an unpaid or in-store order? Open it and tap **Cancel & Recreate**. The order is canceled and a new one opens with the same details for you to fix.
+</Aside>
+
+<Aside type="note">
+Nuanom's fee is taken only from payments made with the payment link, not from PAID DIRECT orders. See [Understand fees](/merchant/money/fees/).
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Hand over in-store orders" href="/merchant/orders/in-store-orders/" />
+	<LinkCard title="Deliver orders" href="/merchant/orders/deliver-orders/" />
+	<LinkCard title="A sale at the counter, start to finish" href="/together/counter-sale/" />
+	<LinkCard title="Understand order statuses" href="/merchant/orders/order-statuses/" />
+</CardGrid>

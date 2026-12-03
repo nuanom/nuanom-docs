@@ -1,0 +1,46 @@
+---
+title: Leave a review
+description: Rate the products you bought and add a comment and photos, to help other shoppers.
+sidebar:
+  order: 4
+---
+
+import { Steps, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import PlanBadge from '~/components/PlanBadge.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_customers_reviews_1_to_review from '~/assets/customers/reviews/1-to-review.webp';
+
+**For shop owners:** after an order is delivered, customers can review each product in it. Reviews show on your product pages.
+
+<PlanBadge from="free" />
+
+You can review a product once your order is **DELIVERED**. If you haven't yet, the shop sends you one text message a week later (and again a week after that) with a link to your reviews.
+
+<Steps>
+
+1. Open the menu and tap **My account**, then **Reviews** (in the shop's own app: **Account › Reviews**).
+2. On **To Review**, tap **Review** next to a product.
+
+   <Screenshot src={shot_customers_reviews_1_to_review} alt="Reviews page on the Gadgets Shop website, To Review tab with a list of products, and the first product's Review button circled (1)" />
+
+3. In **Leave a Review**, tap the stars for your **Rating**.
+4. Check **Your Name** (for example **Ama M.**), then write a **Comment**.
+5. Add up to 5 **Photos (optional)**.
+6. Tap **Submit Review**.
+
+   {/* screenshot: customers/reviews/2-leave-a-review | phone | Leave a Review with 5 stars, name, comment and one photo, Submit Review highlighted */}
+
+</Steps>
+
+To change a review, go to **Reviewed** and tap **Update Review**.
+
+## What happens next
+
+Your review shows under **Reviews** on the product page. The shop owner gets a **New product review** notification in the Merchant app with your rating and comment.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Browse and search a shop" href="/customers/shop-and-search/" />
+	<LinkCard title="What your customers see" href="/customers/" />
+</CardGrid>

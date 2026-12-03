@@ -1,0 +1,60 @@
+---
+title: A walk-in sale at the counter
+description: How a sale in your shop works on POS, with a payment link or PAID DIRECT, from the order to the receipt and reconciling the cash.
+sidebar:
+  order: 2
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_together_counter_sale_1_create from '~/assets/together/counter-sale/1-create.webp';
+
+<AppBadge app="pos" /> <AppBadge app="merchant" /> <PlanBadge from="free" />
+
+A customer walks into your shop and buys something. Your staff record the sale on **POS** (point of sale): the Nuanom POS app, or pos.nuanom.com on a computer. The same steps work in the Merchant app if you sell yourself.
+
+{/* diagram: counter sale — POS Create order → (a) payment link: UNPAID → customer pays → PREPARING; or (b) PAID DIRECT: PREPARING (or NEEDS-APPROVAL without Orders Manager → Approve Order) → Confirm Delivery → DELIVERED + receipt; PAID DIRECT totals → Reconcile in Merchant app */}
+
+<Steps>
+
+1. **Staff create the order on POS.**
+   Afia at the counter taps **+** on the **Orders** tab, adds the products (she can search, or scan a product's code), and enters the customer's name and mobile number or email. No delivery option is needed for a customer who takes the goods with them.
+   [Take an order](/pos/take-an-order/)
+
+   <Screenshot src={shot_together_counter_sale_1_create} alt="POS Create Order scrolled down, with the PAID DIRECT switch turned on and circled (1), TOTAL: GHS 700, the empty customer fields and Create & Send Receipt" />
+
+2. **Choose how the customer pays.**
+   - **Payment link** (**PAID DIRECT** off): tap **Create & Send Payment Link**. The customer gets a link by SMS or email and pays with Mobile Money or a card. The order is **UNPAID** until they pay; then it becomes **PREPARING**. The money goes to your shop's balance.
+   - **PAID DIRECT** (switched on): the customer already paid you another way, for example cash or Mobile Money straight to your number. Tap **Create & Send Receipt**. Nuanom records the sale but doesn't handle the money.
+
+3. **A manager approves it, if needed.**
+   A PAID DIRECT order made on a POS without the **Orders Manager** role waits as **NEEDS-APPROVAL**. The owner, or staff with **Orders Manager**, open it and tap **Approve Order** once they've checked the money. It then becomes **PREPARING**.
+   [Approve orders from POS](/merchant/orders/approve-pos-orders/)
+
+4. **Hand over the goods.**
+   **PREPARING** orders are in <UiPath path="Orders › In-Store" /> in the Merchant app. When the customer has their goods, tap **Confirm Delivery**. The order becomes **DELIVERED**.
+   [Manage orders on POS](/pos/manage-orders/)
+
+5. **The customer gets a receipt.**
+   They get an SMS (or email) with a link to download the receipt. No printing needed.
+
+6. **Reconcile at the end of the day.**
+   Every PAID DIRECT order made on a POS device adds to its **Reconciliation Summary** (**Total Orders** and **Total Amount**). Count the cash, then the owner taps **Reconcile** on that device in <UiPath path="Business › POS" /> to start again from zero.
+   [Reconcile a POS device](/merchant/team/reconcile/)
+
+</Steps>
+
+<Aside type="caution">
+Only switch on **PAID DIRECT** when you already have the money. Nuanom doesn't check it: the reconciliation is how you match what POS recorded with the cash in the drawer.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Take an order" href="/pos/take-an-order/" />
+	<LinkCard title="Reconciliation on POS" href="/pos/reconciliation/" />
+	<LinkCard title="Running a team" href="/together/running-a-team/" />
+</CardGrid>

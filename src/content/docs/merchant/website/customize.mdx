@@ -1,0 +1,96 @@
+---
+title: Customize your website
+description: Pick a theme, change it yourself or by asking the AI, preview it, then publish it to your website and app.
+sidebar:
+  order: 3
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_customize_1_customize from '~/assets/merchant/customize/1-customize.webp';
+import shot_merchant_customize_2_select from '~/assets/merchant/customize/2-select.webp';
+import shot_merchant_customize_5_actions_menu from '~/assets/merchant/customize/5-actions-menu.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+A theme is your website's look and layout. There are six: **Classic**, **Boutique**, **Minimal**, **Studio**, **Bold** and **Market**. You can change any of them, by tapping or by asking the AI, and nothing changes on your live website, or in your shop's own app (Pro+), until you tap **Publish**.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+- Your plan: on Free you can change and preview every theme, and publish **Classic**. To publish any other theme, you need a paid plan (Basic 3-Months, Pro or Pro+). See [Plans and upgrading](/start/plans/).
+</BeforeYouBegin>
+
+## Pick and change a theme
+
+<Steps>
+
+1. Go to <UiPath path="Business › Customize" />. On merchant.nuanom.com, click **Customize** in the menu.
+
+   <Screenshot src={shot_merchant_customize_1_customize} alt="Customize screen with the theme chips (Boutique selected, with its LIVE tag), the status line 'Live on your website', the page tabs, a preview of the Gadgets Shop home page and the Ask for a change box" />
+
+2. Tap a theme at the top to try it. The one on your website has a **LIVE** tag. A dot (●) means it has changes you haven't published.
+
+3. Read the line under the themes. It tells you if this theme is **Live on your website**, **Live, with unpublished changes**, or not live.
+
+4. Use the tabs to see each page: **Home**, **Products**, **Product**, **About** and **FAQs**. The phone icon shows the page as on a phone; tap it again for full width.
+
+5. Tap any part of the page to select it. Then tap **Hide**, **Move up** or **Move down**, or ask the AI to change that part.
+
+   <Screenshot src={shot_merchant_customize_2_select} alt="Customize screen with the hero image selected and its card circled: 'Hero › Image', 'Changes apply to the whole “Hero” section.', and the Hide, Move up and Move down buttons" />
+
+6. Type what you want in **Ask for a change**, for example "Make the home page feel like a premium gadget shop, with our best sellers first." You can add photos too. The preview shows the change.
+
+   {/* screenshot: merchant/customize/3-ai | phone | The AI reply card under the preview, listing what it changed */}
+
+</Steps>
+
+## Publish your changes
+
+<Steps>
+
+1. Tap **Publish** at the top right.
+
+2. Tap **Publish** again to confirm.
+
+   {/* screenshot: merchant/customize/4-publish | phone | The "Publish Classic?" dialog */}
+
+</Steps>
+
+On Free, publishing a theme other than Classic shows **Publishing … needs a plan**. Tap **See plans** to upgrade, or **Not now** to keep previewing.
+
+## Undo, history and reset
+
+The actions menu (the circle with three dots, next to **Publish**) has:
+
+- **Undo** and **Redo**: step back or forward through your changes.
+- **Discard unpublished changes**: go back to what's live.
+- **History**: every change with its date. Tap one, then **Restore** to make it your draft again. **Current draft** and **Live** mark where you are.
+- **Reset theme**: start the theme fresh. Your logo, banners and products stay.
+- **Colours & fonts**, **Announcement bar**, **Hero banners**: see the pages below.
+- **View live site**: open your website.
+
+<Screenshot src={shot_merchant_customize_5_actions_menu} alt="Customize actions menu open over the preview: Undo, Redo, Discard unpublished changes, History, Reset theme, Colours & fonts, Announcement bar, Hero banners, View live site" />
+
+Undo, discard, restore and reset only change your draft. You can undo them too, and nothing goes live until you publish.
+
+<Aside type="note">
+If you see **Theme update available**, the theme has improved sections you changed. Tap **Update** and the AI brings them up to date and keeps your changes. Then publish.
+</Aside>
+
+## What happens next
+
+- Customers see your published theme on your website straight away.
+- If your shop has its own mobile app, it shows the changes straight away too. Customers on an older version of the app see the new layout once they update it; until then they get your new banners and announcements.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Change colours and fonts" href="/merchant/website/colours-fonts/" />
+	<LinkCard title="Add hero banners" href="/merchant/website/hero-banners/" />
+	<LinkCard title="Add an announcement bar" href="/merchant/website/announcement-bar/" />
+	<LinkCard title="Preview your website" href="/merchant/website/preview/" />
+</CardGrid>

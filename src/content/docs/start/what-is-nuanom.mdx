@@ -1,37 +1,78 @@
 ---
 title: What is Nuanom
-description: An overview of the Nuanom platform and its capabilities.
+description: The Nuanom apps, who each one is for, and how they work together to run your shop online, at the counter and on the road.
 sidebar:
   order: 1
 ---
 
+import { Aside, Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-Nuanom is a powerful, but simple e-commerce platform for ambitious shops in Ghana.
+Nuanom is an e-commerce platform for shops in Ghana. Your customers shop on your own website and, on Pro+, your shop's own mobile apps on Google Play and the App Store, with your name, logo and colours. You get a set of apps to take orders, get paid and deliver, all in one place.
 
-Nuanom allows you to create an online store and start selling your products in minutes. We provide a white label web storefront, white label mobile app storefronts, and a merchant app to manage your shop. 
-Nuanom also provides a POS app for taking orders in person, as well as an app for your delivery riders.
+{/* diagram: the Nuanom apps around one shop — customer (website / shop app / WhatsApp) → Merchant app (owner) ← POS app (counter staff) → Carrier app (rider) → customer; money flows to the shop's balance */}
 
+## The apps and who uses them
 
-## Software
+<CardGrid>
+	<Card title="Merchant app: for the shop owner" icon="star">
+		Run your whole shop: products, orders, delivery, your website, WhatsApp AI, your team and your money. Use it on your phone (the **Nuanom** app) or on a computer at merchant.nuanom.com.
 
-Nuanom is comprised of the following:
+		- [Android (Google Play)](https://play.google.com/store/apps/details?id=com.nuanom.apps.merchant)
+		- [iPhone (App Store)](https://apps.apple.com/gh/app/nuanom/id6470391999)
+	</Card>
+	<Card title="POS app: for staff at the counter" icon="list-format">
+		Take orders and payments in the shop. Staff log in with a code from the owner and only see what their roles allow. It also works on a computer at pos.nuanom.com.
 
-- **White Label Web Storefront**: This is your shop's website that allows your customers to search or browse products, 
-  and place orders. Your shop website is available at `<shopslug>.nuanom.shop`.
-  We also support custom domains. Websites are only available for PRO and PRO+ customers.
-- **White Label Mobile App Storefronts**: This is your own mobile app in the app stores that allows your customers to search or browse products, and place orders.
-  Customers get notified when you upload new products. Your shop's mobile apps are available on the Google Play Store and Apple App Store. We handle the publishing and maintenance of the apps for you.
-  The apps are branded with your shop's name, logo and colors. They also have your shop's information and social media links. Mobile apps are only available for PRO+ customers.
-- **Nuanom App**: This is the app merchants use to manage their
-  products, orders, and finances. It is available on [Android](https://play.google.com/store/apps/details?id=com.nuanom.apps.merchant) and [iOS](https://apps.apple.com/gh/app/nuanom/id6470391999).
-- **POS App**: This is the app sales persons in your shop use to take orders in person. It is available on [Android](https://play.google.com/store/apps/details?id=com.nuanom.apps.pos) and [iOS](https://apps.apple.com/gh/app/nuanom-pos/id6754317027).
-- **Carrier App**: This is the app your delivery guys use to manage deliveries. It is available on [Android](https://play.google.com/store/apps/details?id=com.nuanom.apps.merchantcarrier) and [iOS](https://apps.apple.com/gh/app/nuanom-carrier/id6758279697).
+		- [Android (Google Play)](https://play.google.com/store/apps/details?id=com.nuanom.apps.pos)
+		- [iPhone (App Store)](https://apps.apple.com/gh/app/nuanom-pos/id6754317027)
+	</Card>
+	<Card title="Carrier app: for delivery riders" icon="rocket">
+		Scan the QR code on a package's delivery label to pick it up, then confirm delivery. Riders sign in with their own mobile number.
 
-## Resources
+		- [Android (Google Play)](https://play.google.com/store/apps/details?id=com.nuanom.apps.merchantcarrier)
+		- [iPhone (App Store)](https://apps.apple.com/gh/app/nuanom-carrier/id6758279697)
+	</Card>
+</CardGrid>
 
-Nuanom provides the following educational resources:
+## What your customers use
 
-- **Guides & Documentation**: You are here. Our guides and documentation provide detailed information on how to use our platform to grow your business.
+- **Your shop website.** Every shop gets a website at `<your-shop>.nuanom.shop`, on every plan. Customers browse, order and pay there. On paid plans you can use your own domain, for example `kofigadgets.com`.
+- **Your own mobile apps.** On the Pro+ plan, your shop gets its own app on Google Play and the App Store, with your name, logo and colours.
+- **WhatsApp AI Assistant.** On paid plans, an AI answers customers on your shop's WhatsApp number and takes their orders, day and night.
+
+Customers pay before delivery, with Mobile Money or a card. Nuanom does not support payment on delivery.
+
+## How they work together
+
+1. A customer orders on your website or app, or on WhatsApp with the AI. Or a customer walks in and your staff create the order on POS.
+2. You see the order in the Merchant app, pack it and print a delivery label.
+3. Your rider scans the label with the Carrier app and confirms delivery at the customer's door.
+4. The customer gets SMS (or email) updates and a receipt.
+5. The money goes to your shop's balance, ready to withdraw to Mobile Money or your bank.
+
+Follow each journey step by step:
+
+<CardGrid>
+	<LinkCard title="An online order, from order to delivery" href="/together/online-order/" />
+	<LinkCard title="A walk-in sale at the counter" href="/together/counter-sale/" />
+	<LinkCard title="An order on WhatsApp" href="/together/whatsapp-order/" />
+	<LinkCard title="Getting paid" href="/together/getting-paid/" />
+</CardGrid>
+
+<Aside type="tip">
+New here? [Set up your shop](/start/set-up-your-shop/) takes you through everything in the same order as the app's Getting Started guide.
+</Aside>
+
+## More ways to learn
+
 - **YouTube**: [youtube.com/@nuanom](https://youtube.com/@nuanom)
 - **Instagram**: [instagram.com/nuanomghana](https://instagram.com/nuanomghana)
 - **TikTok**: [tiktok.com/@nuanomghana](https://tiktok.com/@nuanomghana)
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Set up your shop" href="/start/set-up-your-shop/" />
+	<LinkCard title="Sign in" href="/start/sign-in/" />
+	<LinkCard title="Plans and upgrading" href="/start/plans/" />
+</CardGrid>

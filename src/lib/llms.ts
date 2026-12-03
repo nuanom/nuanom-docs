@@ -7,7 +7,7 @@ import { APPS, PLANS } from "./labels";
 export const SITE = "https://docs.nuanom.com";
 
 export const INTRO =
-  "How to use Nuanom: the merchant app, POS and carrier apps, orders, products, delivery, payments and settlement, the WhatsApp AI assistant, and customising a shop.";
+  "How to use Nuanom: each shop's own website and, on Pro+, its own mobile apps on Google Play and the App Store; the Merchant, POS and Carrier apps; orders, products, delivery, payments and settlement, the WhatsApp AI assistant, and customising a shop.";
 
 // A page's address from its id ("merchant/orders/index" → /merchant/orders/).
 const pathOf = (id: string) => {

@@ -1,0 +1,100 @@
+---
+title: Import or export products
+description: Bring your products over from Catlog, Shopify or WooCommerce, or download all your products as a CSV file.
+sidebar:
+  order: 6
+---
+
+import { Steps, Tabs, TabItem, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_import_export_1_catlog from '~/assets/merchant/import-export/1-catlog.webp';
+import shot_merchant_import_export_2_shopify from '~/assets/merchant/import-export/2-shopify.webp';
+import shot_merchant_import_export_3_woocommerce from '~/assets/merchant/import-export/3-woocommerce.webp';
+import shot_merchant_import_export_4_export from '~/assets/merchant/import-export/4-export.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+If you already sell on Catlog, Shopify or WooCommerce, Nuanom can copy your products over, so you don't add them one by one. You can also download all your products as a spreadsheet (CSV file).
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer. All of these are in <UiPath path="Business › Settings" /> (on the website, **Settings** in the menu).
+- Room in your plan's product limit for the products you import. See [Plans and upgrading](/start/plans/).
+</BeforeYouBegin>
+
+## Import products
+
+<Tabs>
+<TabItem label="Catlog">
+<Steps>
+
+1. In **Settings**, tap **Import Catlog**.
+
+2. Enter your **Catlog Domain**, for example `amas-fabrics.catlog.shop`.
+
+3. Tap **Import** at the top right.
+
+   <Screenshot src={shot_merchant_import_export_1_catlog} alt="Import Catlog screen with the Catlog Domain box (placeholder my-amazing-store.catlog.shop) and the Import button at the top right circled" />
+
+</Steps>
+</TabItem>
+<TabItem label="Shopify">
+<Steps>
+
+1. In your Shopify admin, export your products as a CSV file and save it on your phone or computer.
+
+2. In **Settings**, tap **Import Shopify**.
+
+3. Tap **Upload Shopify Products CSV** and pick the file.
+
+   <Screenshot src={shot_merchant_import_export_2_shopify} alt="Import Shopify screen with the Upload Shopify Products CSV button circled" />
+
+</Steps>
+</TabItem>
+<TabItem label="WooCommerce">
+<Steps>
+
+1. In your WooCommerce admin, create a REST API key with read access. Copy the consumer key and consumer secret.
+
+2. In **Settings**, tap **Import WooCommerce**.
+
+3. Enter your **Website** (for example `https://amasfabrics.com`), **Consumer Key** and **Consumer Secret**.
+
+4. Tap **Import** at the top right.
+
+   <Screenshot src={shot_merchant_import_export_3_woocommerce} alt="Import WooCommerce screen with the Website, Consumer Key and Consumer Secret boxes (placeholder values) and the Import button at the top right circled" />
+
+</Steps>
+</TabItem>
+</Tabs>
+
+You'll see **Importing** with a short message. The import carries on in the background.
+
+### What happens next
+
+- You get a notification when the import finishes, saying how many products came in. Catlog and Shopify imports also tell you if they failed.
+- The products show in **Products** and on your website and app. Check their prices, stock and departments.
+
+## Export your products
+
+<Steps>
+
+1. In **Settings**, tap **Export Products**.
+
+2. Tap **Download Products CSV**.
+
+   <Screenshot src={shot_merchant_import_export_4_export} alt="Export Products screen explaining that each product listing gets one CSV row, with the Download Products CSV button circled" />
+
+</Steps>
+
+You get a CSV file you can open in Excel or Google Sheets. A product with several variants (like colours or sizes) has one row for each price row.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Edit or delete a product" href="/merchant/products/edit-or-delete/" />
+	<LinkCard title="Organize products into departments and categories" href="/merchant/products/departments-categories/" />
+</CardGrid>

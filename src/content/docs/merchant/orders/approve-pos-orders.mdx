@@ -1,0 +1,63 @@
+---
+title: Approve orders from POS
+description: Check and approve PAID DIRECT orders your staff made on a POS device, so cash and transfers they collect are confirmed before the order goes ahead.
+sidebar:
+  order: 4
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_approve_pos_orders_1_pos_section from '~/assets/merchant/approve-pos-orders/1-pos-section.webp';
+import shot_merchant_approve_pos_orders_2_approve from '~/assets/merchant/approve-pos-orders/2-approve.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+When staff create a PAID DIRECT order on a POS device (the customer paid them cash or by Mobile Money to your number), Nuanom can't see the payment. So if their device doesn't have the **Orders Manager** role, the order waits for you as NEEDS-APPROVAL. You check the money came in, then approve it.
+
+<BeforeYouBegin>
+- Any plan.
+- You need the Merchant app or merchant.nuanom.com, or a POS device with the **Orders Manager** role.
+- Check the payment first: count the cash, or look for the Mobile Money transfer.
+</BeforeYouBegin>
+
+<Steps>
+
+1. Go to <UiPath path="Orders › POS" />. Orders waiting for approval have a yellow **NEEDS-APPROVAL** label. The order shows **Sold by** and the device's name, for example **Sold by Counter 1**.
+
+   <Screenshot src={shot_merchant_approve_pos_orders_1_pos_section} alt="Orders, POS section with one order from Ama Mensah for GHS 700, PAID DIRECT, and its yellow NEEDS-APPROVAL label circled" />
+
+2. Tap the order. The box under the status says "Order created. Next: Manager confirms payment and approves the order". Check the products and the total, and that it says **PAID DIRECT**.
+
+3. Tap **Approve Order**, then **Yes, Approve**.
+
+   <Screenshot src={shot_merchant_approve_pos_orders_2_approve} alt="NEEDS-APPROVAL order page for GHS 700, PAID DIRECT, with the Approve Order button circled above Cancel & Recreate and Cancel" />
+
+</Steps>
+
+The order moves on: to **In-Store** (PREPARING) if it has no delivery, or to **To Deliver** (NEW) if it does.
+
+## What happens next
+
+- **You and Orders Manager devices**: get a "New order" notification, as for any new order, naming who approved it.
+- **Customer**: gets their receipt when the order is delivered (in-store) or packed (delivery).
+- **POS**: the order counts on the device that made it until you reconcile it (see [Reconcile a POS device](/merchant/team/reconcile/)).
+
+<Aside type="caution">
+If the money didn't come in, don't approve. Tap **Cancel** on the order instead, or **Cancel & Recreate** to fix a mistake.
+</Aside>
+
+<Aside type="tip">
+To skip approval for a trusted staff member, give their device the **Orders Manager** role. Their PAID DIRECT orders then go straight ahead. See [Set up POS devices](/merchant/team/pos-devices/).
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Hand over in-store orders" href="/merchant/orders/in-store-orders/" />
+	<LinkCard title="Reconcile a POS device" href="/merchant/team/reconcile/" />
+	<LinkCard title="Running a team" href="/together/running-a-team/" />
+</CardGrid>

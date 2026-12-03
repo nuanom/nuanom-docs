@@ -51,6 +51,10 @@ export default defineConfig({
           autogenerate: { directory: "start" },
         },
         {
+          label: "How it all works together",
+          autogenerate: { directory: "together" },
+        },
+        {
           label: "Merchant app",
           items: [
             "merchant",
@@ -70,6 +74,14 @@ export default defineConfig({
         {
           label: "Carrier app",
           autogenerate: { directory: "carrier" },
+        },
+        {
+          label: "Your customers",
+          autogenerate: { directory: "customers" },
+        },
+        {
+          label: "Help",
+          autogenerate: { directory: "help" },
         },
       ],
       // When each page last changed (from git).

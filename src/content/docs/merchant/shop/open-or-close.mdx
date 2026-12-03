@@ -1,0 +1,71 @@
+---
+title: Open or close your shop
+description: Close your website and app for a while, with a message for customers, and open them again when you're ready.
+sidebar:
+  order: 6
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_open_or_close_1_open_pill from '~/assets/merchant/open-or-close/1-open-pill.webp';
+import shot_merchant_open_or_close_2_close from '~/assets/merchant/open-or-close/2-close.webp';
+
+<AppBadge app="merchant" /> <PlanBadge from="free" />
+
+Closing your shop stops customers ordering on your website and app, for example while you travel or restock. You can still sell in other ways.
+
+<BeforeYouBegin>
+- The Merchant app on your phone. Opening and closing is on the **Business** tab, which merchant.nuanom.com doesn't have.
+- A short message for customers, for example "We're closed for the holidays. We open again on 3 January."
+</BeforeYouBegin>
+
+## Close your shop
+
+<Steps>
+
+1. Go to the **Business** tab. Next to your shop's name is a green **OPEN** label.
+
+2. Tap **OPEN**.
+
+   <Screenshot src={shot_merchant_open_or_close_1_open_pill} alt="Business tab for Gadgets Shop with the green OPEN label next to the shop name circled" />
+
+3. Type your **Message** for customers (at least 10 characters).
+
+   <Screenshot src={shot_merchant_open_or_close_2_close} alt="Close Shop Website/App screen with the message 'Shop is temporarily closed.' and the red Close button circled at the top right" />
+
+4. Tap **Close** at the top right.
+
+</Steps>
+
+You'll see **Shop is now closed!** and the label changes to a red **CLOSED**.
+
+## Open your shop again
+
+<Steps>
+
+1. On the **Business** tab, tap the red **CLOSED** label.
+
+2. Tap **Open** at the top right.
+
+   {/* screenshot: merchant/open-or-close/3-open | phone | Open Shop Website/App screen with the green Open button */}
+
+</Steps>
+
+You'll see **Shop is now open!**
+
+## What happens next
+
+- While closed, customers see your message on your website and app instead of your products, and can't order there.
+- You can still create orders yourself, your staff can still take orders in the POS app, and the WhatsApp AI can still take orders.
+- When you open again, customers can browse and order as before.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Create an order" href="/merchant/orders/create-an-order/" />
+	<LinkCard title="Add an announcement bar" href="/merchant/website/announcement-bar/" />
+</CardGrid>

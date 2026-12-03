@@ -1,0 +1,70 @@
+---
+title: Check your reconciliation
+description: See how many PAID DIRECT orders and how much money your device has taken since the owner last reconciled it.
+sidebar:
+  order: 5
+---
+
+import { Steps, Tabs, TabItem, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_pos_reconciliation_1_summary from '~/assets/pos/reconciliation/1-summary.webp';
+
+<AppBadge app="pos" /> <PlanBadge from="free" />
+
+Reconciliation is checking the money you took at the counter against what Nuanom recorded. Every PAID DIRECT order you create adds to your device's total, until the owner reconciles it.
+
+<BeforeYouBegin>
+- Any POS device. No role is needed.
+</BeforeYouBegin>
+
+## See your total
+
+<Tabs syncKey="device">
+<TabItem label="Phone app">
+<Steps>
+
+1. Tap the **Account** tab.
+2. Look at **Reconciliation Summary**: **Total Orders** and **Total Amount**.
+
+</Steps>
+</TabItem>
+<TabItem label="Computer">
+<Steps>
+
+1. Click **Reconciliation** in the menu.
+2. Look at **Reconciliation Summary**: **Total Orders** and **Total Amount**.
+
+</Steps>
+</TabItem>
+</Tabs>
+
+<Screenshot src={shot_pos_reconciliation_1_summary} alt="POS Account tab for Gadgets Shop, POS Name Afia, with the Reconciliation Summary (Total Orders 0, Total Amount GHS 0) circled (1)" />
+
+## Hand over to the owner
+
+<Steps>
+
+1. Count the cash and check the Mobile Money you took.
+2. Show the owner your **Total Amount** and hand it over.
+3. The owner checks it and taps **Reconcile** on your device in the Merchant app. See [Reconcile a device](/merchant/team/reconcile/).
+
+</Steps>
+
+## What happens next
+
+After the owner reconciles your device, your **Total Orders** and **Total Amount** go back to 0 and start again with your next PAID DIRECT order. Cancelled orders don't count.
+
+<Aside type="note">
+Only PAID DIRECT orders count. Orders the customer paid with a payment link are paid to the shop's Nuanom balance, not to you.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Take an order" href="/pos/take-an-order/" />
+	<LinkCard title="Log out" href="/pos/log-out/" />
+	<LinkCard title="Running a team" href="/together/running-a-team/" />
+</CardGrid>

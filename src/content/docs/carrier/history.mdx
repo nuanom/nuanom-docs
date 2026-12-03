@@ -1,0 +1,32 @@
+---
+title: See your order history
+description: Look back at the orders you've delivered.
+sidebar:
+  order: 3
+---
+
+import { Steps, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_carrier_history_1_history from '~/assets/carrier/history/1-history.webp';
+
+<AppBadge app="carrier" />
+
+**Order History** lists the orders you've delivered, newest first.
+
+<Steps>
+
+1. On **Picked Orders**, tap the clock at the top left.
+2. Scroll down and tap **Load more** to see older orders.
+3. Tap an order to see its details, with your pickup and delivery photos and notes.
+
+   <Screenshot src={shot_carrier_history_1_history} alt="Carrier Order History with a list of DELIVERED orders, each with the customer's name, how long ago and the amount" />
+
+</Steps>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Deliver an order" href="/carrier/deliver-an-order/" />
+	<LinkCard title="Edit or delete your profile" href="/carrier/edit-profile/" />
+</CardGrid>

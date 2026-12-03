@@ -1,0 +1,73 @@
+---
+title: Running a team
+description: How your staff and riders work with you on Nuanom, with POS devices and roles, approvals, daily reconciling, and the Carrier app.
+sidebar:
+  order: 5
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_together_running_a_team_1_login_code from '~/assets/together/running-a-team/1-login-code.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="pos" /> <AppBadge app="carrier" /> <PlanBadge from="free" />
+
+You run the shop in the Merchant app. Your counter staff use **POS**, and your riders use the **Carrier app**. Each person sees only what they need.
+
+{/* diagram: team — owner (Merchant app) creates POS devices with roles → staff log in to POS with an 8-digit code → staff sell, approve, deliver; owner reconciles each device; riders use Carrier app with their own number */}
+
+<Steps>
+
+1. **Create a POS device for each person or counter.**
+   In <UiPath path="Business › POS" />, add a device with a name like **Afia** or **Counter 1**, and choose its roles. Your plan sets how many devices you can have: 1 on Free, 3 on Basic 3-Months, 30 on Pro and 120 on Pro+.
+   [Set up POS devices](/merchant/team/pos-devices/)
+
+2. **Choose roles: what each person can do.**
+   - **Orders Manager**: manage the shop's orders (approve, confirm, cancel).
+   - **Orders Viewer**: view the shop's orders without editing them.
+   - **Products Manager**: add and update products.
+   - **Products Viewer**: view products without editing them.
+   - **WhatsApp AI Manager**: handle the shop's WhatsApp AI conversations.
+
+   Without a products role, POS has no **Products** tab. Without **WhatsApp AI Manager**, it has no **WhatsApp** tab.
+
+   Changing a device's roles later signs that device out of POS. Give staff a new **Login Code** so they can log in again. See [Log in a device](/merchant/team/log-in-a-device/).
+
+3. **Log your staff in with a code.**
+   Open the device and tap **Log In POS**. You get an 8-digit **Login Code**. Staff type it in the Nuanom POS app, or at pos.nuanom.com on a computer. The code works once and expires in 5 minutes. Logging in somewhere new logs that device out everywhere else.
+   [Get started with POS](/pos/)
+
+   <Screenshot src={shot_together_running_a_team_1_login_code} alt="Merchant app Log In POS screen with the 8-digit Login Code circled (1), 'Tap code to copy', 'This code expires in 5 minutes.' and how to log in on a phone, tablet or computer" />
+
+4. **Approve what staff sell.**
+   A PAID DIRECT order made on a POS without **Orders Manager** waits as **NEEDS-APPROVAL** until you, or someone with that role, tap **Approve Order**. You get a **New order** notification when it's approved.
+   [Approve orders from POS](/merchant/orders/approve-pos-orders/)
+
+5. **Reconcile every day.**
+   Each device keeps a **Reconciliation Summary** of its PAID DIRECT orders: **Total Orders** and **Total Amount**. Staff see it on their **Account** tab. Count the cash with them, then tap **Reconcile** on the device to reset it to zero.
+   [Reconcile a POS device](/merchant/team/reconcile/)
+
+6. **Add your riders.**
+   Riders install the Nuanom Carrier app and sign in with their own mobile number, then enter their first and last name. They scan your delivery labels to pick up and deliver. You see who picked and delivered each order.
+   [Get the Carrier app](/carrier/)
+
+</Steps>
+
+## When someone leaves
+
+- **Log them out:** open their device in <UiPath path="Business › POS" /> and tap **Log Out POS**.
+- **Remove the device:** tap **Delete POS**. Reconcile it first: a device with orders still to reconcile can't be deleted.
+
+<Aside type="tip">
+Give each person their own device, not one shared login. Then the reconciliation and the order history show who sold what.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Set up POS devices" href="/merchant/team/pos-devices/" />
+	<LinkCard title="A walk-in sale at the counter" href="/together/counter-sale/" />
+	<LinkCard title="An online order, from order to delivery" href="/together/online-order/" />
+</CardGrid>

@@ -1,0 +1,59 @@
+---
+title: Edit or delete your profile
+description: Change the name shops and customers see, log out, or delete your carrier account.
+sidebar:
+  order: 4
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_carrier_edit_profile_1_profile from '~/assets/carrier/edit-profile/1-profile.webp';
+
+<AppBadge app="carrier" />
+
+Your profile is your name and mobile number. Shops and customers see them on the orders you carry.
+
+## Change your name
+
+<Steps>
+
+1. On **Picked Orders**, tap the person button at the top right.
+2. Tap **Edit Profile**.
+
+   <Screenshot src={shot_carrier_edit_profile_1_profile} alt="Carrier User screen for Kwame Asante (0241234567) with Edit Profile circled (1), and Logout +233241234567 and Delete User below" />
+
+3. Change your **First Name** or **Last Name** and tap **Update**. You see **Profile updated**.
+
+</Steps>
+
+Your mobile number can't be changed. To use another number, sign in with it as a new carrier.
+
+## Log out
+
+<Steps>
+
+1. On your profile, tap **Logout** followed by your number, for example **Logout +233241234567**.
+2. Tap **Logout** again to confirm.
+
+</Steps>
+
+## Delete your account
+
+<Steps>
+
+1. On your profile, tap **Delete User**.
+2. Tap **Delete** to confirm. You see **Account Deleted** and are logged out.
+
+</Steps>
+
+<Aside type="danger">
+Deleting your carrier account can't be undone. Orders you already carried keep your name and number for the shop's records.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Get started with the Carrier app" href="/carrier/" />
+	<LinkCard title="See your order history" href="/carrier/history/" />
+</CardGrid>

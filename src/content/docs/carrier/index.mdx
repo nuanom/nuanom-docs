@@ -1,0 +1,75 @@
+---
+title: Get started with the Carrier app
+description: Download Nuanom Carrier, sign in with your mobile number, and set up your profile so shops and customers know who has their package.
+sidebar:
+  order: 0
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_carrier_index_1_log_in from '~/assets/carrier/index/1-log-in.webp';
+import shot_carrier_index_2_profile from '~/assets/carrier/index/2-profile.webp';
+import shot_carrier_index_3_home from '~/assets/carrier/index/3-home.webp';
+
+<AppBadge app="carrier" />
+
+Nuanom Carrier is the app for riders and delivery people (carriers) who deliver for Nuanom shops. You scan the QR code on a package's label to confirm you picked it up, then confirm when you deliver it.
+
+<BeforeYouBegin>
+- Use your own mobile number, so the shop and the customer know it was you. Don't share one number between riders.
+- A phone with a camera, to scan labels and take photos.
+</BeforeYouBegin>
+
+## Download Nuanom Carrier
+
+- **Android**: [Download on Google Play](https://play.google.com/store/apps/details?id=com.nuanom.apps.merchantcarrier)
+- **iOS**: [Download on the App Store](https://apps.apple.com/gh/app/nuanom-carrier/id6758279697)
+
+## Sign in
+
+<Steps>
+
+1. Open Nuanom Carrier. On **Log in**, check the **Country** and enter your mobile number, for example **0241234567**.
+
+   <Screenshot src={shot_carrier_index_1_log_in} alt="Carrier Log in screen with the country GH (+233), the mobile number field and Send Passcode circled (1)" />
+
+2. Tap **Send Passcode**, check the number on **Confirm**, and tap **Send Passcode** again.
+3. Enter the 6-digit passcode you get and tap **Verify Passcode**. Didn't get it? Under **Didn't get it?**, tap **Send on WhatsApp** or **Call me**.
+
+</Steps>
+
+## Set up your profile
+
+The first time you sign in, you see **Complete Your Profile**.
+
+<Steps>
+
+1. Enter your **First Name** and **Last Name**, for example **Kwame Asante**.
+2. Tap **Continue**. You see **Profile created**.
+
+   <Screenshot src={shot_carrier_index_2_profile} alt="Complete Your Profile screen with First Name Kwame and Last Name Asante, and Continue circled (2)" />
+
+</Steps>
+
+## Find your way around
+
+- **Picked Orders** is the home screen: the orders you've picked up and still need to deliver.
+- The blue QR code button at the bottom right scans a package's label.
+- The clock at the top left opens **Order History**.
+- The person button at the top right opens your profile.
+
+<Screenshot src={shot_carrier_index_3_home} alt="Picked Orders screen with one PICKED order for Ama Mensah (GHS 700, Accra, Batch 46), the clock at the top left, the person button at the top right, and the blue QR code button circled (3)" />
+
+## What happens next
+
+When you pick up or deliver an order, the shop and the customer see your name and number on it.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Pick up an order" href="/carrier/pick-up-an-order/" />
+	<LinkCard title="Deliver an order" href="/carrier/deliver-an-order/" />
+	<LinkCard title="An online order, start to finish" href="/together/online-order/" />
+</CardGrid>

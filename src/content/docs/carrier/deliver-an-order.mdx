@@ -1,0 +1,50 @@
+---
+title: Deliver an order
+description: Confirm the delivery when you hand a package to the customer, with a photo or note if it helps.
+sidebar:
+  order: 2
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_carrier_deliver_an_order_1_order from '~/assets/carrier/deliver-an-order/1-order.webp';
+import shot_carrier_deliver_an_order_2_confirm from '~/assets/carrier/deliver-an-order/2-confirm.webp';
+
+<AppBadge app="carrier" />
+
+Confirm each delivery when the package reaches the customer. This tells the customer and the shop it's done.
+
+<BeforeYouBegin>
+- You've picked up the order. See [Pick up an order](/carrier/pick-up-an-order/).
+</BeforeYouBegin>
+
+<Steps>
+
+1. On **Picked Orders**, tap the order. (Or scan its label with the blue QR code button.)
+2. To call the customer, tap their number at the top.
+3. Hand over the package, then tap **Confirm Delivery**.
+
+   <Screenshot src={shot_carrier_deliver_an_order_1_order} alt="Picked order 2026-75 scrolled to Delivery Information: carrier Kwame Asante, the pickup photo and note, delivery to Accra (East Legon, near the A&C Mall), and Confirm Delivery circled (1)" />
+
+4. If you want, add photos under **Images (optional)** and a **Note (optional)**, for example "Delivered to Ama at East Legon". For a package sent on by bus to another region, add a photo of the bus waybill.
+5. Tap **Delivered**. You see **Delivery confirmed**.
+
+   <Screenshot src={shot_carrier_deliver_an_order_2_confirm} alt="Confirm Delivery sheet with one photo of the package, the note 'Delivered to AMA at East Legon', and Delivered circled (2)" />
+
+</Steps>
+
+## What happens next
+
+- The order leaves **Picked Orders** and shows in your **Order History**.
+- The customer gets a message that their package was delivered, with a link to their receipt.
+- The shop gets a notification that you delivered it, and sees your photos and note on the order.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="See your order history" href="/carrier/history/" />
+	<LinkCard title="Pick up an order" href="/carrier/pick-up-an-order/" />
+	<LinkCard title="An online order, start to finish" href="/together/online-order/" />
+</CardGrid>

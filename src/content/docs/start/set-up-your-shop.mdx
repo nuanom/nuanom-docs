@@ -1,0 +1,107 @@
+---
+title: Set up your shop
+description: A checklist to get your shop ready to sell, in the same order as the Getting Started guide in the Merchant app.
+sidebar:
+  order: 2
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_set_up_your_shop_1_getting_started from '~/assets/merchant/set-up-your-shop/1-getting-started.webp';
+import shot_merchant_set_up_your_shop_2_welcome from '~/assets/merchant/set-up-your-shop/2-welcome.webp';
+import shot_merchant_set_up_your_shop_3_delivery_options from '~/assets/merchant/set-up-your-shop/3-delivery-options.webp';
+import shot_merchant_set_up_your_shop_4_add_products from '~/assets/merchant/set-up-your-shop/4-add-products.webp';
+import shot_merchant_set_up_your_shop_5_customize from '~/assets/merchant/set-up-your-shop/5-customize.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+The Merchant app has a **Getting Started** guide that sets up your shop with you, one screen at a time. This page is the same checklist, with a link to the full guide for each step.
+
+<BeforeYouBegin>
+- Get the Merchant app and [sign in](/start/sign-in/) with your mobile number.
+- [Create a business](/merchant/shop/create-a-business/). The guide opens by itself the first time you open a new shop.
+- Have ready: your delivery areas and prices, a short description of your shop, your call and WhatsApp numbers, your logo, and photos of your products.
+</BeforeYouBegin>
+
+## Open the guide
+
+The guide opens on its own for a new shop. To open it any time:
+
+- **Phone app:** go to <UiPath path="Business › Getting Started" />.
+- **Computer:** on merchant.nuanom.com, click **Getting Started** in the menu on the left.
+
+<Screenshot src={shot_merchant_set_up_your_shop_1_getting_started} alt="Business tab for Gadgets Shop with the green Getting Started row ('Learn how Nuanom works and get your shop ready') circled" />
+
+The first screens show how Nuanom works and ask a few questions about your shop, like **How many orders do you receive via WhatsApp everyday?** Answer them and tap **Continue**. Then the setup starts.
+
+<Screenshot src={shot_merchant_set_up_your_shop_2_welcome} alt="Getting Started guide first screen 'Welcome, Gadgets Shop!' with the Continue button circled" />
+
+## The checklist
+
+<Steps>
+
+1. **Delivery options.** Add the places you deliver to and what each costs, for example **Accra — GH₵ 0** (the customer pays the rider) and **Outside Greater Accra Region — GH₵ 85**. You need at least one.
+   [Set delivery options](/merchant/shop/delivery-options/)
+
+   <Screenshot src={shot_merchant_set_up_your_shop_3_delivery_options} alt="Getting Started 'Delivery options for your shop' screen listing Accra (GHS 0) and Outside Greater Accra Region (GHS 85), with Add delivery option circled" />
+
+2. **Information about your business.** What you sell, your opening hours and where you are. You need this to continue.
+   [Update your shop info](/merchant/shop/shop-info/)
+
+3. **Contact Info.** Your **Call Number** and **WhatsApp Number** are required. Instagram, Facebook, TikTok and Telegram links are optional.
+   [Update your shop info](/merchant/shop/shop-info/)
+
+4. **Delivery Policy** and **Return Policy.** When customers get their packages, and whether you take returns. Both are optional.
+   [Update your shop info](/merchant/shop/shop-info/)
+
+5. **Logo.** A square logo and a wide logo. Both are optional: add the ones you have.
+   [Add your logo](/merchant/shop/logo/)
+
+6. **Departments & Categories.** How you group your products, for example **Phones › Accessories**. Optional.
+   [Departments and categories](/merchant/products/departments-categories/)
+
+7. **Add products.** The guide shows good product photos (official images or well-lit photos, never social media screenshots) and a short video. Then tap **Add product**, or **Import products** to bring them in from another platform. You need at least one product to continue.
+   [Add a product](/merchant/products/add-a-product/)
+
+   <Screenshot src={shot_merchant_set_up_your_shop_4_add_products} alt="Getting Started 'Add products' screen showing '297 products added' and the product list, with Add product circled next to Import products" />
+
+8. **Have you added all your products?** If you answer **No**, the guide takes you back to add more. If you have reached your plan's product limit, the button says **See plans** instead.
+   [Plans and upgrading](/start/plans/)
+
+9. **Do you want your own mobile apps?** Your own apps come with the Pro+ plan. The guide skips this if you are already on Pro+.
+   [Plans and upgrading](/start/plans/)
+
+10. **Customize your website.** Pick a theme and tap **Publish**. On the Free plan you can publish the Classic theme; other themes need a paid plan.
+    [Customize your website](/merchant/website/customize/)
+
+    <Screenshot src={shot_merchant_set_up_your_shop_5_customize} alt="Getting Started 'Customize your website.' screen with the Boutique theme (LIVE) selected and the Publish button circled" />
+
+11. **Connect WhatsApp AI Assistant.** On a paid plan, tap **Connect** and link your shop's WhatsApp number. On the Free plan, the button says **Upgrade**. You can also tap **Skip for now**.
+    [WhatsApp AI Assistant](/merchant/whatsapp-ai/)
+
+12. **You are all set!** Tap **Done**.
+
+</Steps>
+
+<Aside type="tip">
+The guide remembers where you stopped on this phone or computer. Open it again from **Getting Started** to carry on.
+</Aside>
+
+## What happens next
+
+Your website at `<your-shop>.nuanom.shop` shows your products, delivery options and shop info. Customers can order and pay, and you see their orders in the **Orders** tab. On Pro+, your shop can also have [its own app](/merchant/website/your-own-apps/) on Google Play and the App Store, with the same products and look. If you connected WhatsApp, the AI starts answering your customers.
+
+Wherever you see the **?** icon (sometimes next to the word **Guide**) in the Merchant app, tap it for help with that screen.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Share your shop and products" href="/merchant/website/share-links/" />
+	<LinkCard title="Preview your website" href="/merchant/website/preview/" />
+	<LinkCard title="An online order, from order to delivery" href="/together/online-order/" />
+	<LinkCard title="Set up POS devices for your staff" href="/merchant/team/pos-devices/" />
+</CardGrid>

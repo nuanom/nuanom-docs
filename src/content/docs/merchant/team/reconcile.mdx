@@ -1,0 +1,55 @@
+---
+title: Reconcile a POS device
+description: Check how much cash and direct payments a POS device has collected, then reset its total once you've received the money.
+sidebar:
+  order: 3
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_reconcile_1_summary from '~/assets/merchant/reconcile/1-summary.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+When staff sell with PAID DIRECT, the customer pays them (cash, or Mobile Money to your number), not Nuanom. Nuanom adds up these orders for each POS device. At the end of the day (or week), you check the money they hand over against that total, then reconcile to start again from zero.
+
+<BeforeYouBegin>
+- You need to be the shop owner.
+- Collect the money from the staff member first.
+</BeforeYouBegin>
+
+<Steps>
+
+1. Go to <UiPath path="Business › POS" /> and tap the device, for example **Counter 1**.
+
+2. Under **Reconciliation Summary**, check **Total Orders** and **Total Amount**, for example 1 order, GH₵ 250. This is what the device has collected directly since you last reconciled.
+
+   <Screenshot src={shot_merchant_reconcile_1_summary} alt="POS device Counter 1 with its Reconciliation Summary (Total Orders 1, Total Amount GHS 250) and the red Reconcile button circled" />
+
+3. Count the money. If it matches, tap **Reconcile**.
+
+4. Tap **Reconcile** again to confirm. This can't be undone. You'll see how many orders were reconciled.
+
+</Steps>
+
+The summary goes back to zero. New PAID DIRECT orders from this device start a new total.
+
+## What happens next
+
+Staff see the same total in the POS app, and it resets there too: see [Reconciliation](/pos/reconciliation/).
+
+<Aside type="note">
+A PAID DIRECT order that's canceled no longer counts in the total.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Reconciliation (POS)" href="/pos/reconciliation/" />
+	<LinkCard title="Approve orders from POS" href="/merchant/orders/approve-pos-orders/" />
+	<LinkCard title="Running a team" href="/together/running-a-team/" />
+</CardGrid>

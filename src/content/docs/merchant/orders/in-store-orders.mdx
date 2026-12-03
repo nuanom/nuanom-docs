@@ -1,0 +1,66 @@
+---
+title: Hand over in-store orders
+description: Find paid orders without delivery in the In-Store section and confirm delivery when the customer collects them, so they get their receipt.
+sidebar:
+  order: 3
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_in_store_orders_1_in_store from '~/assets/merchant/in-store-orders/1-in-store.webp';
+import shot_merchant_in_store_orders_2_confirm_delivery from '~/assets/merchant/in-store-orders/2-confirm-delivery.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+An in-store order is a paid order without delivery: the customer collects it at your shop. It waits in <UiPath path="Orders › In-Store" /> with the status PREPARING until you hand it over.
+
+Orders get here when:
+
+- You or a POS create an order without delivery, and the customer pays with the payment link or you turn on PAID DIRECT.
+- You approve a PAID DIRECT order from a POS (see [Approve orders from POS](/merchant/orders/approve-pos-orders/)).
+- A customer orders on your website or app without delivery, and pays.
+
+<BeforeYouBegin>
+- Any plan.
+- In the POS app, only devices with the **Orders Manager** role can confirm delivery.
+</BeforeYouBegin>
+
+<Steps>
+
+1. Go to <UiPath path="Orders › In-Store" />. The number on the section says how many orders are waiting.
+
+   <Screenshot src={shot_merchant_in_store_orders_1_in_store} alt="Orders with the In-Store (PREPARING) section circled; no orders are waiting, so it says Nothing to see yet." />
+
+2. Tap the order. Check the customer and the products. The box under the status says "Packaging in progress. Next: Confirm delivery".
+
+3. Get the products ready and give them to the customer.
+
+4. Tap **Confirm Delivery**, then **Yes, Delivered**.
+
+   <Screenshot src={shot_merchant_in_store_orders_2_confirm_delivery} alt="An order for GHS 600, PAID, with the Are you sure? dialog (This will mark the order as DELIVERED and send the customer a notification.) and its Yes, Delivered button circled" />
+
+</Steps>
+
+The order becomes DELIVERED and leaves **In-Store**. You find it later in Order History.
+
+## What happens next
+
+- **Customer**: gets a text (or email) that their order was delivered, with a link to download the receipt. They can also review the products they bought.
+- **POS**: the order leaves **In-Store** on POS devices too. If it was a PAID DIRECT order from a POS device, it still counts on that device until you reconcile it (see [Reconcile a POS device](/merchant/team/reconcile/)).
+- **You**: get an "Order delivered" notification. If a POS confirmed it, the notification names the device.
+
+<Aside type="tip">
+An order that hasn't been paid yet is in <UiPath path="Orders › POS" /> as UNPAID, not here. Open it and tap **View QR Code** so the customer can scan and pay on their phone.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Create an order" href="/merchant/orders/create-an-order/" />
+	<LinkCard title="Approve orders from POS" href="/merchant/orders/approve-pos-orders/" />
+	<LinkCard title="A sale at the counter, start to finish" href="/together/counter-sale/" />
+</CardGrid>

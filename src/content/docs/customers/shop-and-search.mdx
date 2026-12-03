@@ -1,0 +1,89 @@
+---
+title: Browse and search a shop
+description: Find products by department or search, choose a size or colour, and add them to your cart.
+sidebar:
+  order: 1
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import PlanBadge from '~/components/PlanBadge.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_customers_shop_and_search_1_shop_all from '~/assets/customers/shop-and-search/1-shop-all.webp';
+import shot_customers_shop_and_search_2_departments from '~/assets/customers/shop-and-search/2-departments.webp';
+import shot_customers_shop_and_search_3_search from '~/assets/customers/shop-and-search/3-search.webp';
+import shot_customers_shop_and_search_4_product from '~/assets/customers/shop-and-search/4-product.webp';
+import shot_customers_shop_and_search_5_select_product from '~/assets/customers/shop-and-search/5-select-product.webp';
+
+**For shop owners:** this is how customers find your products on your website and apps.
+
+<PlanBadge from="free" />
+
+## Browse by department
+
+<Steps>
+
+1. Open the menu and tap **Shop All**. In the shop's own app, go to the **Home** tab.
+
+   <Screenshot src={shot_customers_shop_and_search_1_shop_all} alt="Gadgets Shop website home page on a phone, with the menu button at the top right of the header" />
+
+2. Tap the title at the top (it says **All** at first) to open **Browse by Department**, then tap a department or category.
+
+   <Screenshot src={shot_customers_shop_and_search_2_departments} alt="Gadgets Shop website showing the Electronics department, with Date and Descending to change the order and its categories (Audio, Communications…) below" />
+
+3. To change the order, tap **Date**, **Name** or **Price**, and **Descending** or **Ascending**.
+
+</Steps>
+
+## Search
+
+<Steps>
+
+1. Tap the search icon at the top of the page.
+2. Type what you want, for example **speaker**, in **Search products...**, then tap **Search**.
+
+   <Screenshot src={shot_customers_shop_and_search_3_search} alt="Gadgets Shop search with 'speaker' typed and results such as the Lenovo K3 Portable Speaker (GHS 250, SOLD OUT)" />
+
+</Steps>
+
+If nothing matches, you'll see **No products match** and what you searched for. Try a shorter word.
+
+## Choose a product and add it to your cart
+
+<Steps>
+
+1. Tap a product to open it. You'll see its photos, price, description and reviews.
+
+   <Screenshot src={shot_customers_shop_and_search_4_product} alt="Product page for the DELBEST Q20 26000mAh Jump Starter Kit, GHS 700, with ADD TO CART circled (4)" />
+
+2. Tap **ADD TO CART**.
+3. In **Select Product**, choose the options the product has (for example **Color: Black** or **Size: M**). The photos change to match where the shop has added them.
+4. Set how many you want, then tap **ADD TO CART**.
+
+   <Screenshot src={shot_customers_shop_and_search_5_select_product} alt="Select Product for the DELBEST Q20 Jump Starter Kit (GHS 700) with Color Black chosen, quantity 1 and ADD TO CART circled (5)" />
+
+5. Tap **Go to cart** to check out, or **Keep shopping** to add more.
+
+</Steps>
+
+## Labels you may see on a product
+
+- **PREORDER**: the product isn't in stock yet. You pay now and the shop sends it when it arrives. A preorder can't be in the same order as products in stock: order them separately.
+- **SOLD OUT**: none left of this product, or of the options you chose.
+- **IN-STORE ONLY** and **Available in store only, not for online orders.**: you can buy it at the shop, not online.
+- **Wholesale prices**: some shops show lower prices for bigger quantities, for example **GH₵ 45** for **10+ of this** or **20+ in cart**. Your cart uses the lower price when you reach the quantity.
+
+<Aside type="tip">
+To share a product with a friend, tap **Copy Product Link** on the product page.
+</Aside>
+
+## What happens next
+
+The shop owner sees which products sell in the Merchant app. If you add to your cart while logged in and don't order, the shop may see it as an abandoned cart, and you may get one reminder with a link that puts the items back in your cart.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Check out and pay" href="/customers/checkout/" />
+	<LinkCard title="Abandoned carts" href="/merchant/orders/abandoned-carts/" />
+	<LinkCard title="Customize your website" href="/merchant/website/customize/" />
+</CardGrid>

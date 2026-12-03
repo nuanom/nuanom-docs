@@ -1,0 +1,65 @@
+---
+title: Add your contact info
+description: Add your call and WhatsApp numbers and your social media links, so customers can reach you from your website and app.
+sidebar:
+  order: 3
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_contact_info_1_settings from '~/assets/merchant/contact-info/1-settings.webp';
+import shot_merchant_contact_info_2_numbers from '~/assets/merchant/contact-info/2-numbers.webp';
+import shot_merchant_contact_info_3_update from '~/assets/merchant/contact-info/3-update.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Your contact info tells customers how to call you, chat on WhatsApp and find you on social media.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+- The number customers should call, and your WhatsApp number. Both are required.
+- Links to your Instagram, Facebook, TikTok or Telegram pages, if you have them, for example `https://instagram.com/gadgetsgh`.
+</BeforeYouBegin>
+
+## Add your contact info
+
+<Steps>
+
+1. Go to <UiPath path="Business › Settings › Contact Info" />. On merchant.nuanom.com, click **Settings** in the menu, then **Contact Info**.
+
+   <Screenshot src={shot_merchant_contact_info_1_settings} alt="Settings screen for Gadgets Shop with Contact Info circled" />
+
+2. Enter your **Call Number (required)**.
+
+3. Enter your **WhatsApp Number (required)**. You can type it the local way, for example 0XXXXXXXXX. The app changes it to 233XXXXXXXXX for you.
+
+   <Screenshot src={shot_merchant_contact_info_2_numbers} alt="Contact Info screen with Call Number 0241234567, WhatsApp Number 233241234567 and Instagram and TikTok links filled in" />
+
+4. Add any of **Instagram Link**, **Facebook Link**, **TikTok Link** and **Telegram Link**. Paste the full link, starting with `https://`.
+
+5. Tap **Update** at the top right.
+
+   <Screenshot src={shot_merchant_contact_info_3_update} alt="Contact Info screen with the numbers and links filled in and the Update button circled at the top right" />
+
+</Steps>
+
+<Aside type="caution">
+A social link must be a full web address, like `https://tiktok.com/@gadgetsgh`. Just a username (like `@gadgetsgh`) shows **Must be a valid URL** and won't save.
+</Aside>
+
+## What happens next
+
+- Customers see buttons to WhatsApp you, call you and open your social pages on your website's **Contact** page, on your **Links** page (`your-slug.nuanom.shop/links`) and, if you have [your own app](/merchant/website/your-own-apps/) (Pro+), under **Account › Contact** in the app.
+- The WhatsApp button opens a chat with your WhatsApp number.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Share your shop and products" href="/merchant/website/share-links/" />
+	<LinkCard title="Add your logo" href="/merchant/shop/logo/" />
+	<LinkCard title="Update your shop info" href="/merchant/shop/shop-info/" />
+</CardGrid>

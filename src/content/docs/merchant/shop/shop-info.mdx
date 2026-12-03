@@ -1,0 +1,77 @@
+---
+title: Update your shop info
+description: Add your About text, delivery and return policies, size guide and FAQs, so customers can answer their own questions on your website and app.
+sidebar:
+  order: 1
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_shop_info_1_settings from '~/assets/merchant/shop-info/1-settings.webp';
+import shot_merchant_shop_info_2_edit_info from '~/assets/merchant/shop-info/2-edit-info.webp';
+import shot_merchant_shop_info_3_size_info from '~/assets/merchant/shop-info/3-size-info.webp';
+import shot_merchant_shop_info_4_faqs from '~/assets/merchant/shop-info/4-faqs.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Your shop info is the text customers read about your shop: who you are, how you deliver, your returns, sizes and common questions. It all lives on one screen, **Edit Info**.
+
+<BeforeYouBegin>
+- The Merchant app, or merchant.nuanom.com on a computer.
+- The text you want to add. For example, a delivery policy: "Same-day delivery in Accra if you order before 2pm. Next-day delivery to Kumasi."
+</BeforeYouBegin>
+
+## Edit your shop info
+
+<Steps>
+
+1. Go to <UiPath path="Business › Settings › Edit Info" />. On merchant.nuanom.com, click **Settings** in the menu, then **Edit Info**.
+
+   <Screenshot src={shot_merchant_shop_info_1_settings} alt="Settings screen for Gadgets Shop with Edit Info circled" />
+
+2. Change your business **Name (required)** if you need to. The **Slug** under it can't be changed.
+
+3. Tap **About (optional)**, type a few sentences about your shop, then tap the tick (✓) at the top right.
+
+   <Screenshot src={shot_merchant_shop_info_2_edit_info} alt="Update Business screen showing the Gadgets Shop square and wide logos, with the Name (required) box below them" />
+
+4. Do the same for **Delivery Policy (optional)** and **Return Policy (optional)**.
+
+   Example return policy: "Exchanges within 7 days with your receipt. Please record a video when you unbox your order."
+
+5. If you sell clothes, shoes or anything with sizes, tap **Size Info (optional)**. Add text, a size chart picture, or both, then tap the tick (✓).
+
+   <Screenshot src={shot_merchant_shop_info_3_size_info} alt="Empty Size Info screen with a Text (optional) box, an Add image button under Images (optional) and the tick at the top right" />
+
+6. Tap **FAQs (optional)**, then **Add FAQ**. Enter the **Question** and **Answer**, then tap **Add**. Add as many as you like, then tap the tick (✓).
+
+   <Screenshot src={shot_merchant_shop_info_4_faqs} alt="Empty FAQs screen with the Add FAQ button and the tick at the top right" />
+
+</Steps>
+
+Your changes save by themselves. You'll see **Business updated** each time.
+
+<Aside type="tip">
+To change the order of your FAQs, touch and hold one, then drag it. To change or remove one, tap it, then tap **Update** or **Delete**.
+</Aside>
+
+## What happens next
+
+Customers see your info on your website and app:
+
+- **About** on the About page.
+- **Delivery Policy**, **Return Policy**, **Size Info** and **FAQs** each on their own page, in the customer's account menu. A page only shows when you've filled it in.
+
+The WhatsApp AI also uses this info to answer customers' questions. See [WhatsApp AI](/merchant/whatsapp-ai/).
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Add your contact info" href="/merchant/shop/contact-info/" />
+	<LinkCard title="Add your logo" href="/merchant/shop/logo/" />
+	<LinkCard title="Set delivery options" href="/merchant/shop/delivery-options/" />
+</CardGrid>

@@ -1,0 +1,64 @@
+---
+title: An order on WhatsApp
+description: How the WhatsApp AI Assistant answers a customer and takes their order, and how you step in when a conversation becomes Unresolved.
+sidebar:
+  order: 3
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_together_whatsapp_order_1_unresolved from '~/assets/together/whatsapp-order/1-unresolved.webp';
+import shot_together_whatsapp_order_2_resolve from '~/assets/together/whatsapp-order/2-resolve.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="pos" /> <PlanBadge from="basic" />
+
+With the WhatsApp AI Assistant connected, an AI answers customers on your shop's WhatsApp number and takes their orders. You only step in when it asks for help.
+
+{/* diagram: WhatsApp order — customer messages shop WhatsApp → AI answers (Ongoing) → AI quotes and creates order, sends payment link → customer pays (NEW / PREPARING) → normal order flow; branch: AI needs help → Unresolved + notification → you Reply or Resolve with instructions → AI continues → Resolved */}
+
+<Steps>
+
+1. **The customer messages your shop on WhatsApp.**
+   Kwame Asante writes: "I'm looking for a handbag to buy. Something for school." The conversation shows under **Ongoing** (**AI RESPONDING**) in <UiPath path="Business › WhatsApp AI Assistant" />.
+   [WhatsApp AI Assistant](/merchant/whatsapp-ai/)
+
+2. **The AI answers and takes the order.**
+   It finds the products, quotes the price with delivery, and checks the total with Kwame. When he agrees, it creates the order and sends him the payment link.
+
+3. **Kwame pays.**
+   Once he pays with Mobile Money or a card, the order becomes **NEW** (or **PREPARING** if there's no delivery) and you get a **New order** notification. From here it's a normal order: see [An online order, from order to delivery](/together/online-order/). The AI can also send him the receipt.
+
+4. **If the AI needs you, the conversation becomes Unresolved.**
+   For a complaint, or something only a person can check or decide, the AI tells the customer "I've flagged this conversation for a team member who will follow up with you shortly." and stops replying. The conversation moves to **Unresolved** (**AI PAUSED**), and you get a "Customer needs assistance" notification.
+
+   <Screenshot src={shot_together_whatsapp_order_1_unresolved} alt="Merchant app WhatsApp AI screen (red dot and Connect button: no number connected) on Unresolved (AI PAUSED), with one conversation from Kwame Asante, summarised as a beige handbag order, circled (1)" />
+
+5. **You resolve it.**
+   Open the conversation to read the AI's summary and the full chat. Type a reply yourself, or tap **Resolve** and tell the AI what to do under **Instructions** (for example, offer Kwame a free exchange at the Accra shop), then tap **Submit**. The AI picks the conversation up again and remembers your answer for next time.
+   [WhatsApp conversations](/merchant/whatsapp-ai/conversations/)
+
+   <Screenshot src={shot_together_whatsapp_order_2_resolve} alt="Resolve Conversation screen with an example instruction typed under Instructions ('Offer a free exchange; … bring it to the Accra shop.') and Submit circled (2)" />
+
+6. **The conversation ends.**
+   When a chat has gone quiet and the customer's need is met, the AI moves it to **Resolved** (**DONE**).
+
+</Steps>
+
+<Aside type="caution">
+Answer **Unresolved** conversations quickly: the customer is waiting. One left for more than 24 hours is moved to **Resolved** on its own.
+</Aside>
+
+<Aside type="tip">
+Staff can handle conversations on POS too, with the **WhatsApp AI Manager** role. See [Running a team](/together/running-a-team/).
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="WhatsApp conversations" href="/merchant/whatsapp-ai/conversations/" />
+	<LinkCard title="Plans and upgrading" href="/start/plans/" />
+	<LinkCard title="Getting paid" href="/together/getting-paid/" />
+</CardGrid>

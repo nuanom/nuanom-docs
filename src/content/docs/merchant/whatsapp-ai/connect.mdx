@@ -1,0 +1,69 @@
+---
+title: Connect your WhatsApp number
+description: Link your shop's WhatsApp number to the WhatsApp AI Assistant with a pairing code, so the AI starts answering your customers.
+sidebar:
+  order: 2
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_connect_1_connect from '~/assets/merchant/connect/1-connect.webp';
+import shot_merchant_connect_2_phone from '~/assets/merchant/connect/2-phone.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="basic" />
+
+You link your shop's WhatsApp to Nuanom the same way you'd link WhatsApp on a computer: with a code you enter in WhatsApp's **Linked Devices**.
+
+<BeforeYouBegin>
+- A paid plan: Basic 3-Months, Pro or Pro+.
+- You need to be the shop owner. POS devices can't connect or disconnect WhatsApp.
+- The phone with your shop's WhatsApp, in your hand. Use a number just for your shop, not a personal one.
+- Your products, delivery options and shop info added (see [WhatsApp AI Assistant](/merchant/whatsapp-ai/)).
+</BeforeYouBegin>
+
+<Steps>
+
+1. Go to <UiPath path="Business › WhatsApp AI Assistant" />. On merchant.nuanom.com, click **WhatsApp AI** in the menu. The red dot next to **WhatsApp AI** means no number is connected.
+
+2. Tap **Connect** at the top right.
+
+   <Screenshot src={shot_merchant_connect_1_connect} alt="WhatsApp AI screen with the red dot (no number connected), the empty Unresolved, Ongoing and Resolved tabs, and Connect circled at the top right" />
+
+3. Enter your shop's WhatsApp number in **Phone Number**, as 10 digits, for example 0241234567. Tap **Submit**.
+
+   <Screenshot src={shot_merchant_connect_2_phone} alt="Connect WhatsApp screen with the two notes (add products and shop info first; only use a dedicated number), the empty Phone Number box and Submit circled at the top right" />
+
+4. You'll see the **WhatsApp Pairing Code** and how long it lasts. Tap the code to copy it.
+
+   {/* screenshot: merchant/connect/3-code | phone | WhatsApp Pairing Code screen with an 8-character code, "Expires in 152s" and the How to link on WhatsApp steps */}
+
+5. On the phone with your shop's WhatsApp, open WhatsApp and tap **Settings › Linked Devices**.
+
+6. Tap **Link a device**, then **Link with phone number instead**.
+
+7. Enter the code. You'll see "WhatsApp connected!" in the Nuanom app, and the dot next to **WhatsApp AI** turns green.
+
+</Steps>
+
+If the code runs out first, you'll see "This code has expired." Tap **Get a new code** and enter the new one.
+
+## What happens next
+
+- **Customers**: when they message your shop's WhatsApp, the AI answers them.
+- **You**: conversations show on the WhatsApp AI screen. You get an alert when one needs you. See [Handle WhatsApp conversations](/merchant/whatsapp-ai/conversations/).
+- **Your phone**: keep using WhatsApp on it as normal. Nuanom shows as a linked device.
+
+<Aside type="caution">
+If you remove Nuanom from **Linked Devices** in WhatsApp, the AI stops and you get a "WhatsApp disconnected" notification. Connect again to start it.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Handle WhatsApp conversations" href="/merchant/whatsapp-ai/conversations/" />
+	<LinkCard title="Disconnect WhatsApp" href="/merchant/whatsapp-ai/disconnect/" />
+</CardGrid>

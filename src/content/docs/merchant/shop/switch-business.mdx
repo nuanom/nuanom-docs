@@ -1,0 +1,64 @@
+---
+title: Switch business
+description: Move between your businesses in the Merchant app or on merchant.nuanom.com when you run more than one shop.
+sidebar:
+  order: 7
+---
+
+import { Steps, Tabs, TabItem, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_switch_business_1_switch_link from '~/assets/merchant/switch-business/1-switch-link.webp';
+import shot_merchant_switch_business_2_select from '~/assets/merchant/switch-business/2-select.webp';
+import shot_merchant_switch_business_3_website from '~/assets/merchant/switch-business/3-website.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+If your mobile number is on more than one business, you can switch between them. Everything you see (orders, products, money, settings) is for the business you pick.
+
+<BeforeYouBegin>
+- Two or more businesses on your mobile number. See [Create a business](/merchant/shop/create-a-business/).
+</BeforeYouBegin>
+
+## Switch to another business
+
+<Tabs syncKey="device">
+<TabItem label="Phone app">
+<Steps>
+
+1. Go to <UiPath path="Business › Switch Business" />.
+
+   <Screenshot src={shot_merchant_switch_business_1_switch_link} alt="Business tab for Gadgets Shop with the Switch Business link under the shop links circled" />
+
+2. On **Select Business**, tap the business you want.
+
+   <Screenshot src={shot_merchant_switch_business_2_select} alt="Select Business screen listing Another shop and Gadgets Shop, with Create Business under them" />
+
+</Steps>
+</TabItem>
+<TabItem label="Computer">
+<Steps>
+
+1. Click **Switch business** at the top of the menu, under your business name.
+
+   <Screenshot src={shot_merchant_switch_business_3_website} alt="merchant.nuanom.com Select Business page listing Another shop and Gadgets Shop, with Switch business circled at the top of the menu" device="computer" />
+
+2. On **Select Business**, click the business you want.
+
+</Steps>
+</TabItem>
+</Tabs>
+
+## What happens next
+
+The business you picked opens: on the phone at its **Business** tab, on the website at its **Orders**. Your other businesses keep running as normal; their customers can still order.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Create a business" href="/merchant/shop/create-a-business/" />
+	<LinkCard title="Delete a business" href="/merchant/shop/delete-business/" />
+</CardGrid>

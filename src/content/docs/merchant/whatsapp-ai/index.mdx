@@ -1,0 +1,58 @@
+---
+title: WhatsApp AI Assistant
+description: What the WhatsApp AI Assistant does for your shop, which plans include it, what it costs, and how to get it ready.
+sidebar:
+  order: 1
+---
+
+import { Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_whatsapp_ai_1_business_row from '~/assets/merchant/whatsapp-ai/1-business-row.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="basic" />
+
+In Ghana, most customers still ask questions and order on WhatsApp. The WhatsApp AI Assistant answers your shop's WhatsApp for you, day and night: it answers questions about your products, prices and delivery, and takes orders.
+
+## What it does
+
+- Answers customers on your shop's WhatsApp number, using your products, shop info and delivery options.
+- Takes orders and sends the customer a payment link. These orders show in your **Orders** like any other, with the source WhatsApp AI.
+- When it can't help (a complaint, or something someone has to check), it pauses, tells the customer someone will get back to them, and alerts you. You tell it how to continue. See [Handle WhatsApp conversations](/merchant/whatsapp-ai/conversations/).
+
+Find it at <UiPath path="Business › WhatsApp AI Assistant" /> in the app, or **WhatsApp AI** in the menu on merchant.nuanom.com. Staff with the **WhatsApp AI Manager** role can handle conversations in the POS app.
+
+<Screenshot src={shot_merchant_whatsapp_ai_1_business_row} alt="Business tab for Gadgets Shop with the WhatsApp AI Assistant row circled, showing a badge of 1" />
+
+## Plans and cost
+
+<BeforeYouBegin>
+- The WhatsApp AI Assistant comes with paid plans: Basic 3-Months, Pro and Pro+. It isn't on the Free plan. See [Plans and upgrading](/start/plans/).
+- Nuanom takes 2.99% of sales the AI makes.
+</BeforeYouBegin>
+
+On the Free plan, the WhatsApp AI screen shows "WhatsApp AI comes with a paid plan" and an **Upgrade** button instead of **Connect**.
+
+<Aside type="caution">
+If your paid plan ends and your shop goes back to Free with a number still connected, Nuanom tells you, and disconnects it 24 hours later. To use it again, upgrade, then connect your number again.
+</Aside>
+
+## Get ready
+
+Before you connect, give the AI what it needs to answer well:
+
+1. Add all your products (see [Add a product](/merchant/products/add-a-product/)).
+2. Set your delivery options and prices (see [Set delivery options](/merchant/shop/delivery-options/)).
+3. Fill in your shop info, including delivery times and opening hours.
+4. Get a WhatsApp number just for your shop. Don't use a personal number: the AI answers every chat on it.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Connect your WhatsApp number" href="/merchant/whatsapp-ai/connect/" />
+	<LinkCard title="Handle WhatsApp conversations" href="/merchant/whatsapp-ai/conversations/" />
+	<LinkCard title="A WhatsApp AI order, start to finish" href="/together/whatsapp-order/" />
+</CardGrid>

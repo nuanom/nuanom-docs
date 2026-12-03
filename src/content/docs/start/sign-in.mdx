@@ -1,0 +1,86 @@
+---
+title: Sign in
+description: Sign in to the Merchant app or merchant.nuanom.com with your mobile number and a passcode, and what to do if the passcode doesn't arrive.
+sidebar:
+  order: 3
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_sign_in_1_number from '~/assets/merchant/sign-in/1-number.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+You sign in with your mobile number. Nuanom sends you a passcode by SMS, and you type it in. There is no password to remember.
+
+<BeforeYouBegin>
+- Have your phone with you, with the Ghana mobile number you use for your shop.
+- Use the same number every time: your shops belong to that number.
+- Sign-in works the same in the Merchant app and on merchant.nuanom.com.
+</BeforeYouBegin>
+
+<Aside type="note">
+Staff on POS don't sign in this way. They log in with a code from the owner: see [Get started with POS](/pos/). Riders sign in to the Carrier app with their own mobile number: see [Get the Carrier app](/carrier/).
+</Aside>
+
+## Sign in with your mobile number
+
+<Steps>
+
+1. Open the Merchant app, or go to merchant.nuanom.com on your computer. You see **Log in**.
+
+2. Type your mobile number, for example **0241234567**, and tap **Send Passcode**.
+
+   <Screenshot src={shot_merchant_sign_in_1_number} alt="Merchant app Log in screen with GH (+233), the mobile number box showing 0241234567 and Send Passcode circled" />
+
+3. Check the number on the **Confirm** screen ("Passcode will be sent to +233 241234567."), then tap **Send Passcode**. If the number is wrong, tap **Cancel**.
+
+   {/* screenshot: merchant/sign-in/2-confirm | phone | Confirm screen showing the number the passcode will be sent to; highlight Send Passcode */}
+
+4. You get an SMS: "Your Nuanom passcode is: … Use within 5 minutes. DO NOT share." Type the 6-digit passcode on the **Verify passcode** screen. The app checks it as soon as all 6 digits are in, or tap **Verify Passcode**.
+
+   {/* screenshot: merchant/sign-in/3-verify | phone | Verify passcode screen with the passcode field and the "Didn't get it? Try another way in 0:15" countdown; highlight the passcode field */}
+
+</Steps>
+
+<Aside type="caution">
+The passcode works for 5 minutes, and you have 3 tries. Never share it with anyone, including someone who says they work for Nuanom.
+</Aside>
+
+## Didn't get it?
+
+Under the passcode, a countdown shows **Didn't get it? Try another way in 0:15**. After 15 seconds you can get the same passcode another way:
+
+- **Send on WhatsApp**: the passcode comes to the same number on WhatsApp.
+- **Call me**: you get a phone call that reads the passcode out.
+
+Each way can be used once. The screen then says how the passcode was sent, for example "Passcode sent to 0241234567 by SMS and WhatsApp."
+
+{/* screenshot: merchant/sign-in/4-didnt-get-it | phone | Verify passcode screen after the countdown, showing "Didn't get it?" with Send on WhatsApp and Call me buttons; highlight both buttons */}
+
+Still nothing? See [Troubleshooting](/help/troubleshooting/#the-passcode-didnt-arrive).
+
+## What happens next
+
+- **First time?** You have no business yet, so [create a business](/merchant/shop/create-a-business/) in the Merchant app. Then the Getting Started guide opens: see [Set up your shop](/start/set-up-your-shop/). On merchant.nuanom.com, a number with no business shows "Setup a shop with the Nuanom app".
+- **You have one business?** It opens straight away.
+- **You have more than one?** Pick one. To change later, tap **Switch Business** on the **Business** tab.
+
+## Log out
+
+At the bottom of the **Business** tab:
+
+- **Logout +233…** logs out this phone or computer.
+- **Logout All Devices** logs you out everywhere you're signed in. Use it if you lose a phone.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Set up your shop" href="/start/set-up-your-shop/" />
+	<LinkCard title="Plans and upgrading" href="/start/plans/" />
+	<LinkCard title="Troubleshooting" href="/help/troubleshooting/" />
+</CardGrid>

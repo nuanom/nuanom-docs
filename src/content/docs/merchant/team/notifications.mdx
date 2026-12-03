@@ -1,0 +1,64 @@
+---
+title: Get notifications
+description: See which alerts the Merchant app sends you and your POS staff about orders, money and WhatsApp, and where to find them.
+sidebar:
+  order: 4
+---
+
+import { Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_notifications_1_list from '~/assets/merchant/notifications/1-list.webp';
+
+<AppBadge app="merchant" /> <PlanBadge from="free" />
+
+The Merchant app tells you when something happens in your shop, like a new order or a payment, so you don't have to keep checking.
+
+<BeforeYouBegin>
+- The Merchant app on your phone, with notifications allowed in your phone's settings. merchant.nuanom.com doesn't send notifications.
+</BeforeYouBegin>
+
+## Where to find them
+
+Each alert pops up on your phone, and stays in the **Notifications** tab. A dot on the tab means you have new ones. Tap a notification about an order to open the order.
+
+<Screenshot src={shot_merchant_notifications_1_list} alt="Notifications tab circled, listing Gadgets Shop notifications such as '1 WhatsApp conversation resolved', 'Batch 45 assets generated', 'Subscription expiring soon' and 'Listing removed'" />
+
+## What you're told about
+
+| Notification | When |
+| --- | --- |
+| **New order** | A customer pays, a PAID DIRECT order is made, or you approve a POS order. |
+| **Order picked** / **Order delivered** | A rider picks up or delivers an order, or an order is marked delivered. |
+| **Order canceled** | A customer or a POS cancels an order. |
+| **Batch completed** | A batch is confirmed packed, and customers were sent receipts. |
+| **Batch assets generated** | A batch's delivery labels and packing lists are ready. |
+| **Listing removed** | A colour or size of a product was deleted. |
+| **Low stock** | A product is running low after an order. |
+| **Revenue settlement** | Your Pending balance moved to Available. |
+| **Mobile money** / **Bank withdrawal successful** | A withdrawal arrived. |
+| **Customer needs assistance** | The WhatsApp AI needs your help with a chat. |
+| **WhatsApp disconnected** | Your WhatsApp number was disconnected from the AI. |
+| **WhatsApp conversation resolved** | The WhatsApp AI resolved conversations by itself. Their summaries are ready. |
+| **Subscription expiring soon** | Your paid plan ends in 30 days. |
+
+## Who else gets them
+
+- **POS devices with the Orders Manager role** get the order notifications too.
+- **POS devices with the WhatsApp AI Manager role** get the WhatsApp AI alerts.
+- A POS device always gets notifications about the orders it made (paid, canceled).
+
+Change roles in [Set up POS devices](/merchant/team/pos-devices/).
+
+<Aside type="tip">
+Not getting notifications? Check that notifications for the Nuanom app are turned on in your phone's settings. See [Troubleshooting](/help/troubleshooting/).
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Set up POS devices" href="/merchant/team/pos-devices/" />
+	<LinkCard title="Handle WhatsApp conversations" href="/merchant/whatsapp-ai/conversations/" />
+</CardGrid>
