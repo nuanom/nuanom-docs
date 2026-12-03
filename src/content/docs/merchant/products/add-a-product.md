@@ -1,6 +1,8 @@
 ---
-title: Upload your shop's products
+title: Add a product
 description: The first step to managing your Nuanom shop.
+sidebar:
+  order: 1
 ---
 
 <iframe width="100%" style="aspect-ratio: 16/9;" src="https://www.youtube.com/embed/f0GGhBnnJHo" title="How to upload products to your shop" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -73,5 +75,5 @@ the link to make orders which you will receive in the Nuanom app. You can also c
 
 ![Share link to product](../../../../assets/share-link-products.jpeg)
 
-To further group your products you can see the guide on [Managing Departments & Categories](/guides/merchant/departments-categories/)
+To further group your products you can see the guide on [Managing Departments & Categories](/merchant/products/departments-categories/)
 

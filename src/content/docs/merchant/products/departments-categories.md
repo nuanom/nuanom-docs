@@ -1,6 +1,8 @@
 ---
-title: Managing Departments and Categories
+title: Departments and categories
 description: Group your products further to help customers browsing your website.
+sidebar:
+  order: 2
 ---
 
 ![Departments and categories](../../../../assets/departments-categories.jpeg)

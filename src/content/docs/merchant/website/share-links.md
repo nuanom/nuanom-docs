@@ -1,6 +1,8 @@
 ---
-title: Sharing products
+title: Share your shop and products
 description: Share links to your products and storefront to easily sell on social media
+sidebar:
+  order: 1
 ---
 
 ![Customer chat enquiry pain](../../../../assets/customer-enquiry-chat.jpeg)

@@ -1,6 +1,8 @@
 ---
-title: Start here
+title: Get the Merchant app
 description: Download the Nuanom app and start selling.
+sidebar:
+  order: 0
 ---
 
 ## Download

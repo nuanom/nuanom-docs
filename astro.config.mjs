@@ -5,6 +5,30 @@ import tailwind from "@astrojs/tailwind";
 
 // https://astro.build/config
 export default defineConfig({
+  site: "https://docs.nuanom.com",
+  // Old addresses keep working, especially the ones the Merchant app opens
+  // (upload-products, departments-categories, managing-orders, create-orders).
+  redirects: {
+    "/intro": "/start/what-is-nuanom/",
+    "/guides": "/",
+    "/guides/merchant": "/merchant/",
+    "/guides/merchant/shop-info": "/merchant/shop/shop-info/",
+    "/guides/merchant/delivery-options": "/merchant/shop/delivery-options/",
+    "/guides/merchant/upload-products": "/merchant/products/add-a-product/",
+    "/guides/merchant/departments-categories": "/merchant/products/departments-categories/",
+    "/guides/merchant/managing-orders": "/merchant/orders/deliver-orders/",
+    "/guides/merchant/create-orders": "/merchant/orders/create-an-order/",
+    "/guides/merchant/whatsapp-ai-assistant": "/merchant/whatsapp-ai/",
+    "/guides/merchant/preview-storefront": "/merchant/website/preview/",
+    "/guides/merchant/customize-shop": "/merchant/website/customize/",
+    "/guides/merchant/sharing-links": "/merchant/website/share-links/",
+    "/guides/merchant/settlement": "/merchant/money/settlement/",
+    "/guides/merchant/manage-pos-devices": "/merchant/team/pos-devices/",
+    "/guides/pos": "/pos/",
+    "/guides/pos/take-orders": "/pos/take-an-order/",
+    "/guides/carrier": "/carrier/",
+    "/guides/carrier/deliveries": "/carrier/deliver-an-order/",
+  },
   integrations: [
     starlight({
       favicon: "/favicon.png",
@@ -20,101 +44,36 @@ export default defineConfig({
         { icon: "twitter", label: "Twitter", href: "https://x.com/nuanomghana" },
         { icon: "instagram", label: "Instagram", href: "https://www.instagram.com/nuanomghana/" },
       ],
+      // Pages within a group are ordered by their `sidebar.order`.
       sidebar: [
         {
-          label: "Nuanom",
+          label: "Get started",
+          autogenerate: { directory: "start" },
+        },
+        {
+          label: "Merchant app",
           items: [
-            // Each item here is one entry in the navigation menu.
-            {
-              label: "Introduction",
-              link: "/intro/",
-            },
+            "merchant",
+            { label: "Your shop", collapsed: true, autogenerate: { directory: "merchant/shop" } },
+            { label: "Products", collapsed: true, autogenerate: { directory: "merchant/products" } },
+            { label: "Orders", collapsed: true, autogenerate: { directory: "merchant/orders" } },
+            { label: "WhatsApp AI", collapsed: true, autogenerate: { directory: "merchant/whatsapp-ai" } },
+            { label: "Website and apps", collapsed: true, autogenerate: { directory: "merchant/website" } },
+            { label: "Money", collapsed: true, autogenerate: { directory: "merchant/money" } },
+            { label: "Team", collapsed: true, autogenerate: { directory: "merchant/team" } },
           ],
         },
         {
-					label: "Merchant",
-					items: [
-						{
-							label: "Start here",
-							link: "/guides/merchant/",
-						},
-            {
-              label: 'Update shop info',
-              link: '/guides/merchant/shop-info/'
-            },
-            {
-              label: 'Set delivery options',
-              link: '/guides/merchant/delivery-options/'
-            },
-            {
-              label: 'Preview storefront',
-              link: '/guides/merchant/preview-storefront/'
-            },
-            {
-              label: 'Customize shop',
-              link: '/guides/merchant/customize-shop/'
-            },
-            {
-							label: 'Departments & categories',
-							link: '/guides/merchant/departments-categories/'
-						},
-						{
-							label: 'Upload products',
-							link: '/guides/merchant/upload-products/'
-						},
-						{
-							label: 'Sharing products',
-							link: '/guides/merchant/sharing-links',
-						},
-            {
-							label: 'Managing orders',
-							link: '/guides/merchant/managing-orders/'
-						},
-						{
-							label: 'Creating orders',
-							link: '/guides/merchant/create-orders/'
-						},
-            {
-              label: 'WhatsApp AI Assistant',
-              link: '/guides/merchant/whatsapp-ai-assistant/'
-            },
-             {
-              label: 'Settlement',
-              link: '/guides/merchant/settlement/'
-            },
-            {
-              label: 'Managing POS devices',
-              link: '/guides/merchant/manage-pos-devices/'
-            },
-					],
-				},
-        {
-          label: "POS",
-          items: [
-            {
-              label: "Start here",
-              link: "/guides/pos/",
-            },
-            {
-              label: "Taking orders",
-              link: "/guides/pos/take-orders/"
-            }
-          ],
+          label: "POS app",
+          autogenerate: { directory: "pos" },
         },
         {
-          label: 'Carrier',
-          items: [
-            {
-              label: 'Start here',
-              link: '/guides/carrier/'
-            },
-            {
-              label: 'Managing deliveries',
-              link: '/guides/carrier/deliveries/'
-            },
-          ],
-        }
+          label: "Carrier app",
+          autogenerate: { directory: "carrier" },
+        },
       ],
+      // When each page last changed (from git).
+      lastUpdated: true,
       customCss: ["./src/tailwind.css"],
     }),
     tailwind({

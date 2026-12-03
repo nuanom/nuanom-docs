@@ -1,6 +1,8 @@
 ---
-title: Start here
+title: Get started with the Carrier app
 description: Download Nuanom Carrier app and start delivering for Nuanom shops
+sidebar:
+  order: 0
 ---
 
 :::note

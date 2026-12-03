@@ -2,22 +2,38 @@
 // admin's content writer reads them, so what it writes matches how Nuanom
 // really works, and so can any assistant that looks for them.
 import { getCollection } from "astro:content";
+import { APPS, PLANS } from "./labels";
 
 export const SITE = "https://docs.nuanom.com";
 
 export const INTRO =
   "How to use Nuanom: the merchant app, POS and carrier apps, orders, products, delivery, payments and settlement, the WhatsApp AI assistant, and customising a shop.";
 
-// A page's address from its id ("guides/merchant/index" → /guides/merchant/).
+// A page's address from its id ("merchant/orders/index" → /merchant/orders/).
 const pathOf = (id: string) => {
   const path = id.replace(/(^|\/)index$/, "");
   return path ? `/${path}/` : "/";
 };
 
 // The words: MDX imports and components dropped, links made full addresses.
+// Components that carry words keep them: an app path, the badges, a
+// screenshot's description.
 const textOf = (body = "") =>
   body
     .replace(/^(import|export) .*$/gm, "")
+    .replace(/<UiPath\s+path="([^"]*)"\s*\/>/g, (_, path: string) =>
+      path
+        .split(/\s*[›>]\s*/)
+        .map((step) => `**${step.trim()}**`)
+        .join(" › ")
+    )
+    .replace(/<AppBadge\s+app="(\w+)"\s*\/>/g, (_, app: string) =>
+      `(${APPS[app as keyof typeof APPS] ?? app})`
+    )
+    .replace(/<PlanBadge\s+from="(\w+)"\s*\/>/g, (_, from: string) =>
+      `(${PLANS[from as keyof typeof PLANS] ?? from})`
+    )
+    .replace(/<Screenshot\b[^>]*?\balt="([^"]*)"[^>]*\/>/g, "[Screenshot: $1]")
     .replace(/<[A-Z][^>]*\/>/g, "")
     .replace(/<\/?[A-Z][^>]*>/g, "")
     .replace(/\]\(\//g, `](${SITE}/`)

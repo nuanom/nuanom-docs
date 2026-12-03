@@ -1,6 +1,8 @@
 ---
-title: Preview storefront
+title: Preview your website
 description: How to see your storefront from your customers' perspective.
+sidebar:
+  order: 2
 ---
 
 ![Preview storefront](../../../../assets/preview-storefront.jpeg)

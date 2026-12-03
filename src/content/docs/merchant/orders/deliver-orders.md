@@ -1,6 +1,8 @@
 ---
-title: Managing orders
+title: Manage and deliver orders
 description: Managing the lifecycle of orders.
+sidebar:
+  order: 1
 ---
 
 <iframe width="100%" style="aspect-ratio: 16/9;" src="https://www.youtube.com/embed/PR1IrD-qcA0" title="Managing orders" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -32,7 +34,7 @@ DRAFT orders do not appear in the Nuanom app.
 
 ### UNPAID
 
-When you [manually create an order](/guides/merchant/create-orders/), the order is initially in the UNPAID state.
+When you [manually create an order](/merchant/orders/create-an-order/), the order is initially in the UNPAID state.
 
 UNPAID orders appear in the Nuanom app under ***Orders > POS***.
 

@@ -1,6 +1,8 @@
 ---
-title: Delivery options
+title: Set delivery options
 description: Configure delivery options for your shop.
+sidebar:
+  order: 2
 ---
 
 Delivery options are displayed on the checkout page to your customers.

@@ -1,6 +1,8 @@
 ---
-title: Update shop info
+title: Update your shop info
 description: Edit your shop's information.
+sidebar:
+  order: 1
 ---
 
 Nuanom allows you to edit your shop's information. This includes your shop's logo, about information, social media links and contact information.

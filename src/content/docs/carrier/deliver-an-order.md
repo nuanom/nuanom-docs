@@ -1,6 +1,8 @@
 ---
-title: Deliveries
+title: Pick up and deliver orders
 description: Pick up and deliver packages.
+sidebar:
+  order: 1
 ---
 
 ## Scan packages
@@ -10,7 +12,7 @@ Packages for Nuanom shops have QR codes on their labels which can be scanned to 
 The QR code button at the bottom right of the app's home screen opens the scan dialog, which uses the phone's camera.
 When launched for the first time, the carrier will have to grant the Nuanom Carrier app access to the camera.
 
-![Carrier home](../../../../assets/carrier-home.png)
+![Carrier home](../../../assets/carrier-home.png)
 
 
 ## Confirm Pickup

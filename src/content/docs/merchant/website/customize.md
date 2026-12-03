@@ -1,6 +1,8 @@
 ---
-title: Customize your shop
+title: Customize your website
 description: Make your shop unique.
+sidebar:
+  order: 3
 ---
 
 Nuanom allows you to make your shop unique. The following are the customizations you can make:

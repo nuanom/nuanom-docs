@@ -1,6 +1,8 @@
 ---
-title: Managing POS devices
+title: Set up POS devices
 description: Set up and manage POS devices.
+sidebar:
+  order: 1
 ---
 
 ## Set up POS devices
@@ -34,7 +36,7 @@ At any time, you can log out a POS device from the Nuanom app by going to ***Bus
 
 ## Taking orders with the Nuanom POS app
 
-Taking orders with the Nuanom POS app works exactly the same as creating orders with the Nuanom app. See [taking orders via POS](/guides/pos/take-orders/).
+Taking orders with the Nuanom POS app works exactly the same as creating orders with the Nuanom app. See [taking orders via POS](/pos/take-an-order/).
 
 
 ## Reconciling direct payments

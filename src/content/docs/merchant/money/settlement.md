@@ -1,6 +1,8 @@
 ---
-title: Settlement
+title: Withdraw your money
 description: How to withdraw your money from Nuanom.
+sidebar:
+  order: 1
 ---
 
 Nuanom settles merchants daily. You get all payments over a day old settled into your available balance every morning at 5am.

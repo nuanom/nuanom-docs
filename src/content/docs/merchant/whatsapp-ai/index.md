@@ -1,6 +1,8 @@
 ---
 title: WhatsApp AI Assistant
 description: Use Ghana's first AI employee to take orders and respond to customer enquiries 24/7 (paid plans)
+sidebar:
+  order: 1
 ---
 
 In Ghana, most customers still reach out via WhatsApp to make enquiries and place orders. This can be overwhelming to manage as your shop grows. Nuanom's WhatsApp AI Assistant solves this problem by taking over your WhatsApp and responding to customers on your behalf.

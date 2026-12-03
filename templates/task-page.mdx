@@ -1,0 +1,67 @@
+---
+# A verb and the task, as a reader would say it.
+title: Set delivery options
+# One sentence: what you'll do and why (search and llms.txt show it).
+description: Choose where you deliver and how much each place costs, so customers see the right price at checkout.
+sidebar:
+  order: 2
+---
+
+import { Steps, Tabs, TabItem, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import deliveryList from '~/assets/merchant/delivery-options/1-list.webp';
+import addOption from '~/assets/merchant/delivery-options/2-add.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Delivery options are the places you deliver to and what each one costs. Customers pick one at checkout.
+
+<BeforeYouBegin>
+- You need to be the shop owner.
+- Have your delivery areas and prices ready, for example **Accra — GH₵ 30**, **Kumasi — GH₵ 50**.
+</BeforeYouBegin>
+
+## Add a delivery option
+
+<Tabs syncKey="device">
+<TabItem label="Phone app">
+<Steps>
+
+1. Go to <UiPath path="Business › Settings › Delivery Options" />.
+
+   <Screenshot src={deliveryList} alt="The Delivery Options screen listing Accra and Kumasi with their prices" />
+
+2. Tap **Add delivery option**, enter a name and price, then tap **Done**.
+
+   <Screenshot src={addOption} alt="Adding a delivery option named Tema for GH₵ 35" />
+
+</Steps>
+</TabItem>
+<TabItem label="Computer">
+<Steps>
+
+1. On merchant.nuanom.com, go to <UiPath path="Shop › Delivery Options" />.
+2. Click **Add delivery option**, enter a name and price, then click **Save**.
+
+</Steps>
+</TabItem>
+</Tabs>
+
+## What happens next
+
+Customers see the new option at checkout on your website and apps, and POS shows it when your staff create an order with delivery.
+
+<Aside type="tip">
+Charge less for bigger orders: …
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Add a product" href="/merchant/products/add-a-product/" />
+	<LinkCard title="Share your shop and products" href="/merchant/website/share-links/" />
+</CardGrid>
