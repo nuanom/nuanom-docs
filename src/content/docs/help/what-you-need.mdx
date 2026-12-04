@@ -1,0 +1,69 @@
+---
+title: "What you need: printers, labels and scanners"
+description: Which printer, labels or scanner each Nuanom task needs, from delivery labels to SKU QR codes, and where to buy them.
+sidebar:
+  order: 3
+---
+
+import { Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import UiPath from '~/components/UiPath.astro';
+
+You can run your shop on Nuanom with just a phone or a computer. A printer or a scanner helps for a few tasks: packing delivery orders, labelling your products, and finding products quickly at the counter.
+
+## Which task needs what
+
+| Task | What you need | How-to |
+| --- | --- | --- |
+| **Delivery labels** for a batch | A thermal label printer and 4×6 in (100×150 mm) thermal labels | [Print labels and packing lists](/merchant/orders/print-labels/) |
+| **Packing lists** and **product quantities** for a batch | An A4 printer and paper | [Print labels and packing lists](/merchant/orders/print-labels/) |
+| **SKU QR code labels** for your products | A label printer and 30×30 mm (1.18×1.18 in) labels | [Find products](/merchant/products/find-products/) |
+| **Find a product** by its barcode or SKU, or **add it to an order** | Your phone's camera, or a barcode scanner | [Find products](/merchant/products/find-products/), [Take an order (POS)](/pos/take-an-order/) |
+
+### Delivery labels
+
+When you create a batch, Nuanom makes a **Delivery Labels PDF (4x6in or 100x150mm thermal stickers)** with one label per order. Print it on a thermal label printer. It needs no ink. Your rider scans the QR code on each label with the Carrier app. See [Deliver orders](/merchant/orders/deliver-orders/).
+
+The **Packing Lists PDF** and **Product Quantities PDF** are A4 pages, for any ordinary printer.
+
+### SKU QR code labels
+
+Each product price row with a SKU has **View QR Code PDF - (1.18in x 1.18in label)**. It opens a 30×30 mm label with the product's SKU and a QR code. Print it and stick it on the item or its shelf. Scanning it finds the product.
+
+<Aside type="tip">
+No SKU yet? On the product's price row, type your own **Stock Keeping Unit** or tap **Generate SKU**. See [Add a product](/merchant/products/add-a-product/) and [Edit or delete a product](/merchant/products/edit-or-delete/).
+</Aside>
+
+### Barcode scanners
+
+A barcode or SKU QR code finds a product wherever you search with:
+
+- **The phone's camera.** Tap the QR code button next to the search: in the Merchant app's product search (the magnifying glass on **Products**), or in **Add products** when you create an order in the Merchant or POS app.
+- **A Bluetooth barcode scanner.** It works like a keyboard with a phone, tablet or computer. Put the cursor in the search box and scan: the scanner types the code for you. In **Add products** (in the apps, or at [pos.nuanom.com](https://pos.nuanom.com) and merchant.nuanom.com), the search starts by itself and finds the product with that barcode or SKU. In the product search on **Products**, tap **Search** if it doesn't start.
+
+The product needs its **Barcode** or **Stock Keeping Unit** saved on its price row. You can type a barcode or tap **Scan Barcode** when you add the product.
+
+## Where to buy them
+
+Nuanom sells shop supplies at [hardware.nuanom.shop](https://hardware.nuanom.shop):
+
+- **Delivery label printers:** Phomemo thermal label printers for 4×6 in labels.
+- **Delivery labels:** 4×6 in (100×150 mm) thermal labels, in rolls or fanfold packs of 500.
+- **Label holders:** hold a roll or a fanfold stack next to your printer.
+- **Product label printer:** the Phomemo M110 for 30×30 mm labels, with a roll included.
+- **30×30 mm QR code labels:** thermal labels for your SKU QR codes, 230 on a roll.
+- **Bluetooth barcode scanner:** reads barcodes and QR codes, also from a screen, with Bluetooth, a 2.4G receiver or a cable.
+
+To get there:
+
+- In the Merchant app, go to <UiPath path="Business › Buy Shop Supplies" />.
+- On [merchant.nuanom.com](https://merchant.nuanom.com), click **Buy Shop Supplies** in the menu.
+- Or open [hardware.nuanom.shop](https://hardware.nuanom.shop) in your browser.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Print labels and packing lists" href="/merchant/orders/print-labels/" />
+	<LinkCard title="Deliver orders" href="/merchant/orders/deliver-orders/" />
+	<LinkCard title="Find products" href="/merchant/products/find-products/" />
+	<LinkCard title="Take an order (POS)" href="/pos/take-an-order/" />
+</CardGrid>
