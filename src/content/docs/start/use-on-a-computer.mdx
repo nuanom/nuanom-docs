@@ -1,0 +1,104 @@
+---
+title: Use Nuanom on a computer
+description: Run your shop at merchant.nuanom.com and sell at the counter at pos.nuanom.com, in a web browser, with nothing to download.
+sidebar:
+  order: 4
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_get_the_app_2_website_menu from '~/assets/merchant/get-the-app/2-website-menu.webp';
+import shot_pos_index_3_orders_computer from '~/assets/pos/index/3-orders-computer.webp';
+
+<AppBadge app="website" /> <AppBadge app="pos" /> <PlanBadge from="free" />
+
+The Merchant app and the POS app also work in a web browser on a computer. There is nothing to download:
+
+- **[merchant.nuanom.com](https://merchant.nuanom.com)** is the Merchant app on a computer, for the shop owner.
+- **[pos.nuanom.com](https://pos.nuanom.com)** is the POS app on a computer, for staff at the counter.
+
+Both work on every plan, and with the same shop as the phone apps. An order, product or payment you add on one shows on the other.
+
+<BeforeYouBegin>
+- A computer with a web browser.
+- For merchant.nuanom.com: the mobile number you sign in with, and a business you already created in the Merchant app.
+- For pos.nuanom.com: an 8-digit **Login Code** from the shop owner.
+</BeforeYouBegin>
+
+## merchant.nuanom.com: run your shop
+
+It is the same account as the Merchant app. You sign in with your mobile number and the passcode Nuanom sends you, the same way as on your phone. See [Sign in](/start/sign-in/).
+
+<Steps>
+
+1. Go to [merchant.nuanom.com](https://merchant.nuanom.com).
+2. Type your mobile number, for example 0241234567, and click **Send Passcode**. Type the passcode Nuanom sends you.
+3. Pick your business if you have more than one. It opens on **Orders**, with the menu on the left.
+
+   <Screenshot src={shot_merchant_get_the_app_2_website_menu} alt="merchant.nuanom.com signed in to Gadgets Shop: the menu on the left with Switch business and Getting Started at the top, then Orders, Products, WhatsApp AI, Reports, Account, POS, Customize and Settings, then Documentation, Buy Shop Supplies, Logout and Logout All Devices" device="computer" />
+
+</Steps>
+
+### The menu on the left
+
+| In the menu | In the phone app | What it's for |
+| --- | --- | --- |
+| **Switch business** | <UiPath path="Business › Switch Business" /> | Move to another of your businesses. See [Switch business](/merchant/shop/switch-business/). |
+| **Getting Started** | <UiPath path="Business › Getting Started" /> | The setup checklist. See [Set up your shop](/start/set-up-your-shop/). |
+| **Orders** | **Orders** tab | Create, find and deliver orders. See [Create an order](/merchant/orders/create-an-order/). |
+| **Products** | **Products** tab | Add and edit products. See [Add a product](/merchant/products/add-a-product/). |
+| **WhatsApp AI** | <UiPath path="Business › WhatsApp AI Assistant" /> | Connect WhatsApp and read conversations. See [WhatsApp AI Assistant](/merchant/whatsapp-ai/). |
+| **Reports** | <UiPath path="Business › Reports" /> | Your sales. See [your reports](/merchant/money/reports/). |
+| **Account** | <UiPath path="Business › Account" /> | Your balance and withdrawals. See [Withdraw your money](/merchant/money/settlement/). |
+| **POS** | <UiPath path="Business › POS" /> | Your staff's POS devices and login codes. See [Set up POS devices](/merchant/team/pos-devices/). |
+| **Customize** | <UiPath path="Business › Customize" /> | Your website's look. See [Customize your website](/merchant/website/customize/). |
+| **Settings** | <UiPath path="Business › Settings" /> | Shop info, delivery options, domain, plans and more. |
+
+Under these are **Documentation** (this site), **Buy Shop Supplies**, and your number with **Logout** and **Logout All Devices**.
+
+### What needs the phone app
+
+- **Creating a business.** You create a new business in the phone app. On merchant.nuanom.com, a number with no business shows "Setup a shop with the Nuanom app". See [Create a business](/merchant/shop/create-a-business/).
+- **Opening or closing your shop.** It is on the app's **Business** tab, which merchant.nuanom.com doesn't have. See [Open or close your shop](/merchant/shop/open-or-close/).
+- **Notifications.** merchant.nuanom.com doesn't send notifications. See [Get notifications](/merchant/team/notifications/).
+- **Your website links.** The website and links-page links are on the app's **Business** tab. See [Share your shop and products](/merchant/website/share-links/).
+
+## pos.nuanom.com: sell at the counter
+
+Staff log in with the 8-digit **Login Code** the shop owner gets when they open the POS device in the Merchant app and tap **Log In POS**. The code works once and expires in 5 minutes. See [Log in a device](/merchant/team/log-in-a-device/).
+
+<Steps>
+
+1. Go to [pos.nuanom.com](https://pos.nuanom.com). You see **Enter code**.
+2. Type the **Login Code**, for example **48203915**, and click **Log In**.
+3. The **Orders** page opens, with the menu on the left.
+
+   <Screenshot src={shot_pos_index_3_orders_computer} alt="pos.nuanom.com Orders page for Gadgets Shop (device Afia), with the menu on the left: Orders, Products, WhatsApp AI and Reconciliation, and Logout at the bottom" device="computer" />
+
+</Steps>
+
+The menu on the left:
+
+- **Orders**: take orders and manage them. See [Take an order](/pos/take-an-order/).
+- **Products**: with the **Products Viewer** or **Products Manager** role. See [View or manage products](/pos/products/).
+- **WhatsApp AI**: with the **WhatsApp AI Manager** role. See [Reply on WhatsApp](/pos/whatsapp/).
+- **Reconciliation**: the money this device collected, the same as the app's **Account** tab. See [Check your reconciliation](/pos/reconciliation/).
+- **Logout**, at the bottom. See [Log out of POS](/pos/log-out/).
+
+There are no notifications on the computer. What staff see depends on their roles: see [Get started with POS](/pos/#what-you-see-depends-on-your-roles).
+
+## Not the same as your shop website
+
+merchant.nuanom.com and pos.nuanom.com are for you and your staff. Your customers never use them. They shop on your own website at `<your-shop>.nuanom.shop` and, on Pro+, your shop's own apps. See [What your customers see](/customers/).
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Sign in" href="/start/sign-in/" />
+	<LinkCard title="Get started with POS" href="/pos/" />
+	<LinkCard title="Plans and upgrading" href="/start/plans/" />
+</CardGrid>
