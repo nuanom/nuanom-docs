@@ -16,7 +16,7 @@ import shot_merchant_cancel_an_order_2_confirm from '~/assets/merchant/cancel-an
 
 <AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
 
-Cancel an order when you can't fulfil it, or when the customer asks. If the customer paid with the payment link, Nuanom refunds everything they paid.
+Cancel an order when you can't fulfil it, or when the customer asks. If the customer paid online, Nuanom refunds everything they paid. If they paid with a Mobile Money prompt in your shop, you refund them yourself.
 
 <BeforeYouBegin>
 - Any plan.
@@ -56,7 +56,8 @@ For an order that's UNPAID, NEEDS-APPROVAL or PREPARING (in-store), you can canc
 
 ## Refunds
 
-- **Paid with the payment link**: when you cancel, the customer gets back everything they paid, to the Mobile Money number or card they paid with. The order shows **REFUNDED** and **Refunded to** with their details. The money comes out of your Pending balance.
+- **Paid online** (your website, app or a payment link): when you cancel, the customer gets back everything they paid, to the Mobile Money number or card they paid with. The order shows **REFUNDED** and **Refunded to** with their details. The money comes out of your Pending balance.
+- **Paid with a Mobile Money prompt** (from POS or the Merchant app): Nuanom doesn't refund it. The cancel message reminds you: give the money back to the customer yourself.
 - **PAID DIRECT**: Nuanom didn't take the payment, so it can't refund it. Give the money back yourself.
 - **The customer cancels**: customers can cancel their own order until it's in a batch (PROCESSING). Their refund is what they paid, minus Nuanom's fees.
 

@@ -1,6 +1,6 @@
 ---
 title: Order statuses and words
-description: What every order status in the Nuanom apps means, and the Nuanom words you'll meet, like batch, PAID DIRECT, payment link, Pending and Available.
+description: What every order status in the Nuanom apps means, and the Nuanom words you'll meet, like batch, PAID DIRECT, Mobile Money prompt, Pending and Available.
 sidebar:
   order: 2
 ---
@@ -15,8 +15,8 @@ The apps show an order's status as a coloured label on the order. Here is each o
 | Status | What it means | Where it shows | What happens next |
 | --- | --- | --- | --- |
 | **DRAFT** | A customer started an order on your website, app or WhatsApp but hasn't paid. | Not in your Orders tabs. | The customer pays, or it's canceled after 3 hours. |
-| **UNPAID** | You or your staff created the order and sent a payment link. | **POS** (UNPAID) | The customer pays, or it's canceled after 3 hours. The customer gets a reminder before then. |
-| **NEEDS-APPROVAL** | Staff made a PAID DIRECT order on a POS without the Orders Manager role. | **POS** | Someone with **Orders Manager**, or the owner, taps **Approve Order**. |
+| **UNPAID** | You or your staff created the order with a Mobile Money prompt, and the customer hasn't paid yet. | **POS** (UNPAID) | The customer pays, or it's canceled after 3 hours. The customer gets a reminder before then. |
+| **NEEDS-APPROVAL** | Staff made a PAID DIRECT order (or one the customer paid with a Mobile Money prompt) on a POS without the Orders Manager role. | **POS** | Someone with **Orders Manager**, or the owner, taps **Approve Order**. |
 | **PREPARING** | Paid, with no delivery: the customer collects in the shop. | **In-Store** (PREPARING) | Tap **Confirm Delivery** when they have their goods. |
 | **NEW** | Paid, with delivery. Ready to pack. | **To Deliver** (NEW/PREORDER) | Put it in a batch, or tap **Confirm Packaging Completed**. Customers can still cancel it. |
 | **PREORDER** | Paid for a product on preorder, with delivery. | **To Deliver** (NEW/PREORDER) | Put it in a preorder batch with **Create Preorder Batch** when the stock arrives. |
@@ -42,9 +42,10 @@ You may also see **READY**, **PENDING**, **ASSIGNED**, **ARRIVED**, **FAILED** o
 - **Getting Started**: The guide in the Merchant app that sets up your shop. See [Set up your shop](/start/set-up-your-shop/).
 - **Login Code**: The 8-digit code the owner gets from **Log In POS** for staff to log in to POS. It works once, for 5 minutes.
 - **Merchant app**: The **Nuanom** app (and [merchant.nuanom.com](https://merchant.nuanom.com)) the shop owner uses to run the shop.
-- **PAID DIRECT**: A switch when you create an order. Turn it on when the customer already paid you another way, like cash. Nuanom sends a receipt but doesn't handle the money. Turn it off to send a payment link instead.
+- **Mobile Money prompt**: A payment request Nuanom sends to the customer's phone when you create an order with **MTN MoMo**, **Telecel Cash** or **AT Money**. They approve it with their Mobile Money PIN and the order is confirmed by itself. The first time a number pays, the customer gets a code by SMS for staff to enter first. Your business pays the fee: 2%, at most GH₵ 20. See [Understand fees](/merchant/money/fees/).
+- **PAID DIRECT** (**Direct** when you create an order): the customer already paid you another way, like cash. Nuanom sends a receipt but doesn't handle the money.
 - **Passcode**: The code we send by SMS (or WhatsApp, or a call): 6 digits to sign in, 4 digits to confirm a withdrawal. Never share it.
-- **Payment link**: A link we send the customer by SMS or email to pay for their order with Mobile Money or a card.
+- **Payment link**: A link to pay for an order with Mobile Money or a card, for example one the WhatsApp AI sends.
 - **Pending**: Money from paid orders that hasn't settled yet. Every morning, payments more than a day old move to **Available**. See [Getting paid](/together/getting-paid/).
 - **Plan**: Free, Basic 3-Months, Pro or Pro+. Your plan sets your product limit, POS devices and fees. See [Plans and upgrading](/start/plans/).
 - **POS**: Point of sale. The Nuanom POS app (or [pos.nuanom.com](https://pos.nuanom.com)) your staff use to sell at the counter. Each **POS device** is one login with its own roles. See [Get started with POS](/pos/).

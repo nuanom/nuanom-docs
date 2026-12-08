@@ -1,0 +1,58 @@
+---
+title: Delete your account
+description: Delete your own Nuanom account (your name, notifications and access to businesses) after deleting the businesses you own.
+sidebar:
+  order: 9
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Deleting your account removes you from Nuanom: your name, your notifications, and your access to the businesses you work for. It's different from [deleting a business](/merchant/shop/delete-business/), which deletes the shop itself.
+
+<BeforeYouBegin>
+- The Merchant app, or [merchant.nuanom.com](https://merchant.nuanom.com) on a computer.
+- Delete every business you own first. See [Delete a business](/merchant/shop/delete-business/). Businesses where you're staff don't need deleting: you're taken off them.
+- The passcode goes to your mobile number. Have that phone with you.
+</BeforeYouBegin>
+
+<Aside type="danger">
+Deleting your account can't be undone. If you log in again with the same number later, you start a new, empty account.
+</Aside>
+
+## Delete your account
+
+<Steps>
+
+1. Go to the **Business** tab and scroll to the bottom. Or, if you have no business, open **Select Business**.
+
+2. Tap **Delete Account**.
+
+3. Read the message, then tap **Delete Account**.
+
+4. Enter the **Passcode (required)** sent to your mobile number, then tap **Delete Account**.
+
+</Steps>
+
+You're logged out, and your account is deleted.
+
+<Aside type="note">
+If you see a message asking you to delete your businesses first, delete each business it names, then try again.
+</Aside>
+
+## What happens next
+
+- Your name and notifications are deleted, and your phones stop getting Nuanom notifications.
+- You're taken off the businesses where you work as staff. Their owners keep the business and its orders.
+- A business you deleted stays disabled until its 14 days are up, then it's deleted for good. You still get the SMS when it's done.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Delete a business" href="/merchant/shop/delete-business/" />
+	<LinkCard title="Troubleshooting" href="/help/troubleshooting/" />
+</CardGrid>
