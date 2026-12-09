@@ -14,7 +14,7 @@ import UiPath from '~/components/UiPath.astro';
 
 A customer walks into your shop and buys something. Your staff record the sale on **POS** (point of sale): the Nuanom POS app, or [pos.nuanom.com](https://pos.nuanom.com) on a computer. The same steps work in the Merchant app if you sell yourself.
 
-{/* diagram: counter sale — POS Create order → (a) Mobile Money prompt: UNPAID → (first time for the number: SMS code entered by staff) → customer approves with PIN → PREPARING (or NEEDS-APPROVAL without Orders Manager); or (b) Direct: PREPARING (or NEEDS-APPROVAL without Orders Manager → Approve Order) → Confirm Delivery → DELIVERED + receipt; Direct totals → Reconcile in Merchant app */}
+{/* diagram: counter sale — POS Create order → (a) Mobile Money prompt: UNPAID → (when Mobile Money asks to verify the number: SMS code entered by staff) → customer approves with PIN → PREPARING (or NEEDS-APPROVAL without Orders Manager); or (b) Direct: PREPARING (or NEEDS-APPROVAL without Orders Manager → Approve Order) → Confirm Delivery → DELIVERED + receipt; Direct totals → Reconcile in Merchant app */}
 
 <Steps>
 
@@ -29,7 +29,7 @@ A customer walks into your shop and buys something. Your staff record the sale o
    - **Direct:** the customer already paid you another way, for example cash or Mobile Money straight to your number. Enter their mobile number or email and name, and tap **Create & Send Receipt**. Nuanom records the sale but doesn't handle the money.
 
    <Aside type="note">
-   The first time a number pays with a Mobile Money prompt, the customer gets a code by SMS before the prompt. Ask them for it, type it on the order under **Code from the customer's SMS**, and tap **Verify & Send Payment Prompt**.
+   Sometimes Mobile Money asks to verify the number first: the customer gets a code by SMS before the prompt. Ask them for it, type it on the order under **Code from the customer's SMS**, and tap **Verify & Send Payment Prompt**.
    </Aside>
 
 3. **A manager approves it, if needed.**
