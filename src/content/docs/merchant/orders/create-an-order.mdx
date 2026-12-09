@@ -11,7 +11,6 @@ import PlanBadge from '~/components/PlanBadge.astro';
 import UiPath from '~/components/UiPath.astro';
 import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
 import Screenshot from '~/components/Screenshot.astro';
-import shot_merchant_create_an_order_1_plus_button from '~/assets/merchant/create-an-order/1-plus-button.webp';
 import shot_merchant_create_an_order_2_add_products from '~/assets/merchant/create-an-order/2-add-products.webp';
 import shot_merchant_create_an_order_3_delivery from '~/assets/merchant/create-an-order/3-delivery.webp';
 
@@ -21,11 +20,11 @@ Customers usually order on your website or app. You can also make an order for t
 
 When you create an order, you choose how the customer pays:
 
-- **MTN MoMo, Telecel Cash or AT Money**: Nuanom sends a payment prompt to the customer's phone. They approve it with their Mobile Money PIN, and the order is confirmed by itself. Your business pays the fee: 2% of the total, at most GH₵ 20. The customer pays the total only.
+- **MTN MoMo, Telecel Cash or AT Money**: Nuanom sends a payment prompt to the customer's phone. They approve it with their Mobile Money PIN, and the order is confirmed by itself. The customer pays the total only.
 - **Direct**: the customer has already paid you another way, for example cash or Mobile Money to your own number. Nuanom just records the order and sends a receipt.
 
 <BeforeYouBegin>
-- Any plan. Your plan must not have expired: if it has, the app says **Subscription Required** and opens your plans.
+- Any plan, or the free trial. If the trial or your plan has ended, the app says **Subscription Required** and opens your plans.
 - Add your products first (see [Add a product](/merchant/products/add-a-product/)). For something that isn't in your shop yet, use **Other Item(s)**.
 - For delivery, set up your delivery options (see [Set delivery options](/merchant/shop/delivery-options/)).
 - For a Mobile Money prompt: the customer's Mobile Money number and network, and their phone with them. For Direct: their name and mobile number (or email).
@@ -39,14 +38,14 @@ When you create an order, you choose how the customer pays:
 
    <Tabs syncKey="device">
    <TabItem label="Phone app">
-   Go to the **Orders** tab and tap **+** at the top right.
+   Go to the **Orders** tab and tap the blue **+** button at the bottom right.
    </TabItem>
    <TabItem label="Computer">
    On [merchant.nuanom.com](https://merchant.nuanom.com), click **Orders** in the menu, then click **Create** at the top right.
    </TabItem>
    </Tabs>
 
-   <Screenshot src={shot_merchant_create_an_order_1_plus_button} alt="Orders tab with the + button at the top right circled" />
+   {/* screenshot: merchant/create-an-order/1-plus-button | phone | Orders tab with the blue + button at the bottom right circled */}
 
 2. Tap **Add products**. Search for a product by name, brand or category (for example "jump starter"), set the quantity, then tap **Add**. Add as many products as you need, then tap **Done**.
 
@@ -64,15 +63,15 @@ When you create an order, you choose how the customer pays:
 
 5. Optional: under **Discount (optional)**, tap **No discount applied**, enter how much to take off in **Reduce by (GHS)**, for example 20, then tap the check mark.
 
-6. Under **Payment**, choose how the customer pays: **Direct**, **MTN MoMo**, **Telecel Cash** or **AT Money**. For Mobile Money, the note under the choices shows the fee your business pays on this order (2% of the total, at most GH₵ 20).
+6. Under **Payment**, choose how the customer pays: **Direct**, **MTN MoMo**, **Telecel Cash** or **AT Money**.
 
-   {/* screenshot: merchant/create-an-order/4-payment | phone | Bottom of Create Order with the Payment pills, MTN MoMo selected and circled, the fee note, TOTAL GHS 700 and the Mobile Money Number field */}
+   {/* screenshot: merchant/create-an-order/4-payment | phone | Bottom of Create Order with the Payment pills, MTN MoMo selected and circled, TOTAL GHS 700 and the Mobile Money Number field */}
 
-7. For a Mobile Money prompt, enter the **Mobile Money Number**, for example 0241234567, and tap **Send Payment Prompt**. Check the number, network, **Customer pays** and the fee, then tap **Create & Send Payment Prompt**. The order opens, waiting for the customer.
+7. For a Mobile Money prompt, enter the **Mobile Money Number**, for example 0241234567, and tap **Send Payment Prompt**. Check the number, network and **Customer pays**, then tap **Create & Send Payment Prompt**. The order opens, waiting for the customer.
 
    For Direct, enter the **Customer Mobile/Email** and **Customer Name** (filled in when your shop knows the customer), for example 0241234567, Ama Mensah, and tap **Create & Send Receipt**. You'll see "Order created".
 
-   {/* screenshot: merchant/create-an-order/5-create | phone | Mobile Money Payment sheet with 0241234567, MTN MoMo, Customer pays GHS 700, the fee GHS 14, and Create & Send Payment Prompt circled */}
+   {/* screenshot: merchant/create-an-order/5-create | phone | Mobile Money Payment sheet with 0241234567, MTN MoMo, Customer pays GHS 700, and Create & Send Payment Prompt circled */}
 
 8. If the order says **Ask the customer for the code**, it's the first payment from that number: the customer got a code by SMS. Type it under **Code from the customer's SMS** and tap **Verify & Send Payment Prompt**.
 
@@ -86,7 +85,7 @@ When you create an order, you choose how the customer pays:
 - When they pay, the order gets the name registered on the number, the customer gets a confirmation, and the order moves to **In-Store** (PREPARING) or **To Deliver** (NEW). The money goes to your Pending balance, less the fee.
 - If they don't approve it, the order says why. Tap **Trigger Mobile Money Payment** to send another prompt (the customer can also approve a waiting one from their Mobile Money approvals menu).
 - An order that isn't paid within 3 hours is canceled.
-- Nuanom doesn't refund an order paid with a Mobile Money prompt if you cancel it: refund the customer yourself.
+- If you cancel a paid order, the customer gets everything back by Mobile Money from your Pending balance, with a GH₵ 2 sending fee. See [Cancel an order](/merchant/orders/cancel-an-order/).
 
 **With Direct:**
 
@@ -101,7 +100,7 @@ Made a mistake on an unpaid or in-store order? Open it and tap **Cancel & Recrea
 </Aside>
 
 <Aside type="note">
-Nuanom's fee is taken only from Mobile Money prompt payments (2%, at most GH₵ 20, paid by your business), not from Direct orders. See [Understand fees](/merchant/money/fees/).
+Nuanom's fee is taken only from Mobile Money prompt payments (2%, at most GH₵ 30, or GH₵ 20 on Pro and Pro+, paid by your business), not from Direct orders. See [Understand fees](/merchant/money/fees/).
 </Aside>
 
 ## Next

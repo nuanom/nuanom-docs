@@ -1,6 +1,6 @@
 ---
 title: Check out and pay
-description: Choose how you get your order, enter who receives it, and pay with Mobile Money or a card through Paystack.
+description: Choose how you get your order, enter who receives it, and pay with Mobile Money or a card.
 sidebar:
   order: 2
 ---
@@ -10,6 +10,9 @@ import PlanBadge from '~/components/PlanBadge.astro';
 import Screenshot from '~/components/Screenshot.astro';
 import shot_customers_checkout_1_cart from '~/assets/customers/checkout/1-cart.webp';
 import shot_customers_checkout_2_delivery_options from '~/assets/customers/checkout/2-delivery-options.webp';
+import shot_customers_checkout_4_pay_now from '~/assets/customers/checkout/4-pay-now.webp';
+import shot_customers_checkout_5_pay_mobile_money from '~/assets/customers/checkout/5-pay-mobile-money.webp';
+import shot_customers_checkout_6_approve from '~/assets/customers/checkout/6-approve.webp';
 
 **For shop owners:** this is how customers check out on your website and apps, and what they pay.
 
@@ -63,17 +66,25 @@ If the shop passes its fees on to customers, you'll also see **Transaction Fees*
 <Steps>
 
 1. You'll see **Order drafted! Make payment**. Tap **Pay for order**.
-2. On your order, tap **Pay Now**.
+2. On your order, tap **Pay with Mobile Money** or **Pay with Card**.
 
-   {/* screenshot: customers/checkout/4-pay-now | phone | order page with status DRAFT, "Draft order created / Make payment" message, NOT PAID and the Pay Now button highlighted */}
+   <Screenshot src={shot_customers_checkout_4_pay_now} alt="Order with Total GHS 700, NOT PAID, and the Pay with Mobile Money and Pay with Card buttons circled (2)" />
 
-3. Paystack's secure payment page opens. Pay with Mobile Money or a card, and approve the payment on your phone if asked.
-4. Paystack brings you back to your order. It now shows **PAID**.
+3. Pay:
+
+   - **Pay with Mobile Money:** a payment page opens. Choose your network (MTN MoMo, Telecel Cash or AT Money), enter your Mobile Money number and tap **Verify**. Check the **Registered name** is yours, then tap **Send Payment Prompt**. Approve the prompt on your phone with your Mobile Money PIN. The first time a number pays, you get a code by SMS first: enter it and tap **Verify & Send Payment Prompt**. The page updates by itself when you've paid.
+     <Screenshot src={shot_customers_checkout_5_pay_mobile_money} alt="Pay page: Total GHS 700, MTN MoMo selected, Mobile Money Number 0241234567, Registered name AMA MENSAH, and Send Payment Prompt circled (3)" />
+
+     <Screenshot src={shot_customers_checkout_6_approve} alt="Pay page waiting: Approve the payment on your phone, a payment prompt was sent to 0241234567" />
+
+   - **Pay with Card:** Paystack's secure card page opens. Enter your card details and approve the payment if asked. Paystack brings you back to your order.
+
+4. Your order now shows **PAID**.
 
 </Steps>
 
 <Aside type="caution">
-Your order isn't confirmed until you pay. Until then it shows **NOT PAID**. You can come back to it any time from **Orders** and tap **Pay Now**.
+Your order isn't confirmed until you pay. Until then it shows **NOT PAID**. You can come back to it any time from **Orders** and pay.
 </Aside>
 
 <Aside type="note">

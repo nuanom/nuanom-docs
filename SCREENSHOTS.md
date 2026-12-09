@@ -2,7 +2,7 @@
 
 Every screenshot in the docs, the page it is on and where it comes from. When a release changes a screen: retake its raw screenshot (`screenshots/raw/`, how in `screenshots/README.md`), put it in its frame in Figma ([Nuanom Docs](https://www.figma.com/design/cIX9PBRcEFGEKT9QaYVr7Y), Screenshots page, frame named like the image; step number = the step the picture is in), and export it at 2× to `src/assets/<image>.webp`.
 
-157 images · gadgets demo shop on test · captured 2026-12-03.
+162 images · gadgets demo shop on test · captured 2026-12-03, plans and Mobile Money pay screens 2026-12-08.
 
 | Image | Page(s) | From | Shows |
 | ----- | ------- | ---- | ----- |
@@ -18,6 +18,12 @@ Every screenshot in the docs, the page it is on and where it comes from. When a 
 | `carrier/pick-up-an-order/3-confirm` | /carrier/pick-up-an-order/ | Carrier app (iPhone) | Confirm Pickup sheet with one photo of the jump starter kit, the note 'Picked up at the shop, sealed box', and Picked circled (3) |
 | `customers/checkout/1-cart` | /customers/checkout/ | shop website (local :3001, phone width) | Gadgets Shop cart with one DELBEST Q20 Jump Starter Kit (Color Black, GHS 700), Empty Cart, and the Quote card (Sub Total GHS 700, Transaction Fees GHS 0, Order Total GHS 700) |
 | `customers/checkout/2-delivery-options` | /customers/checkout/ | shop website (local :3001, phone width) | Select Delivery Option with Accra (GHS 0) selected over Outside Greater Accra Region (GHS 85), Delivery Information 'East Legon, near the A&C Mall', and Done circled (2) |
+| `customers/checkout/4-pay-now` | /customers/checkout/ | shop website (local :3001, phone width) | Order 2026-83: Total GHS 700, NOT PAID, Pay with Mobile Money and Pay with Card circled (2) |
+| `customers/checkout/5-pay-mobile-money` | /customers/checkout/ | shop website (local :3001, phone width) | Pay page after Verify: MTN MoMo, 0241234567, Registered name AMA MENSAH (sample data put in before capture), Send Payment Prompt circled (3) |
+| `customers/checkout/6-approve` | /customers/checkout/ | shop website + Figma mock | Pay page waiting: Approve the payment on your phone (mocked in Figma over 5-pay-mobile-money) |
+| `merchant/plans/4-trial-banner` | /start/plans/ | Merchant app (iPhone) + Figma mock | Orders with the banner 'Free trial: 9 days left. Subscribe to keep taking orders.' (text mocked over 5-trial-ended), See plans circled |
+| `merchant/cancel-an-order/3-refund-status` | /merchant/orders/cancel-an-order/ | Merchant app (iPhone) + Figma mock | Order page from 1-cancel-button with CANCELED, REFUNDED and the Refund sent block (To AMA MENSAH, 0241234567, GHS 600, GH₵ 2 sending fee) mocked |
+| `merchant/plans/5-trial-ended` | /start/plans/ | Merchant app (iPhone) | Orders with the banner 'No active plan: customers can't place orders and you can't create them.', See plans circled |
 | `customers/index/1-website-home` | /customers/ | shop website (local :3001, phone width) | Gadgets Shop website home page on a phone, with the logo and the WhatsApp, search, cart and menu icons in the header, a banner and Shop the collections |
 | `customers/index/2-app-tabs` | /customers/ | Shop app (iPhone) | Gadgets Shop's own app on iPhone on the Home tab, with the Home, Cart and Account tabs circled (2) |
 | `customers/reviews/1-to-review` | /customers/reviews/ | shop website (local :3001, phone width) | Reviews page on the Gadgets Shop website, To Review tab with a list of products, and the first product's Review button circled (1) |
@@ -57,11 +63,11 @@ Every screenshot in the docs, the page it is on and where it comes from. When a 
 | `merchant/conversations/3-resolve` | /merchant/whatsapp-ai/conversations/ | Merchant app (iPhone) | Resolve Conversation screen with an example instruction under Instructions and the Submit button circled at the top right |
 | `merchant/create-a-business/1-select-business` | /merchant/shop/create-a-business/ | Merchant app (iPhone) | Select Business screen listing Another shop and Gadgets Shop, with Create Business circled under the list |
 | `merchant/create-a-business/2-name-slug` | /merchant/shop/create-a-business/ | Merchant app (iPhone) | Empty Create Business screen showing the Name (required) and Slug (required) boxes, the URL line under the slug and the Square logo (optional) picker |
-| `merchant/create-an-order/1-plus-button` | /merchant/orders/create-an-order/ | Merchant app (iPhone) | Orders tab with the + button at the top right circled |
+| `merchant/create-an-order/1-plus-button` | /merchant/orders/create-an-order/ | Merchant app (iPhone) | **To take** (Mobile Money release). Orders tab with the blue + button at the bottom right circled |
 | `merchant/create-an-order/2-add-products` | /merchant/orders/create-an-order/ | Merchant app (iPhone) | Add Products screen searching jump starter: the DELBEST Q20 26000mAh Jump Starter Kit at GHS 700 with quantity 1 and its Add button circled, and the QR code scan button next to the search |
 | `merchant/create-an-order/3-delivery` | /merchant/orders/create-an-order/ | Merchant app (iPhone) | Select Delivery Option with Accra (GHS 0) selected over Outside Greater Accra Region (GHS 85), Delivery Info East Legon, near the A&C Mall, and the check mark at the top right |
-| `merchant/create-an-order/4-payment` | /merchant/orders/create-an-order/ | Merchant app (iPhone) | **To take** (Mobile Money release). Bottom of Create Order with the Payment pills, MTN MoMo selected and circled, the fee note, TOTAL GHS 700 and the Mobile Money Number field |
-| `merchant/create-an-order/5-create` | /merchant/orders/create-an-order/ | Merchant app (iPhone) | **To take** (Mobile Money release). Mobile Money Payment sheet with 0241234567, MTN MoMo, Customer pays GHS 700, the fee GHS 14, and Create & Send Payment Prompt circled |
+| `merchant/create-an-order/4-payment` | /merchant/orders/create-an-order/ | Merchant app (iPhone) | **To take** (Mobile Money release). Bottom of Create Order with the Payment pills, MTN MoMo selected and circled, TOTAL GHS 700 and the Mobile Money Number field |
+| `merchant/create-an-order/5-create` | /merchant/orders/create-an-order/ | Merchant app (iPhone) | **To take** (Mobile Money release). Mobile Money Payment sheet with 0241234567, MTN MoMo, Customer pays GHS 700, and Create & Send Payment Prompt circled |
 | `merchant/custom-domain/1-domain` | /merchant/website/custom-domain/ | Merchant app (iPhone) | Domain screen saying 'Your website opens at gadgets.nuanom.shop', with the Use a domain you own steps and the empty example.com box |
 | `merchant/customize/1-customize` | /merchant/website/customize/ | Merchant app (iPhone) | Customize screen with the theme chips (Boutique selected, with its LIVE tag), the status line 'Live on your website', the page tabs, a preview of the Gadgets Shop home page and the Ask for a change box |
 | `merchant/customize/2-select` | /merchant/website/customize/ | Merchant app (iPhone) | Customize screen with the hero image selected and its card circled: 'Hero › Image', 'Changes apply to the whole “Hero” section.', and the Hide, Move up and Move down buttons |
@@ -105,8 +111,8 @@ Every screenshot in the docs, the page it is on and where it comes from. When a 
 | `merchant/order-statuses/1-order-label` | /merchant/orders/order-statuses/ | Merchant app (iPhone) | Page of order 2026-65 for Kwame Asante with the green COMPLETED label at the top right and the box Packaged and dispatched, Next: Confirm delivery |
 | `merchant/order-statuses/2-orders-badge` | /merchant/orders/order-statuses/ | Merchant app (iPhone) | Orders with To Deliver selected (count 1, one NEW order from Ama Mensah) and the badge 2 on the Orders tab at the bottom circled |
 | `merchant/plans/1-settings` | /start/plans/ | Merchant app (iPhone) | Settings screen for Gadgets Shop with 'Currently on PRO plan.', 'Expires March 31, 2027.' and the Upgrade button circled |
-| `merchant/plans/2-plans` | /start/plans/ | Merchant app (iPhone) | Plans screen for Gadgets Shop, on PRO, comparing PRO (GHS 6,999 yearly) and PRO+ (GHS 18,832.50 yearly, marked Recommended) |
-| `merchant/plans/3-plans-computer` | /start/plans/ | merchant.nuanom.com (local :3005) | merchant.nuanom.com Plans page for Gadgets Shop with the PRO and PRO+ comparison table |
+| `merchant/plans/2-plans` | /start/plans/ | Merchant app (iPhone) | Plans for a business with no plan, scrolled to the buttons: Starter (GHS 499) and Basic (GHS 1,599) side by side, Classic only / All themes, POS 1 / 5, Mobile Money 2% (max GHS 30), Subscribe under each |
+| `merchant/plans/3-plans-computer` | /start/plans/ | merchant.nuanom.com (local :3005) | Plans page for Gadgets Shop on Pro (light mode, 2026-12-08): Pro GHS 5,999, Pro+ GHS 18,999.17, Extend and Upgrade; 'Card payments' label and the removed WhatsApp AI commission row fixed in Figma (changed after capture) |
 | `merchant/pos-devices/1-all-pos` | /merchant/team/pos-devices/ | Merchant app (iPhone) | All POS listing Afia (Orders Manager, Products Manager, WhatsApp AI Manager) and Counter 1 (Orders Viewer), with the + button circled at the top right |
 | `merchant/pos-devices/2-create` | /merchant/team/pos-devices/ | Merchant app (iPhone) | Create POS screen with Name 'Afia', Orders Manager, Products Manager and WhatsApp AI Manager ticked, and the Create button circled at the top right |
 | `merchant/pos-devices/3-device` | /merchant/team/pos-devices/ | Merchant app (iPhone) | POS device Afia showing its Name, its Roles (Orders Manager, Products Manager, WhatsApp AI Manager) and its Reconciliation Summary (Total Orders 0, Total Amount GHS 0) |
@@ -151,12 +157,12 @@ Every screenshot in the docs, the page it is on and where it comes from. When a 
 | `pos/take-an-order/1-create-button` | /pos/take-an-order/ | POS app (iPhone) | POS Orders tab with the blue + button at the bottom right circled (1) |
 | `pos/take-an-order/2-add-products` | /pos/take-an-order/ | POS app (iPhone) | Add Products sheet searched for 'jump', with the DELBEST Q20 26000mAh Jump Starter Kit at GHS 700 and its Add button circled (2) |
 | `pos/take-an-order/3-delivery` | /pos/take-an-order/ | POS app (iPhone) | Select Delivery Option sheet with Accra (GHS 0) selected over Outside Greater Accra Region (GHS 85), and Delivery Info 'East Legon, near the A&C Mall' |
-| `pos/take-an-order/4-payment` | /pos/take-an-order/ | POS app (iPhone) | **To take** (Mobile Money release). Create Order scrolled down, with the Payment pills (Direct, MTN MoMo, Telecel Cash, AT Money), MTN MoMo selected and circled (4), the fee note and TOTAL: GHS 700 |
-| `pos/take-an-order/5-create` | /pos/take-an-order/ | POS app (iPhone) | **To take** (Mobile Money release). Mobile Money Payment sheet with the number 0241234567, MTN MoMo, Customer pays GHS 700, the fee GHS 14 and Create & Send Payment Prompt circled (5) |
+| `pos/take-an-order/4-payment` | /pos/take-an-order/ | POS app (iPhone) | **To take** (Mobile Money release). Create Order scrolled down, with the Payment pills (Direct, MTN MoMo, Telecel Cash, AT Money), MTN MoMo selected and circled (4) and TOTAL: GHS 700 |
+| `pos/take-an-order/5-create` | /pos/take-an-order/ | POS app (iPhone) | **To take** (Mobile Money release). Mobile Money Payment sheet with the number 0241234567, MTN MoMo, Customer pays GHS 700 and Create & Send Payment Prompt circled (5) |
 | `pos/whatsapp/1-unresolved` | /pos/whatsapp/ | POS app (iPhone) | POS WhatsApp AI screen with the Unresolved (AI PAUSED), Ongoing (AI RESPONDING) and Resolved (DONE) sections, nothing waiting yet, and the WhatsApp tab circled (1) |
 | `pos/whatsapp/2-reply` | /pos/whatsapp/ | POS app (iPhone) | An Unresolved conversation with Kwame Asante (0241234567) about a beige handbag order, with the message box showing WhatsApp disconnected and the send button circled (2) |
 | `pos/whatsapp/3-resolve` | /pos/whatsapp/ | POS app (iPhone) | Resolve Conversation sheet with an example instruction typed in Instructions ('Offer a free exchange; … bring it to the Accra shop.') and Submit circled (3) |
-| `together/counter-sale/1-create` | /together/counter-sale/ | Merchant/POS app (iPhone) | **To take** (Mobile Money release). POS Create Order scrolled down, with the Payment pills (Direct, MTN MoMo, Telecel Cash, AT Money) circled (1), TOTAL: GHS 700 and the fee note under MTN MoMo |
+| `together/counter-sale/1-create` | /together/counter-sale/ | Merchant/POS app (iPhone) | **To take** (Mobile Money release). POS Create Order scrolled down, with the Payment pills (Direct, MTN MoMo, Telecel Cash, AT Money) circled (1), TOTAL: GHS 700 and the Mobile Money Number field |
 | `together/getting-paid/1-balances` | /together/getting-paid/ | Merchant/POS app (iPhone) | Merchant app Account screen with the AVAILABLE balance (GHS 2,450.00), the PENDING balance (GHS 380.00) circled (1), Withdraw at the top right, and the list of credits and debits |
 | `together/online-order/1-to-deliver` | /together/online-order/ | Merchant/POS app (iPhone) | Merchant app Orders on To Deliver (NEW/PREORDER), with a NEW order for Ama Mensah (GHS 700, Accra, East Legon, near the A&C Mall) circled (1) |
 | `together/online-order/2-batch` | /together/online-order/ | Merchant/POS app (iPhone) | Merchant app Orders on Batches (PROCESSING), with Create Batch circled (2) above Create Preorder Batch, and batches #45 (7 orders) and #46 (1 order) |
@@ -191,7 +197,6 @@ Usable now, but a retake would be better.
 | `merchant/reports/1-reports` | all zeros |
 | `merchant/reports/2-custom` | all zeros; Download CSV not visible |
 | `merchant/settlement/2-momo-form` | empty form; stray Done key |
-| `merchant/plans/2-plans` | Subscribe/Upgrade buttons not visible |
 | `merchant/sign-in/1-number` | number not typed, Send Passcode disabled |
 | `carrier/index/1-log-in` | number not typed |
 | `merchant/conversations/3-resolve` | typed instruction says "she" for Kwame; retake with "he" |
@@ -209,9 +214,6 @@ These spots have a note in the page (`{/* screenshot: … */}`) and no image yet
 | Image | Page | Should show |
 | ----- | ---- | ----------- |
 | `customers/checkout/3-recipient` | /customers/checkout/ | Checkout: Recipient page with name, mobile and instructions filled in and Create Order highlighted |
-| `customers/checkout/4-pay-now` | /customers/checkout/ | order page with status DRAFT, "Draft order created / Make payment" message, NOT PAID and the Pay Now button highlighted |
-| `customers/payment-links/1-order` | /customers/payment-links/ | an UNPAID order opened from a payment link on the gadgets shop website, "Draft order created / Make payment" message and NOT PAID total |
-| `customers/payment-links/2-pay-now` | /customers/payment-links/ | the same order scrolled down with the Pay Now button highlighted |
 | `customers/reviews/2-leave-a-review` | /customers/reviews/ | Leave a Review with 5 stars, name, comment and one photo, Submit Review highlighted |
 | `merchant/settlement/3-confirm` | /merchant/money/settlement/ | Confirm Withdrawal showing Name "Abena Owusu Enterprise", Mobile, Network MTN, Amount GHS 500.00; highlight Withdraw |
 | `merchant/add-a-product/7-variant-images` | /merchant/products/add-a-product/ | Color images screen with Show images? on and photos under Black and Blue |
