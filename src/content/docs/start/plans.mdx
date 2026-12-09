@@ -1,6 +1,6 @@
 ---
 title: Plans and upgrading
-description: What the Free, Basic 3-Months, Pro and Pro+ plans include, how to upgrade in the Merchant app, and what happens when a paid plan ends.
+description: The 14-day free trial, what the Starter, Basic, Pro and Pro+ plans include, how to choose or change a plan in the Merchant app, and what happens when a plan ends.
 sidebar:
   order: 5
 ---
@@ -14,36 +14,49 @@ import Screenshot from '~/components/Screenshot.astro';
 import shot_merchant_plans_1_settings from '~/assets/merchant/plans/1-settings.webp';
 import shot_merchant_plans_2_plans from '~/assets/merchant/plans/2-plans.webp';
 import shot_merchant_plans_3_plans_computer from '~/assets/merchant/plans/3-plans-computer.webp';
+import shot_merchant_plans_4_trial_banner from '~/assets/merchant/plans/4-trial-banner.webp';
+import shot_merchant_plans_5_trial_ended from '~/assets/merchant/plans/5-trial-ended.webp';
 
 <AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
 
-Every shop starts on the Free plan and can sell straight away. Paid plans add the WhatsApp AI Assistant, your own domain, more products, more POS devices and lower fees.
+Every new business gets a **14-day free trial** with Starter's features. It starts by itself when you create your business: no card needed. To keep taking orders after the trial, choose a plan.
 
 ## What each plan includes
 
-| | Free | Basic 3-Months | Pro | Pro+ |
-| --- | --- | --- | --- | --- |
-| Price | GH₵ 0 | GH₵ 1,499 every 3 months | GH₵ 6,999 a year | GH₵ 19,999 a year |
-| Products | Up to 25 | Up to 400 | Up to 4,800 | Up to 4,800 |
-| Orders | Unlimited | Unlimited | Unlimited | Unlimited |
-| Website on your `nuanom.shop` address | Yes | Yes | Yes | Yes |
-| Your own domain | No | Yes | Yes | Yes |
-| Website themes you can publish | Classic only | All themes | All themes | All themes |
-| WhatsApp AI Assistant | No | Yes | Yes | Yes |
-| POS devices | 1 | 3 | 30 | 120 |
-| Your own mobile apps (Android and iOS) | No | No | No | Yes |
-| Carrier app for riders | Yes | Yes | Yes | Yes |
-| Fee on POS sales | 2.99% | 1.99% | 1.99% | 1.99% |
-| Fee on website and app sales | 3.99% | 2.99% | 2.99% | 2.99% |
-| Fee on WhatsApp AI sales | — | 2.99% | 2.99% | 2.99% |
+| | Free trial | Starter | Basic | Pro | Pro+ |
+| --- | --- | --- | --- | --- | --- |
+| Price | Free for 14 days | GH₵ 499 every 3 months | GH₵ 1,599 every 3 months | GH₵ 5,999 a year | GH₵ 19,999 a year |
+| Products | Unlimited | Unlimited | Unlimited | Unlimited | Unlimited |
+| Orders | Unlimited | Unlimited | Unlimited | Unlimited | Unlimited |
+| Website on your `nuanom.shop` address | Yes | Yes | Yes | Yes | Yes |
+| Your own domain | No | No | Yes | Yes | Yes |
+| Website themes you can publish | Classic only | Classic only | All themes | All themes | All themes |
+| WhatsApp AI Assistant | No | No | Yes | Yes | Yes |
+| POS devices | 1 | 1 | 5 | 30 | 120 |
+| Your own mobile apps (Android and iOS) | No | No | No | No | Yes |
+| Carrier app for riders | Yes | Yes | Yes | Yes | Yes |
+| Fee on Mobile Money payments | 2%, at most GH₵ 30 | 2%, at most GH₵ 30 | 2%, at most GH₵ 30 | 2%, at most GH₵ 20 | 2%, at most GH₵ 20 |
+| Fee on card payments (website, apps and WhatsApp AI orders) | 2.99% | 2.99% | 2.99% | 2.99% | 2.99% |
+| Fee on POS sales | 1.99% | 1.99% | 1.99% | 1.99% | 1.99% |
 
-Every plan includes payment links and receipts, and batch order processing with delivery labels. Fees are taken from each paid order before the money reaches your balance: see [Getting paid](/together/getting-paid/).
+Every plan includes payment links and receipts, and batch order processing with delivery labels. Fees are taken from each paid order before the money reaches your balance: see [Understand fees](/merchant/money/fees/).
 
 <Aside type="note">
-On the Free plan:
-- You can have one business. To create another, upgrade first.
+During the free trial:
+- You can have one business without a plan. To create another, choose a plan for the first one.
 - Withdrawals need approval. Send your business registration details to support@nuanom.com.
 </Aside>
+
+## When the free trial ends
+
+- **Before it ends**, you get a notification and an SMS 3 days and 1 day before: "Your free trial for Gadgets Shop ends in 3 days. Choose a plan in Business > Settings > Upgrade to keep taking orders." The **Orders** screen also shows how many days are left.
+
+  <Screenshot src={shot_merchant_plans_4_trial_banner} alt="Orders screen with the banner 'Free trial: 9 days left. Subscribe to keep taking orders.' and See plans circled" />
+- **When it ends**, your business can't take orders until you choose a plan. Your website and apps show "Not taking orders right now", POS and the Merchant app can't create orders, and the **Orders** screen says "No active plan: customers can't place orders and you can't create them." with **See plans**.
+
+  <Screenshot src={shot_merchant_plans_5_trial_ended} alt="Orders screen with the banner 'No active plan: customers can't place orders and you can't create them.' and See plans circled" />
+- **Nothing is deleted.** Your products, customers, orders and balance stay, and you can still manage orders you already have.
+- **Choose a plan** in <UiPath path="Business › Settings › Upgrade" /> and you're taking orders again straight away.
 
 ## Upgrade your plan
 
@@ -62,9 +75,9 @@ On the Free plan:
 
 2. Tap **Upgrade**. The **Plans** screen compares the plans.
 
-3. Under the plan you want, tap its button: **Subscribe**, **Upgrade** (moving up from a paid plan) or **Extend** (adding time to your plan). The price shown is what you pay now.
+3. Under the plan you want, tap its button: **Subscribe**, **Upgrade** (moving up from your plan) or **Extend** (adding time to your plan). The price shown is what you pay now.
 
-   <Screenshot src={shot_merchant_plans_2_plans} alt="Plans screen for Gadgets Shop, on PRO, comparing PRO (GHS 6,999 yearly) and PRO+ (GHS 18,832.50 yearly, marked Recommended)" />
+   <Screenshot src={shot_merchant_plans_2_plans} alt="Plans screen comparing Starter (GHS 499 quarterly) and Basic (GHS 1,599 quarterly): Classic only or all themes, 1 or 5 POS devices, unlimited products and orders, Mobile Money 2% (max GHS 30), card payments 2.99%, with a Subscribe button under each plan" />
 
 4. A payment page opens. Pay with Mobile Money or a card.
 
@@ -77,29 +90,28 @@ On the Free plan:
 2. Click **Upgrade**.
 3. Under the plan you want, click **Subscribe**, **Upgrade** or **Extend**, and pay on the payment page.
 
-   <Screenshot src={shot_merchant_plans_3_plans_computer} alt="merchant.nuanom.com Plans page for Gadgets Shop with the PRO and PRO+ comparison table" device="computer" />
+   <Screenshot src={shot_merchant_plans_3_plans_computer} alt="merchant.nuanom.com Plans page for Gadgets Shop on Pro: Pro GHS 5,999 and Pro+ GHS 18,999.17 yearly, with Extend and Upgrade" device="computer" />
 
 </Steps>
 </TabItem>
 </Tabs>
 
 <Aside type="tip">
-Moving up from Basic 3-Months or Pro before your plan ends? The price takes off the time you have left, so you don't pay twice.
+Moving up from Starter, Basic or Pro before your plan ends? The price takes off the time you have left, so you don't pay twice.
 </Aside>
 
-You can also reach **Plans** from anywhere the app needs a paid plan: **Upgrade** on the WhatsApp AI screen, **See plans** in the Getting Started guide, and **Upgrade** on the **Domain** screen.
+You can also reach **Plans** from anywhere the app needs a plan: **See plans** on the **Orders** screen during or after the trial, **Upgrade** on the WhatsApp AI screen, **See plans** in the Getting Started guide, and **Upgrade** on the **Domain** screen.
 
-## What happens when a paid plan ends
+## What happens when a plan ends
 
 - **In the 30 days before**, you get reminders as a notification and an SMS: "Your PRO subscription for Gadgets Shop expires in 30 days. Go to Business > Settings > Upgrade to extend."
-- **When it ends**, your shop moves to the Free plan. You get the message "Your PRO subscription for Gadgets Shop has expired and you're now on the FREE plan." Your shop stays open and keeps selling.
+- **When it ends**, your business can't take orders until you renew. You get the message "Your PRO subscription for Gadgets Shop has expired, so the business can't take orders. Go to Business > Settings > Upgrade to renew." Your website and apps show "Not taking orders right now".
 - **Your own domain is removed.** Your website stays on your `nuanom.shop` address.
-- **WhatsApp AI is disconnected after 24 hours.** You get a notice that it "will be disconnected in 24 hours". Upgrade within that time to keep it. If it is disconnected, upgrade and then connect your WhatsApp number again.
-- **POS devices you already have stay**, but you can't add more than the Free plan allows.
-- **Products you already have stay**, but you can't add more than 25.
-- **Fees** go back to the Free plan rates.
+- **WhatsApp AI is disconnected after 24 hours.** You get a notice that it "will be disconnected in 24 hours". Renew within that time to keep it. If it is disconnected, renew and then connect your WhatsApp number again.
+- **POS devices you already have stay**, but you can't add more than 1.
+- **Products, customers, orders and your balance stay.**
 
-To get everything back, upgrade again from <UiPath path="Business › Settings › Upgrade" />.
+To get everything back, renew from <UiPath path="Business › Settings › Upgrade" />.
 
 ## Next
 

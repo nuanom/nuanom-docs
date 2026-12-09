@@ -50,7 +50,7 @@ Tap an order to see the customer, products, total and status. A box near the top
 
 At the bottom you can:
 
-- Tap **View QR Code** or **Copy Order Link** to share the order with the customer.
+- Tap **View QR Code** or **Copy Order Link** to share the order with the customer. They aren't on orders paid with a Mobile Money prompt.
 - Tap **View Logs** to see everything that happened to the order.
 - Tap **View Receipt** once there is one.
 
@@ -60,7 +60,9 @@ At the bottom you can:
 
 | Button | When it shows | Who sees it |
 | --- | --- | --- |
-| **Approve Order** | A PAID DIRECT order waiting for approval (NEEDS-APPROVAL). | Orders Manager |
+| **Approve Order** | A PAID DIRECT order, or one paid with a Mobile Money prompt, waiting for approval (NEEDS-APPROVAL). | Orders Manager |
+| **Verify & Send Payment Prompt** | A Mobile Money order waiting for the code the customer got by SMS (the first payment from a number). | Any device that can open the order |
+| **Trigger Mobile Money Payment** | An UNPAID or NEEDS-APPROVAL order that isn't paid: sends a new Mobile Money prompt (or a new code). Before sending another, ask the customer to approve a waiting prompt from their Mobile Money approvals menu. | Orders Manager |
 | **Confirm Packaging Completed** | A delivery order that's paid and waiting to be packed. | Orders Manager |
 | **Confirm Delivery** | An order that's ready for the customer or out with a rider. | Orders Manager |
 | **Cancel & Recreate** | An order that isn't paid, is waiting for approval, or is being prepared, and has no shipment. Cancels it and opens a new one with the same details for you to fix. | Orders Manager, or the device that created it |

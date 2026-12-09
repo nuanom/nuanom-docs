@@ -33,7 +33,8 @@ See [Get started with POS](/pos/).
 
 ## You can't create an order
 
-- **"Subscription Required — A shop subscription is required to create orders."** Your paid plan has ended. Renew it on the **Plans** screen that opens (<UiPath path="Business › Settings › Upgrade" />). Your shop soon moves to the Free plan, where you can create orders again.
+- **"Subscription Required — Your business has no active plan, so it can't take orders. Subscribe to a plan."** Your free trial or your plan has ended. Choose a plan on the **Plans** screen that opens (<UiPath path="Business › Settings › Upgrade" />), and you can create orders again straight away.
+- **Customers see "Not taking orders right now".** Your free trial or your plan has ended. Choose a plan in <UiPath path="Business › Settings › Upgrade" />.
 - **"Business is disabled"** [Contact support](/help/contact-support/).
 - **"Minimum order amount is GHS …"** The products in the order cost less than your minimum. Add more, or change it in <UiPath path="Business › Settings › Minimum Order Values" />.
 - **"Total price must be greater than zero"** Add a product, or an amount with **Other Item(s)**.
@@ -45,12 +46,12 @@ See [Create an order](/merchant/orders/create-an-order/).
 
 You got **WhatsApp disconnected** ("+233… is no longer connected."), or the reply box says **WhatsApp disconnected**.
 
-- **Your plan ended, or you're on the Free plan.** WhatsApp AI is on paid plans. After the notice "will be disconnected in 24 hours", it disconnects. Upgrade in <UiPath path="Business › Settings › Upgrade" />, then connect again.
+- **Your plan ended, or you're on the free trial or Starter.** WhatsApp AI is on Basic and above. After the notice "will be disconnected in 24 hours", it disconnects. Upgrade in <UiPath path="Business › Settings › Upgrade" />, then connect again.
 - **The phone unlinked it.** Someone removed the linked device in WhatsApp on the shop's phone. Connect again in <UiPath path="Business › WhatsApp AI Assistant" /> with **Connect**.
 
 When connecting, you may see:
 
-- **"WhatsApp AI is on paid plans. Upgrade in the Nuanom app (Business > Settings > Upgrade) to connect it."** Upgrade first.
+- **"WhatsApp AI is on Basic and above. Upgrade in the Nuanom app (Business > Settings > Upgrade) to connect it."** Upgrade first.
 - **"Add at least one product, about info, a call contact and a WhatsApp contact before connecting the WhatsApp AI assistant"** (or some of these). Add what's missing: products, your **About** info, and the **Call Number** and **WhatsApp Number** in <UiPath path="Business › Settings › Contact Info" />.
 
 See [WhatsApp AI Assistant](/merchant/whatsapp-ai/).
@@ -60,15 +61,14 @@ See [WhatsApp AI Assistant](/merchant/whatsapp-ai/).
 - **"Withdrawal failed" notification, "Funds have been reversed."** The transfer didn't go through. The money is back in **AVAILABLE**. Check the details and try again.
 - **"Insufficient funds"** Your **AVAILABLE** balance must cover the amount plus the fee (GH₵ 2 to Mobile Money, GH₵ 10 to a bank). Money in **PENDING** can't be withdrawn yet.
 - **"Unknown MoMo account"** The number isn't registered for Mobile Money on that network. Check the number and **MoMo Network**.
-- **"Your account is not approved for withdrawals. Send your business registration details to support@nuanom.com to get approved."** On the Free plan, withdrawals need approval first. Send the details, or upgrade.
+- **"Your account is not approved for withdrawals. Send your business registration details to support@nuanom.com to get approved."** During the free trial, withdrawals need approval first. Send the details, or choose a plan.
 
 See [Getting paid](/together/getting-paid/) and [Withdraw your money](/merchant/money/settlement/).
 
 ## You reached your plan's limit
 
-- **"Too many products. FREE plan is limited to 25 products. Upgrade in your Nuanom app's settings or contact Nuanom support."** Each plan allows a number of products: 25 on Free, 400 on Basic 3-Months, 4,800 on Pro and Pro+. Upgrade, or delete products you no longer sell.
-- **"Your free plan allows 1 POS device. Upgrade in Business > Settings > Upgrade to add more."** Upgrade for more devices (3 on Basic 3-Months, 30 on Pro, 120 on Pro+), or delete a device you don't use.
-- **"You already have a business on FREE plan. Upgrade to a paid plan to create more businesses."** On the Free plan you can have one business.
+- **"The free trial allows 1 POS device. Choose a plan in Business > Settings > Upgrade to add more."** or **"Your Starter plan allows 1 POS device…"** Upgrade for more devices (5 on Basic, 30 on Pro, 120 on Pro+), or delete a device you don't use. If your plan has ended, you see "Your plan has ended, so you can have 1 POS device."
+- **"You already have a business without a paid plan. Subscribe to a plan to create more businesses."** You can have one business without a plan (on its free trial or after it). Choose a plan for it first.
 
 See [Plans and upgrading](/start/plans/).
 

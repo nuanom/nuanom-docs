@@ -1,6 +1,6 @@
 ---
 title: Take an order
-description: Create an order at the counter and send the customer a payment link, or record a payment you already took with PAID DIRECT.
+description: Create an order at the counter and send a Mobile Money payment prompt to the customer's phone, or record a payment you already took as Direct.
 sidebar:
   order: 1
 ---
@@ -13,17 +13,16 @@ import Screenshot from '~/components/Screenshot.astro';
 import shot_pos_take_an_order_1_create_button from '~/assets/pos/take-an-order/1-create-button.webp';
 import shot_pos_take_an_order_2_add_products from '~/assets/pos/take-an-order/2-add-products.webp';
 import shot_pos_take_an_order_3_delivery from '~/assets/pos/take-an-order/3-delivery.webp';
-import shot_pos_take_an_order_4_paid_direct from '~/assets/pos/take-an-order/4-paid-direct.webp';
-import shot_pos_take_an_order_5_create from '~/assets/pos/take-an-order/5-create.webp';
 
 <AppBadge app="pos" /> <PlanBadge from="free" />
 
-Create an order for a customer in the shop or on the phone. Either send them a payment link, or mark it **PAID DIRECT** when they've already paid you (cash or Mobile Money to the shop) and send a receipt.
+Create an order for a customer in the shop or on the phone. Either send a Mobile Money payment prompt to their phone (MTN MoMo, Telecel Cash or AT Money), or record it as **Direct** when they've already paid you (cash or Mobile Money to the shop) and send a receipt.
 
 <BeforeYouBegin>
 - Any POS device can take orders. No role is needed.
 - The shop's plan must be active. If it has ended, you see **Subscription Required**: ask the owner to renew.
-- Have the customer's name and mobile number (or email) ready, for example **Ama Mensah, 0241234567**.
+- For a Mobile Money prompt: the customer's Mobile Money number and network, and their phone with them.
+- For Direct: the customer's name and mobile number (or email), for example **Ama Mensah, 0241234567**.
 </BeforeYouBegin>
 
 ## Create the order
@@ -55,27 +54,30 @@ Create an order for a customer in the shop or on the phone. Either send them a p
    <Screenshot src={shot_pos_take_an_order_3_delivery} alt="Select Delivery Option sheet with Accra (GHS 0) selected over Outside Greater Accra Region (GHS 85), and Delivery Info 'East Legon, near the A&C Mall'" />
 
 5. To give a discount, tap **No discount applied** under **Discount (optional)** and enter the amount in **Reduce by (GHS)**.
-6. Choose how the customer pays:
-   - **PAID DIRECT** off: the customer gets a payment link to pay online.
-   - **PAID DIRECT** on: the customer has already paid you. Nuanom records it and sends a receipt.
+6. Under **Payment**, choose how the customer pays:
+   - **MTN MoMo**, **Telecel Cash** or **AT Money**: Nuanom sends a payment prompt to the customer's phone. The customer pays the **TOTAL**.
+   - **Direct**: the customer has already paid you. Nuanom records it and sends a receipt.
 
-   <Screenshot src={shot_pos_take_an_order_4_paid_direct} alt="Create Order scrolled down, with the PAID DIRECT switch turned on and circled (4), the 'Customer will be sent a receipt' text and TOTAL: GHS 700" />
+   {/* screenshot: pos/take-an-order/4-payment | phone | Create Order scrolled down, with the Payment pills (Direct, MTN MoMo, Telecel Cash, AT Money), MTN MoMo selected and circled (4) and TOTAL: GHS 700 */}
 
-7. Enter the **Customer Name** and **Customer Mobile or Email**.
-8. Tap **Create & Send Payment Link** (or **Create & Send Receipt** when PAID DIRECT is on). You see **Order created**.
+7. For a Mobile Money prompt, enter the **Mobile Money Number** and tap **Send Payment Prompt**. Check the number, network and **Customer pays**, then tap **Create & Send Payment Prompt**. The order opens, waiting for the customer.
 
-   <Screenshot src={shot_pos_take_an_order_5_create} alt="Bottom of Create Order with Customer Name Ama Mensah, Customer Mobile or Email 0241234567, and Create & Send Receipt circled (5)" />
+   For Direct, enter the **Customer Mobile/Email** and **Customer Name** (filled in for you when the shop knows the customer), then tap **Create & Send Receipt**. You see **Order created**.
+
+   {/* screenshot: pos/take-an-order/5-create | phone | Mobile Money Payment sheet with the number 0241234567, MTN MoMo, Customer pays GHS 700 and Create & Send Payment Prompt circled (5) */}
+
+8. If the order says **Ask the customer for the code**, this is the first payment from that number: the customer got a code by SMS. Type it under **Code from the customer's SMS** and tap **Verify & Send Payment Prompt**. (No SMS? Tap **Send a New Code**.)
 
 </Steps>
 
 <Aside type="caution">
-Only turn on **PAID DIRECT** when you have the money in hand. It counts towards your [reconciliation](/pos/reconciliation/), and the owner checks it against what you hand over.
+Only choose **Direct** when you have the money in hand. It counts towards your [reconciliation](/pos/reconciliation/), and the owner checks it against what you hand over.
 </Aside>
 
 ## What happens next
 
-- **Payment link**: the customer gets a text (or email) from your shop with a link to pay. The order waits in **Orders › POS** as UNPAID. Once they pay, it moves to **In-Store** (no delivery) or **To Deliver** (with delivery). An order that isn't paid is canceled after about 3 hours.
-- **PAID DIRECT**: if your device has the **Orders Manager** role, the order goes straight to **In-Store** or **To Deliver**. If not, it waits in **Orders › POS** as NEEDS-APPROVAL until the owner or an Orders Manager approves it. See [Approve orders from POS](/merchant/orders/approve-pos-orders/).
+- **Mobile Money prompt**: the order shows **Waiting for the customer to approve…** while the customer approves the prompt with their Mobile Money PIN. Once they pay, the order is confirmed by itself with the name registered on the number, and moves to **In-Store** (no delivery) or **To Deliver** (with delivery); if your device doesn't have the **Orders Manager** role, it waits as NEEDS-APPROVAL. If they don't approve it, the order shows why; an Orders Manager can tap **Trigger Mobile Money Payment** to send another. An order that isn't paid is canceled after about 3 hours.
+- **Direct**: if your device has the **Orders Manager** role, the order goes straight to **In-Store** or **To Deliver**. If not, it waits in **Orders › POS** as NEEDS-APPROVAL until the owner or an Orders Manager approves it. See [Approve orders from POS](/merchant/orders/approve-pos-orders/).
 - The owner gets a notification for each new paid order, with your device's name.
 - The customer gets a link to their receipt when the order is finished (delivered or completed). A receipt also shows on the order as **View Receipt**.
 

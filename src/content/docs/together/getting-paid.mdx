@@ -14,7 +14,7 @@ import shot_together_getting_paid_1_balances from '~/assets/together/getting-pai
 
 <AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
 
-When customers pay online (on your website, your app, a payment link from POS or the WhatsApp AI), Nuanom collects the money for you. It goes to your shop's balance, and you withdraw it when you like.
+When customers pay through Nuanom (on your website, your app, the WhatsApp AI, or a Mobile Money prompt from POS), Nuanom collects the money for you. It goes to your shop's balance, and you withdraw it when you like.
 
 {/* diagram: money flow — customer pays (Mobile Money / card) → Nuanom fee taken → PENDING balance → daily settlement each morning (payments over a day old) → AVAILABLE balance → Withdraw → Mobile Money (GH₵ 2 fee) or bank (GH₵ 10 fee) */}
 
@@ -24,7 +24,7 @@ When customers pay online (on your website, your app, a payment link from POS or
    Yaw pays GH₵ 500 for an order with Mobile Money or a card. Payment always comes before delivery.
 
 2. **Nuanom takes its fee.**
-   The fee depends on where the order came from and your plan. On Pro, a website or app order is charged 2.99%, so GH₵ 485.05 goes to your balance. See [Plans and upgrading](/start/plans/) for every rate. To pass the fee on to customers instead, turn on <UiPath path="Business › Settings › Charge Customer Commission" />.
+   The fee depends on how the customer paid. Paid by card on your website or app, it's 2.99%, so GH₵ 485.05 goes to your balance. Paid by Mobile Money, it's 2% (at most GH₵ 30 on the free trial, Starter and Basic, GH₵ 20 on Pro and Pro+), so GH₵ 490. See [Understand fees](/merchant/money/fees/) for every rate. To pass the fee on to customers instead, turn on <UiPath path="Business › Settings › Charge Customer Commission" />.
 
 3. **The money is Pending.**
    It shows under **PENDING** in <UiPath path="Business › Account" />: money from orders that moves to Available when it settles.
@@ -52,16 +52,16 @@ When customers pay online (on your website, your app, a payment link from POS or
 The fee comes from your Available balance, so leave enough for it. For example, to send GH₵ 1,000 to Mobile Money you need at least GH₵ 1,002 available.
 
 <Aside type="note">
-**PAID DIRECT** orders (cash, or Mobile Money paid straight to you) never reach your Nuanom balance. You already have that money. Track it with POS reconciliation: see [A walk-in sale at the counter](/together/counter-sale/).
+**Direct** orders (cash, or Mobile Money paid straight to you; **PAID DIRECT** in older versions of the apps) never reach your Nuanom balance. You already have that money. Track it with POS reconciliation: see [A walk-in sale at the counter](/together/counter-sale/).
 </Aside>
 
 <Aside type="caution">
-On the Free plan, withdrawals need approval first. Send your business registration details to support@nuanom.com.
+During the free trial, withdrawals need approval first. Send your business registration details to support@nuanom.com.
 </Aside>
 
 ## When a customer gets a refund
 
-If you cancel a paid order, the customer gets a full refund of what they paid, taken from your balance.
+If you cancel a paid order, the customer gets a full refund of what they paid, taken from your Pending balance. A Mobile Money payment is sent back to the number that paid, with a GH₵ 2 sending fee. See [Cancel an order](/merchant/orders/cancel-an-order/).
 
 ## Next
 

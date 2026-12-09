@@ -1,0 +1,48 @@
+---
+title: Delete your account with a shop
+description: Delete your account with one shop, on its website or its own app. The shop keeps its records of your past orders.
+sidebar:
+  order: 6
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import PlanBadge from '~/components/PlanBadge.astro';
+
+<PlanBadge from="free" />
+
+You can delete your account with a shop at any time. Each shop is separate: deleting your account with one shop doesn't change your account with another.
+
+<Aside type="caution">
+You can't delete your account while an order is on its way or being prepared. Wait until it's delivered or canceled, then try again.
+</Aside>
+
+## Delete your account
+
+<Steps>
+
+1. Log in to the shop's website or its own app.
+
+2. On the website, open the menu and tap **My account**. In the shop's own app, tap the **Account** tab.
+
+3. Scroll to the bottom and tap **Delete account**.
+
+4. Read the message, then tap **Delete**.
+
+</Steps>
+
+You're logged out straight away.
+
+## What's deleted, and what the shop keeps
+
+- **Deleted:** your details with the shop (name, birthday), your saved cart, your notifications, and requests to review products you haven't reviewed.
+- **Kept by the shop:** its records of your past orders, as the shop needs them for its sales and taxes. They're no longer linked to your account.
+- **Reviews you wrote** stay on the products, signed "Deleted customer".
+
+If you log in again with the same number or email, you start a new, empty account. Your past orders don't come back.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Track an order" href="/customers/track-an-order/" />
+	<LinkCard title="Reviews" href="/customers/reviews/" />
+</CardGrid>

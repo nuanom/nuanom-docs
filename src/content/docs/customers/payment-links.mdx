@@ -1,25 +1,25 @@
 ---
 title: Pay with a payment link
-description: Pay for an order a shop created for you, using the link they sent by text message or email.
+description: Pay for an order the shop's WhatsApp AI Assistant created for you, using the link it sent in your chat.
 sidebar:
   order: 5
 ---
 
 import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
 import PlanBadge from '~/components/PlanBadge.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_customers_checkout_4_pay_now from '~/assets/customers/checkout/4-pay-now.webp';
+import shot_customers_checkout_5_pay_mobile_money from '~/assets/customers/checkout/5-pay-mobile-money.webp';
 
-**For shop owners:** when you create an order in the Merchant app or POS and tap **Create & Send Payment Link**, this is what your customer gets.
+**For shop owners:** when your WhatsApp AI Assistant creates an order for a customer, it sends them a payment link. This is what they see.
 
-<PlanBadge from="free" />
+<PlanBadge from="basic" />
 
 A payment link is a link to your order on the shop's website. You open it and pay. You don't need to log in or have an app.
 
 ## What you get
 
-A text message to the mobile number the shop entered (or an email, if they entered an email), like this:
-
-> Kofi Gadgets order. Pay using link below.
-> Order info: https://kofigadgets.nuanom.shop/account/orders/…
+When you agree an order with the shop on WhatsApp, its AI Assistant creates the order and sends you a link to it in the chat, like `https://kofigadgets.nuanom.shop/account/orders/…`.
 
 ## Pay
 
@@ -27,19 +27,25 @@ A text message to the mobile number the shop entered (or an email, if they enter
 
 1. Tap the link. Your order opens on the shop's website, with the products, delivery and **Total**, marked **NOT PAID**.
 
-   {/* screenshot: customers/payment-links/1-order | phone | an UNPAID order opened from a payment link on the gadgets shop website, "Draft order created / Make payment" message and NOT PAID total */}
 
-2. Check the order, then tap **Pay Now**.
+2. Check the order, then tap **Pay with Mobile Money** or **Pay with Card**.
 
-   {/* screenshot: customers/payment-links/2-pay-now | phone | the same order scrolled down with the Pay Now button highlighted */}
+   <Screenshot src={shot_customers_checkout_4_pay_now} alt="Order with Total GHS 700, NOT PAID, and the Pay with Mobile Money and Pay with Card buttons circled (2)" />
 
-3. Paystack's secure payment page opens. Pay with Mobile Money or a card, and approve the payment on your phone if asked.
-4. Paystack brings you back to your order. It now shows **PAID**.
+3. Pay:
+
+   - **Pay with Mobile Money:** a payment page opens. Choose your network (MTN MoMo, Telecel Cash or AT Money), enter your Mobile Money number and tap **Verify**. Check the **Registered name** is yours, then tap **Send Payment Prompt**. Approve the prompt on your phone with your Mobile Money PIN. The first time a number pays, you get a code by SMS first: enter it and tap **Verify & Send Payment Prompt**. The page updates by itself when you've paid.
+
+     <Screenshot src={shot_customers_checkout_5_pay_mobile_money} alt="Pay page: Total GHS 700, MTN MoMo selected, Mobile Money Number 0241234567, Registered name AMA MENSAH, and Send Payment Prompt circled (3)" />
+
+   - **Pay with Card:** Paystack's secure card page opens. Enter your card details and approve the payment if asked. Paystack brings you back to your order.
+
+4. Your order now shows **PAID**.
 
 </Steps>
 
 <Aside type="tip">
-Something wrong on the order, like the wrong product or price? Don't pay. Contact the shop and ask them to change it. You can also cancel it yourself with **Cancel** while it's not paid.
+Something wrong on the order, like the wrong product or price? Don't pay. Tell the shop in the chat and ask them to change it. You can also cancel it yourself with **Cancel** while it's not paid.
 </Aside>
 
 ## What happens next
@@ -47,7 +53,7 @@ Something wrong on the order, like the wrong product or price? Don't pay. Contac
 You get a text message saying **Thanks for ordering from** the shop. The shop owner gets a **New order** notification in the Merchant app, and the order moves on like any online order. You can then track it and get your receipt.
 
 <Aside type="note">
-If the shop marked the order **PAID DIRECT** (you paid them in cash or by Mobile Money directly), you don't get a payment link. You get a text message with a link to your receipt once the shop completes the order.
+Orders a shop makes for you in the shop (in the Merchant app or POS) don't use a payment link: you pay there, by a Mobile Money prompt on your phone or directly (cash, for example). You get a text message with a link to your receipt.
 </Aside>
 
 ## Next

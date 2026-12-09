@@ -29,7 +29,7 @@ Every order has a status, shown in capitals on a coloured label, for example **N
 
 | Status | What it means | Where you find it | What moves it on |
 | --- | --- | --- | --- |
-| **UNPAID** | You or a POS created the order and sent the customer a payment link. They haven't paid yet. | <UiPath path="Orders › POS" /> | The customer pays: it becomes PREPARING (no delivery) or NEW (with delivery). Not paid within 3 hours: CANCELED. |
+| **UNPAID** | You or a POS created the order with a Mobile Money prompt. The customer hasn't paid yet. | <UiPath path="Orders › POS" /> | The customer pays: it becomes PREPARING (no delivery) or NEW (with delivery). Not paid within 3 hours: CANCELED. |
 | **NEEDS-APPROVAL** | Staff on a POS created a PAID DIRECT order, and their device doesn't have the **Orders Manager** role. | <UiPath path="Orders › POS" /> | You (or an Orders Manager) tap **Approve Order**: it becomes PREPARING or NEW. |
 | **PREPARING** | A paid order without delivery. The customer collects it in your shop. | <UiPath path="Orders › In-Store" /> | You tap **Confirm Delivery** when the customer has it: DELIVERED. |
 | **NEW** | A paid order with delivery, waiting to be packed. | <UiPath path="Orders › To Deliver" /> | You create a batch: PROCESSING. Or you tap **Confirm Packaging Completed** on the order: COMPLETED. |

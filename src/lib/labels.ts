@@ -7,10 +7,10 @@ export const APPS = {
   carrier: "Carrier app",
 } as const;
 
-// The lowest plan that has a feature. Plans: Free, Basic 3-Months, Pro and Pro+.
+// The lowest plan that has a feature. Plans: Starter (and the free trial), Basic, Pro and Pro+.
 export const PLANS = {
   free: "All plans",
-  basic: "Paid plans",
+  basic: "Basic and above",
   pro: "Pro and Pro+",
   proplus: "Pro+ only",
 } as const;
