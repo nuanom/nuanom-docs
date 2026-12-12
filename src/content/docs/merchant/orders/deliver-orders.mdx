@@ -1,6 +1,6 @@
 ---
 title: Deliver orders
-description: Pack paid delivery orders in batches, print their delivery labels and packing lists, confirm packaging so customers get receipts, and hand them to a rider.
+description: Pack paid delivery orders in batches, print their delivery labels and packing lists, confirm packaging so customers get receipts, and dispatch them with a delivery service, your delivery partners or your own delivery staff.
 sidebar:
   order: 2
 ---
@@ -19,7 +19,7 @@ import shot_merchant_deliver_orders_3_create_batch from '~/assets/merchant/deliv
 
 <AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
 
-Paid orders with delivery wait in <UiPath path="Orders › To Deliver" />. You pack them, mark them packed, and a rider takes them to the customer.
+Paid orders with delivery wait in <UiPath path="Orders › To Deliver" />. You pack them, mark them packed, and dispatch them with an on-demand delivery service such as Yango, Uber or Bolt, your delivery partners or your own delivery staff. Your own delivery staff can use the Carrier app from pickup to delivery.
 
 The easiest way is a **batch**: a group of up to 100 orders you pack together. Nuanom makes the delivery labels and packing lists for the whole batch at once.
 
@@ -89,12 +89,11 @@ The batch page shows the date, how many orders, and links to its files. While th
 
 The batch moves to **View Completed Batches**, at the top of **Batches**.
 
-## 5. Hand the packages to a rider
+## 5. Hand the packages over
 
-Your rider opens the Carrier app and scans the QR code on each label, then confirms pickup. The order becomes PICKED and shows in <UiPath path="Orders › Delivering" />, with the rider's name and number on the order. When they hand it over, they confirm delivery and it becomes DELIVERED.
+Give each package to the delivery service or partner. When the customer has it, open the order and tap **Confirm Delivery**, then **Yes, Delivered**. The order becomes DELIVERED and the customer gets a message.
 
-If you deliver it yourself, open the order and tap **Confirm Delivery**, then **Yes, Delivered**.
-
+If your own delivery staff use the Carrier app, they scan the QR code on each label, then confirm pickup. The order becomes PICKED and shows in <UiPath path="Orders › Delivering" />, with the rider's name and number on the order. When they hand it over, they confirm delivery and it becomes DELIVERED.
 ## Do one order without a batch
 
 Open an order in **To Deliver** and tap **Confirm Packaging Completed**, then **Yes, Completed**. It becomes COMPLETED and the customer gets a receipt. Use this for a single urgent order. Batches don't make labels for orders done this way.
@@ -106,7 +105,7 @@ Open the batch and tap **Remove Batch**, then **Remove**. Its orders go back to 
 ## What happens next
 
 - **Customer**: gets a receipt by text or email when you confirm packaging, and another message when the order is delivered.
-- **Rider**: sees the order in the Carrier app after scanning its label. See [Pick up an order](/carrier/pick-up-an-order/) and [Deliver an order](/carrier/deliver-an-order/).
+- **Your rider** (if you use the Carrier app): sees the order in the Carrier app after scanning its label. See [Pick up an order](/carrier/pick-up-an-order/) and [Deliver an order](/carrier/deliver-an-order/).
 - **POS**: staff with the **Orders Manager** role see the same batches and can complete them.
 - **You**: get a notification when the batch is completed, when a rider picks up an order, and when it's delivered.
 
