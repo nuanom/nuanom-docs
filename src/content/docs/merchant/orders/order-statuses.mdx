@@ -38,7 +38,7 @@ Every order has a status, shown in capitals on a coloured label, for example **N
 | **COMPLETED** | Packed and sent off. The customer has been sent a receipt. | <UiPath path="Orders › Order History" /> | A rider confirms pickup in the Carrier app: PICKED. Or you tap **Confirm Delivery**: DELIVERED. |
 | **PICKED** | A rider has picked up the order and is delivering it. | <UiPath path="Orders › Delivering" /> | The rider (or you) confirms delivery: DELIVERED. If nobody confirms delivery within 24 hours, Nuanom marks it COMPLETED. |
 | **DELIVERED** | The customer has the order. They've been sent a receipt. | <UiPath path="Orders › Order History" /> | Nothing. This is the end. |
-| **CANCELED** | The customer, you or a POS canceled the order, or it wasn't paid in time. | Search for it | Nothing. If it was paid, the customer was refunded. |
+| **CANCELED** | The customer, you or a POS canceled the order, or it wasn't paid in time. | Search for it | Nothing. If it was paid through Nuanom, the customer was refunded; a Direct order you refund yourself. |
 
 **Delivering** only shows in the sections when a rider has orders out for delivery.
 
