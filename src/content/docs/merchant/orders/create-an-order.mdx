@@ -13,6 +13,8 @@ import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
 import Screenshot from '~/components/Screenshot.astro';
 import shot_merchant_create_an_order_2_add_products from '~/assets/merchant/create-an-order/2-add-products.webp';
 import shot_merchant_create_an_order_3_delivery from '~/assets/merchant/create-an-order/3-delivery.webp';
+import shot_merchant_create_an_order_4_payment from '~/assets/merchant/create-an-order/4-payment.webp';
+import shot_merchant_create_an_order_5_create from '~/assets/merchant/create-an-order/5-create.webp';
 
 <AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
 
@@ -65,13 +67,13 @@ When you create an order, you choose how the customer pays:
 
 6. Under **Payment**, choose how the customer pays: **Direct**, **MTN MoMo**, **Telecel Cash** or **AT Money**.
 
-   {/* screenshot: merchant/create-an-order/4-payment | phone | Bottom of Create Order with the Payment pills, MTN MoMo selected and circled, TOTAL GHS 700 and the Mobile Money Number field */}
+   <Screenshot src={shot_merchant_create_an_order_4_payment} alt="Bottom of Create Order with the Payment pills, MTN MoMo selected and circled (6), TOTAL GHS 700 and the Mobile Money Number 0241234567" />
 
 7. For a Mobile Money prompt, enter the **Mobile Money Number**, for example 0241234567, and tap **Send Payment Prompt**. Check the number, network and **Customer pays**, then tap **Create & Send Payment Prompt**. The order opens, waiting for the customer.
 
    For Direct, enter the **Customer Mobile/Email** and **Customer Name** (filled in when your shop knows the customer), for example 0241234567, Ama Mensah, and tap **Create & Send Receipt**. You'll see "Order created".
 
-   {/* screenshot: merchant/create-an-order/5-create | phone | Mobile Money Payment sheet with 0241234567, MTN MoMo, Customer pays GHS 700, and Create & Send Payment Prompt circled */}
+   <Screenshot src={shot_merchant_create_an_order_5_create} alt="Mobile Money Payment sheet with 0241234567, MTN MoMo, registered name AMA MENSAH, Customer pays GHS 700, and Create & Send Payment Prompt circled (7)" />
 
 8. If the order says **Ask the customer for the code**, Mobile Money asked to verify the number first: the customer got a code by SMS. Type it under **Code from the customer's SMS** and tap **Verify & Send Payment Prompt**.
 
