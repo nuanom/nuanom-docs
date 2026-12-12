@@ -14,7 +14,7 @@ import UiPath from '~/components/UiPath.astro';
 
 A customer walks into your shop and buys something. Your staff record the sale on **POS** (point of sale): the Nuanom POS app, or [pos.nuanom.com](https://pos.nuanom.com) on a computer. The same steps work in the Merchant app if you sell yourself.
 
-{/* diagram: counter sale — POS Create order → (a) Mobile Money prompt: UNPAID → (when Mobile Money asks to verify the number: SMS code entered by staff) → customer approves with PIN → PREPARING (or NEEDS-APPROVAL without Orders Manager); or (b) Direct: PREPARING (or NEEDS-APPROVAL without Orders Manager → Approve Order) → Confirm Delivery → DELIVERED + receipt; Direct totals → Reconcile in Merchant app */}
+{/* diagram: counter sale — POS Create order → (a) Mobile Money prompt: UNPAID → (when Mobile Money asks to verify the number: SMS code entered by staff) → customer approves with PIN → PREPARING; or (b) Direct: PREPARING (or NEEDS-APPROVAL without Orders Manager → Approve Order) → Confirm Delivery → DELIVERED + receipt; Direct totals → Reconcile in Merchant app */}
 
 <Steps>
 
@@ -33,7 +33,7 @@ A customer walks into your shop and buys something. Your staff record the sale o
    </Aside>
 
 3. **A manager approves it, if needed.**
-   An order made on a POS without the **Orders Manager** role waits as **NEEDS-APPROVAL**: a Direct order straight away, a Mobile Money one once it's paid. The owner, or staff with **Orders Manager**, open it and tap **Approve Order** (for Direct, once they've checked the money). It then becomes **PREPARING**.
+   A Direct order made on a POS without the **Orders Manager** role waits as **NEEDS-APPROVAL**. The owner, or staff with **Orders Manager**, check the money, open it and tap **Approve Order**. It then becomes **PREPARING**. A Mobile Money prompt never needs approval: once the customer pays, the order is confirmed, whichever device sent it.
    [Approve orders from POS](/merchant/orders/approve-pos-orders/)
 
 4. **Hand over the goods.**
