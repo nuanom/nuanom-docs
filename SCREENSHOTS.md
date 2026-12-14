@@ -2,7 +2,7 @@
 
 Every screenshot in the docs, the page it is on and where it comes from. When a release changes a screen: retake its raw screenshot (`screenshots/raw/`, how in `screenshots/README.md`), put it in its frame in Figma ([Nuanom Docs](https://www.figma.com/design/cIX9PBRcEFGEKT9QaYVr7Y), Screenshots page, frame named like the image; step number = the step the picture is in), and export it at 2× to `src/assets/<image>.webp`.
 
-162 images · gadgets demo shop on test · captured 2026-12-03, plans and Mobile Money pay screens 2026-12-08.
+163 images · gadgets demo shop on test · captured 2026-12-03, plans and Mobile Money pay screens 2026-12-08.
 
 | Image | Page(s) | From | Shows |
 | ----- | ------- | ---- | ----- |
@@ -102,6 +102,7 @@ Every screenshot in the docs, the page it is on and where it comes from. When a 
 | `merchant/log-in-a-device/1-code` | /merchant/team/log-in-a-device/ | Merchant app (iPhone) | Log In POS screen with the eight-digit Login Code in large digits, 'Tap code to copy', 'This code expires in 5 minutes.' and the How to log in on the sales device steps |
 | `merchant/logo/1-square` | /merchant/shop/logo/ | Merchant app (iPhone) | Update Business screen with the Gadgets Shop square logo circled under Square logo (optional) |
 | `merchant/logo/2-wide` | /merchant/shop/logo/ | Merchant app (iPhone) | Update Business screen with the Gadgets Shop wide logo, which includes the shop name, circled under Wide logo (optional) |
+| `merchant/meta-pixel/1-settings` | /merchant/website/meta-pixel/ | merchant.nuanom.com (local :3005, phone width, light mode) | Meta Pixel screen with the sample Pixel ID 849201736451082 filled in, the empty Conversions API access token box, How to set up Meta Pixel, and Save at the top right (sample ID typed, not saved; captured 2026-12-14) |
 | `merchant/minimum-order/1-settings` | /merchant/shop/minimum-order/ | Merchant app (iPhone) | Settings screen for Gadgets Shop with Minimum Order Values and Minimum Wholesale Quantities circled |
 | `merchant/minimum-order/2-min-order` | /merchant/shop/minimum-order/ | Merchant app (iPhone) | Min Order Values screen with the empty Min Order Amount (GHS) box circled and the Min Order Quantity box under it |
 | `merchant/minimum-order/3-wholesale` | /merchant/shop/minimum-order/ | Merchant app (iPhone) | Min Wholesale Quantities screen with Min Cart Quantity Tier 1 at 10, Tier 2 at 20, Tier 3 empty and Min Per-Product Quantity Tier 1 at 5 |
