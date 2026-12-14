@@ -1,0 +1,93 @@
+---
+title: Meta Pixel for Facebook and Instagram ads
+description: Add your Meta Pixel ID so Meta sees views, carts, checkouts and sales from your website, to measure and improve your Facebook and Instagram ads.
+sidebar:
+  order: 9
+---
+
+import { Steps, Aside } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+If you advertise on Facebook or Instagram, connect your Meta Pixel. Your website then tells Meta when people view a product, add to cart, check out and pay. Meta uses this to show which ads bring sales, to find more customers like the ones who buy, and to remind people who added to cart but didn't pay.
+
+Meta Pixel is on every plan and the free trial.
+
+<BeforeYouBegin>
+- A Meta Pixel (also called a dataset) in [Meta Events Manager](https://business.facebook.com/events_manager). If you don't have one, create it there: **Connect data sources**, then **Web**.
+- Its **Pixel ID**: the number shown under the pixel's name in Events Manager, like `1234567890123456`.
+</BeforeYouBegin>
+
+## Add your Pixel ID
+
+<Steps>
+
+1. Go to <UiPath path="Business › Settings › Meta Pixel" />. On [merchant.nuanom.com](https://merchant.nuanom.com), click **Settings** in the menu, then **Meta Pixel**.
+
+   {/* screenshot: merchant/meta-pixel/1-settings | phone | Meta Pixel screen with the Pixel ID box filled in and the Conversions API access token box */}
+
+2. Type or paste your **Pixel ID**.
+
+3. Tap **Save**.
+
+</Steps>
+
+Your website starts sending events straight away.
+
+## Add a Conversions API access token (recommended)
+
+The browser doesn't always reach Meta: ad blockers, iPhone and Safari privacy settings, and customers who close the page while approving a Mobile Money prompt all stop it. With an access token, Nuanom also tells Meta about every paid order directly. Meta matches the two, so an order is counted once.
+
+<Steps>
+
+1. In Meta Events Manager, open your pixel, then **Settings**.
+
+2. Under **Conversions API**, tap **Generate access token** and copy it.
+
+3. In the Merchant app, go to <UiPath path="Business › Settings › Meta Pixel" />, paste it in **Conversions API access token**, and tap **Save**.
+
+</Steps>
+
+The token is kept private: the screen only shows **Access token set**. To change it, paste a new one and tap **Save**. To stop using it, tap **Remove**.
+
+If Meta stops accepting the token (for example it was revoked), the screen says so. Generate a new one and paste it.
+
+## What Meta sees
+
+| Event | When |
+| --- | --- |
+| PageView | Every page of your website |
+| ViewContent | A product's page |
+| Search | A search on your website |
+| AddToCart | A product added to the cart, with its price |
+| InitiateCheckout | The checkout page |
+| AddPaymentInfo | A Mobile Money prompt sent, or going to pay by card |
+| Purchase | An order paid, with its total and products |
+
+Purchase is only sent once an order is paid, not when it's placed.
+
+## Check it works
+
+<Steps>
+
+1. In Meta Events Manager, open your pixel, then **Test events**.
+
+2. Open your website and look at a product, then add it to the cart.
+
+3. The events show in **Test events** within a minute or so.
+
+</Steps>
+
+<Aside type="note">
+Meta Pixel works on your website. Orders placed in your own shop apps aren't sent to Meta yet.
+</Aside>
+
+## Stop using Meta Pixel
+
+Go to <UiPath path="Business › Settings › Meta Pixel" />, clear the **Pixel ID** box, and tap **Save**. The access token is removed too.
+
+If your plan or trial ends, your Pixel ID and token are kept, but nothing is sent to Meta until you choose a plan.
