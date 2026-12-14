@@ -10,6 +10,8 @@ import AppBadge from '~/components/AppBadge.astro';
 import PlanBadge from '~/components/PlanBadge.astro';
 import UiPath from '~/components/UiPath.astro';
 import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_meta_pixel_1_settings from '~/assets/merchant/meta-pixel/1-settings.webp';
 
 <AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
 
@@ -28,7 +30,7 @@ Meta Pixel is on every plan and the free trial.
 
 1. Go to <UiPath path="Business › Settings › Meta Pixel" />. On [merchant.nuanom.com](https://merchant.nuanom.com), click **Settings** in the menu, then **Meta Pixel**.
 
-   {/* screenshot: merchant/meta-pixel/1-settings | phone | Meta Pixel screen with the Pixel ID box filled in and the Conversions API access token box */}
+   <Screenshot src={shot_merchant_meta_pixel_1_settings} alt="Meta Pixel screen with the sample Pixel ID 849201736451082 filled in, the empty Conversions API access token box, How to set up Meta Pixel, and Save at the top right" />
 
 2. Type or paste your **Pixel ID**.
 
