@@ -36,7 +36,7 @@ Every order has a status, shown in capitals on a coloured label, for example **N
 | **PREORDER** | Like NEW, for preorder products. | <UiPath path="Orders › To Deliver" /> | You create a preorder batch: PROCESSING. |
 | **PROCESSING** | The order is in a batch, being packed. Customers can't cancel it any more, but you can. | <UiPath path="Orders › Batches" /> | You tap **Confirm Packaging Completed** on the batch: COMPLETED. **Remove Batch** puts it back to NEW or PREORDER. |
 | **COMPLETED** | Packed and sent off. The customer has been sent a receipt. | <UiPath path="Orders › Order History" /> | A rider confirms pickup in the Carrier app: PICKED. Or you tap **Confirm Delivery**: DELIVERED. |
-| **PICKED** | A rider has picked up the order and is delivering it. | <UiPath path="Orders › Delivering" /> | The rider (or you) confirms delivery: DELIVERED. If nobody confirms delivery within 24 hours, Nuanom marks it COMPLETED. |
+| **PICKED** | A rider has picked up the order and is delivering it. | <UiPath path="Orders › Delivering" /> | The rider (or you) confirms delivery: DELIVERED. If nobody confirms delivery within 24 hours, Nuanom marks it COMPLETED. If you tap **Unassign Rider**: PROCESSING while its batch is open, otherwise COMPLETED, ready for another rider. |
 | **DELIVERED** | The customer has the order. They've been sent a receipt. | <UiPath path="Orders › Order History" /> | Nothing. This is the end. |
 | **CANCELED** | The customer, you or a POS canceled the order, or it wasn't paid in time. | Search for it | Nothing. If it was paid through Nuanom, the customer was refunded; a Direct order you refund yourself. |
 
