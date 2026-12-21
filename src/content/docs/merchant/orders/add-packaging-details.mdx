@@ -9,6 +9,10 @@ import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components'
 import AppBadge from '~/components/AppBadge.astro';
 import PlanBadge from '~/components/PlanBadge.astro';
 import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_add_packaging_details_1_packaging_section from '~/assets/merchant/add-packaging-details/1-packaging-section.webp';
+import shot_merchant_add_packaging_details_2_packaging_screen from '~/assets/merchant/add-packaging-details/2-packaging-screen.webp';
+import shot_merchant_add_packaging_details_3_customer_order from '~/assets/merchant/add-packaging-details/3-customer-order.webp';
 
 <AppBadge app="merchant" /> <AppBadge app="pos" /> <PlanBadge from="free" />
 
@@ -25,10 +29,18 @@ Take photos of an order once it's packed and add a note, such as how it was seal
 <Steps>
 
 1. Open the order.
-2. In **Packaging**, tap **Add Packaging Details**.
+
+2. In **Packaging**, tap **Add Packaging Details**. It says **Edit Packaging Details** once the order has some.
+
+   <Screenshot src={shot_merchant_add_packaging_details_1_packaging_section} alt="Packaging section of a PROCESSING order in Batch 49, with a photo of the packed parcel, the note Totally sealed and the Edit Packaging Details button circled" />
+
 3. Add up to 10 photos: the packed order, the seal, the label on the box.
+
 4. Add a note if it helps, for example "Sealed box, fragile sticker on top".
+
 5. Tap **Save**.
+
+   <Screenshot src={shot_merchant_add_packaging_details_2_packaging_screen} alt="Packaging screen with one photo, Add image, the note Totally sealed and the Save button at the top right circled" />
 
 </Steps>
 
@@ -47,6 +59,8 @@ You can add or change packaging details only while the order is still at the sho
 - **Customer**: sees a **Packaging** section with your photos and note on their order, on your website and in your shop's app.
 - **You and your POS devices**: see them on the order, and the order's logs show who added or changed them.
 - **The WhatsApp AI**: can tell a customer about them, and send them a photo when they ask how their order was packed.
+
+<Screenshot src={shot_merchant_add_packaging_details_3_customer_order} alt="The customer's order on the shop website, PAID, with a Packaging section showing the parcel photo and the note Totally sealed above Copy Order Link" />
 
 ## Next
 
