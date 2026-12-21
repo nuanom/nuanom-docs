@@ -1,0 +1,71 @@
+---
+title: Add packaging photos and a note
+description: Attach photos of a packed order and a note, as evidence of how it left your shop, and show them to the customer on their order.
+sidebar:
+  order: 9
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_merchant_add_packaging_details_1_packaging_section from '~/assets/merchant/add-packaging-details/1-packaging-section.webp';
+import shot_merchant_add_packaging_details_2_packaging_screen from '~/assets/merchant/add-packaging-details/2-packaging-screen.webp';
+import shot_merchant_add_packaging_details_3_customer_order from '~/assets/merchant/add-packaging-details/3-customer-order.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="pos" /> <PlanBadge from="free" />
+
+Take photos of an order once it's packed and add a note, such as how it was sealed or what's inside. They're your evidence of what left the shop, and the customer sees them on their order.
+
+<BeforeYouBegin>
+- Any plan.
+- The Merchant app, merchant.nuanom.com, or any POS device of the shop.
+- An order that's **NEW**, **PREORDER**, **PREPARING** or **PROCESSING** (still at the shop). See [Order statuses](/merchant/orders/order-statuses/).
+</BeforeYouBegin>
+
+## Add packaging details
+
+<Steps>
+
+1. Open the order.
+
+2. In **Packaging**, tap **Add Packaging Details**. It says **Edit Packaging Details** once the order has some.
+
+   <Screenshot src={shot_merchant_add_packaging_details_1_packaging_section} alt="Packaging section of a PROCESSING order in Batch 49, with a photo of the packed parcel, the note Totally sealed and the Edit Packaging Details button circled" />
+
+3. Add up to 10 photos: the packed order, the seal, the label on the box.
+
+4. Add a note if it helps, for example "Sealed box, fragile sticker on top".
+
+5. Tap **Save**.
+
+   <Screenshot src={shot_merchant_add_packaging_details_2_packaging_screen} alt="Packaging screen with one photo, Add image, the note Totally sealed and the Save button at the top right circled" />
+
+</Steps>
+
+To change them, tap **Edit Packaging Details** on the order, add or remove photos, change the note and tap **Save**. Remove every photo and the note to take them off the order.
+
+<Aside type="tip">
+Photograph the order with its label showing. If a customer says something was missing or damaged, the photos show how it left your shop.
+</Aside>
+
+<Aside>
+You can add or change packaging details only while the order is still at the shop (NEW, PREORDER, PREPARING or PROCESSING). Once a rider has picked it up, or it's delivered, completed or canceled, they can't be changed.
+</Aside>
+
+## What happens next
+
+- **Customer**: sees a **Packaging** section with your photos and note on their order, on your website and in your shop's app.
+- **You and your POS devices**: see them on the order, and the order's logs show who added or changed them.
+- **The WhatsApp AI**: can tell a customer about them, and send them a photo when they ask how their order was packed.
+
+<Screenshot src={shot_merchant_add_packaging_details_3_customer_order} alt="The customer's order on the shop website, PAID, with a Packaging section showing the parcel photo and the note Totally sealed above Copy Order Link" />
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Deliver orders" href="/merchant/orders/deliver-orders/" />
+	<LinkCard title="Print labels and packing lists" href="/merchant/orders/print-labels/" />
+	<LinkCard title="Understand order statuses" href="/merchant/orders/order-statuses/" />
+</CardGrid>

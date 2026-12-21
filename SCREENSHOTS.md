@@ -2,7 +2,7 @@
 
 Every screenshot in the docs, the page it is on and where it comes from. When a release changes a screen: retake its raw screenshot (`screenshots/raw/`, how in `screenshots/README.md`), put it in its frame in Figma ([Nuanom Docs](https://www.figma.com/design/cIX9PBRcEFGEKT9QaYVr7Y), Screenshots page, frame named like the image; step number = the step the picture is in), and export it at 2× to `src/assets/<image>.webp`.
 
-163 images · gadgets demo shop on test · captured 2026-12-03, plans and Mobile Money pay screens 2026-12-08.
+166 images · gadgets demo shop on test · captured 2026-12-03, plans and Mobile Money pay screens 2026-12-08, packaging details 2026-12-21.
 
 | Image | Page(s) | From | Shows |
 | ----- | ------- | ---- | ----- |
@@ -218,6 +218,9 @@ These spots have a note in the page (`{/* screenshot: … */}`) and no image yet
 | `customers/reviews/2-leave-a-review` | /customers/reviews/ | Leave a Review with 5 stars, name, comment and one photo, Submit Review highlighted |
 | `merchant/settlement/3-confirm` | /merchant/money/settlement/ | Confirm Withdrawal showing Name "Abena Owusu Enterprise", Mobile, Network MTN, Amount GHS 500.00; highlight Withdraw |
 | `merchant/add-a-product/7-variant-images` | /merchant/products/add-a-product/ | Color images screen with Show images? on and photos under Black and Blue |
+| `merchant/add-packaging-details/1-packaging-section` | /merchant/orders/add-packaging-details/ | Merchant app (iPhone) + Figma mock | End of a PROCESSING order in Batch 49: Packaging photo of the parcel, note Totally sealed, Edit Packaging Details circled; the parcel label (names, numbers, QR) blurred |
+| `merchant/add-packaging-details/2-packaging-screen` | /merchant/orders/add-packaging-details/ | Merchant app (iPhone) + Figma mock | Packaging screen: intro text, one photo, Add image, note Totally sealed, Save at the top right circled; label blurred |
+| `merchant/add-packaging-details/3-customer-order` | /merchant/orders/add-packaging-details/ | Shop website (local :3001, phone width) + Figma mock | Customer's order page: PAID, Payment Info mocked to AMA MENSAH, 0241234567, MTN MoMo, then the Packaging photo and note Totally sealed above Copy Order Link; label blurred |
 | `merchant/departments-categories/4-pick` | /merchant/products/departments-categories/ | Select Department / Category screen with Phones › Apple selected |
 | `merchant/edit-or-delete/3-bulk` | /merchant/products/edit-or-delete/ | Bulk Update Prices screen with Update Price in GHS filled in |
 | `merchant/edit-or-delete/4-delete` | /merchant/products/edit-or-delete/ | The Delete product? dialog with Cancel and Delete |
