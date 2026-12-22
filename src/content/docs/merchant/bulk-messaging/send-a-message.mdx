@@ -1,0 +1,73 @@
+---
+title: Send a message to your customers
+description: Write a message, see who it goes to and what it costs, and send it to all your customers now or at a time you choose.
+sidebar:
+  order: 3
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_send_a_message_1_write from '~/assets/merchant/send-a-message/1-write.webp';
+import shot_send_a_message_2_review from '~/assets/merchant/send-a-message/2-review.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+You write one message. Customers who ordered with a phone number get it as a text, and customers who ordered with an email get it as an email with your logo.
+
+<BeforeYouBegin>
+- You need to be the shop owner.
+- An approved sender ID to send texts (see [Set up your sender ID](/merchant/bulk-messaging/sender-id/)). You can write and save a message before it's approved.
+- Enough in your available balance for the message. You'll see the total before you send.
+</BeforeYouBegin>
+
+<Steps>
+
+1. Go to <UiPath path="Business › Bulk Messaging" /> and tap the pencil at the top right, or **New campaign**.
+
+2. Write your message. Under it you see how many characters and SMS it is. Web addresses get https:// added, so every phone shows them as links: write **gadgets.nuanom.shop** and customers get **https://gadgets.nuanom.shop**.
+
+   <Screenshot src={shot_send_a_message_1_write} alt="New campaign with the message Christmas deals at Gadgets Shop! Phones from GHS 999 and free delivery in Accra. Shop now at gadgets.nuanom.shop circled: 120 characters, 1 SMS, Goes to 39 customers, 36 texts, 3 emails, about GHS 1.17" />
+
+   If you see a note that some characters make each SMS shorter, tap the button under it to replace them with plain ones where it can, so the message costs less.
+
+3. Tap **Review**. You'll see the cost of the texts and the emails, the total, and your available balance.
+
+   <Screenshot src={shot_send_a_message_2_review} alt="Review screen: the message from GadgetsShop, and the Cost circled (Texts to 36 customers GHS 1.08, Emails to 3 customers GHS 0.09, Total GHS 1.17, available balance GHS 2,450.00), then Send now or Schedule, the box to agree, and Send to 39 customers" />
+
+4. Choose **Send now**, or **Schedule** and pick a day and time (up to 30 days ahead).
+
+5. Tick the box to agree that the total is taken from your available balance, then tap **Send to** … customers.
+
+</Steps>
+
+To finish later, tap **Save** instead: the message is saved as a **Draft** in your list.
+
+<Aside type="caution">
+If your available balance is less than the total, you'll see how much you need. Wait for more orders to clear into your available balance, then send it.
+</Aside>
+
+## What happens next
+
+- **Your customers**: they get your text from your sender ID, or the email with your logo. The email's subject is written for you from your message.
+- **Your balance**: the total comes off your available balance when you send or schedule it. Texts that can't be sent at all are refunded.
+- **You**: the message shows in your list as **Sending**, then **Sent**. See [See how a message did](/merchant/bulk-messaging/results/).
+
+## Change or cancel a scheduled message
+
+Open it from your list:
+
+- **Back to drafts**: it won't be sent, and the money comes back. Change it and send it again.
+- **Cancel campaign**: it won't be sent, and the money comes back.
+
+Once it's sending, it can't be stopped.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="See how a message did" href="/merchant/bulk-messaging/results/" />
+	<LinkCard title="Check your balance" href="/merchant/money/balance/" />
+</CardGrid>
