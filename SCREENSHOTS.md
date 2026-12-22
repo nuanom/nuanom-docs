@@ -2,7 +2,7 @@
 
 Every screenshot in the docs, the page it is on and where it comes from. When a release changes a screen: retake its raw screenshot (`screenshots/raw/`, how in `screenshots/README.md`), put it in its frame in Figma ([Nuanom Docs](https://www.figma.com/design/cIX9PBRcEFGEKT9QaYVr7Y), Screenshots page, frame named like the image; step number = the step the picture is in), and export it at 2× to `src/assets/<image>.webp`.
 
-166 images · gadgets demo shop on test · captured 2026-12-03, plans and Mobile Money pay screens 2026-12-08, packaging details 2026-12-21.
+172 images · gadgets demo shop on test · captured 2026-12-03, plans and Mobile Money pay screens 2026-12-08, packaging details 2026-12-21, Bulk Messaging 2026-12-22.
 
 | Image | Page(s) | From | Shows |
 | ----- | ------- | ---- | ----- |
@@ -170,6 +170,12 @@ Every screenshot in the docs, the page it is on and where it comes from. When a 
 | `together/running-a-team/1-login-code` | /together/running-a-team/ | Merchant/POS app (iPhone) | Merchant app Log In POS screen with the 8-digit Login Code circled (1), 'Tap code to copy', 'This code expires in 5 minutes.' and how to log in on a phone, tablet or computer |
 | `together/whatsapp-order/1-unresolved` | /together/whatsapp-order/ | Merchant/POS app (iPhone) | Merchant app WhatsApp AI screen (red dot and Connect button: no number connected) on Unresolved (AI PAUSED), with one conversation from Kwame Asante, summarised as a beige handbag order, circled (1) |
 | `together/whatsapp-order/2-resolve` | /together/whatsapp-order/ | Merchant/POS app (iPhone) | Resolve Conversation screen with an example instruction typed under Instructions ('Offer a free exchange; … bring it to the Accra shop.') and Submit circled (2) |
+| `merchant/bulk-messaging/1-screen` | /merchant/bulk-messaging/ | Merchant app (iPhone) + Figma mock | Bulk Messaging: Texts come from GadgetsShop, the intro, and a SENT campaign (30 delivered of 36, GHS 1.08); its message mocked to the Christmas deals text (from the draft row of the same screen) |
+| `merchant/sender-id/1-set-up` | /merchant/bulk-messaging/sender-id/ | Merchant app (iPhone) + Figma mock | Bulk Messaging with the not-set-up card mocked (Set up your sender ID, Your name instead of a phone number on texts.) over the approved one, the list moved down, Set up circled (2) |
+| `merchant/sender-id/2-submit` | /merchant/bulk-messaging/sender-id/ | Merchant app (iPhone) + Figma mock | Sender ID screen with GadgetsShop, the preview and the three notes; Submit mocked as enabled and circled (3) |
+| `merchant/send-a-message/1-write` | /merchant/bulk-messaging/send-a-message/ | Merchant app (iPhone) | New campaign with the Christmas deals message circled (2): 120 characters, 1 SMS, Goes to 39 customers, 36 texts, 3 emails, about GHS 1.17 |
+| `merchant/send-a-message/2-review` | /merchant/bulk-messaging/send-a-message/ | Merchant app (iPhone) + Figma mock | Review: the message, the Cost circled (3), available balance mocked to GHS 2,450.00, Send now / Schedule, the agree box and Send to 39 customers · GHS 1.17 |
+| `merchant/results/1-campaign` | /merchant/bulk-messaging/results/ | Merchant app (iPhone) + Figma mock | A sent campaign: Texts (36 customers) 83% delivered, Delivered 30, Waiting for report 3, Not delivered 3, Not sent 0; message mocked to the Christmas text, Emails bar mocked to 100% delivered |
 
 ## To improve
 

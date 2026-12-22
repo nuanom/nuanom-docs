@@ -1,0 +1,52 @@
+---
+title: Bulk Messaging
+description: Send one message to all your customers at once, as a text from your shop's name or an email with your logo, and see how many got it.
+sidebar:
+  order: 1
+---
+
+import { Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_bulk_messaging_1_screen from '~/assets/merchant/bulk-messaging/1-screen.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Bulk Messaging sends one message to all your customers at once: new stock, a sale, a holiday offer or a change to your opening hours. Each message you send is a **campaign**.
+
+Find it at <UiPath path="Business › Bulk Messaging" /> in the app, or **Bulk Messaging** in the menu on [merchant.nuanom.com](https://merchant.nuanom.com).
+
+<Screenshot src={shot_bulk_messaging_1_screen} alt="Bulk Messaging screen for Gadgets Shop: Texts come from GadgetsShop, Message all your customers. GHS 0.03 per SMS or email, and a SENT campaign (Christmas deals at Gadgets Shop) with 30 delivered of 36 and GHS 1.08" />
+
+## Who gets it
+
+Every customer who has ordered from your shop:
+
+- **Customers who ordered with a phone number** get a text. It comes from your **sender ID**, your shop's name, instead of a phone number. See [Set up your sender ID](/merchant/bulk-messaging/sender-id/).
+- **Customers who ordered with an email** get an email with your logo. They can unsubscribe from the link at the bottom; they still get emails about their orders.
+
+## What it costs
+
+<BeforeYouBegin>
+- Bulk Messaging comes with every plan, including the free trial.
+- A text costs GH₵ 0.03 for each SMS it takes. Most messages fit in 1 SMS (160 characters); longer ones take 2 or more. Some characters, such as ₵ or emoji, make each SMS hold only 70 characters.
+- An email costs GH₵ 0.03, however long it is.
+- The total comes from your **available balance** when you send or schedule the message. You see it before you confirm. See [Check your balance](/merchant/money/balance/).
+</BeforeYouBegin>
+
+For example, a 1-SMS message to 200 customers who ordered with a phone number and 20 who ordered with an email costs 200 × GH₵ 0.03 + 20 × GH₵ 0.03 = **GH₵ 6.60**.
+
+<Aside type="tip">
+You're only charged for messages that go out. A text that can't be sent at all is refunded to your available balance. A text that was sent but didn't reach a phone that's off or out of reach is still charged, like on any phone.
+</Aside>
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Set up your sender ID" href="/merchant/bulk-messaging/sender-id/" />
+	<LinkCard title="Send a message to your customers" href="/merchant/bulk-messaging/send-a-message/" />
+	<LinkCard title="See how a message did" href="/merchant/bulk-messaging/results/" />
+</CardGrid>

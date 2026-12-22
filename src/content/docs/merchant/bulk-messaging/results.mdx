@@ -1,0 +1,45 @@
+---
+title: See how a message did
+description: See how many customers your message reached by text and email, what was refunded, and what it actually cost.
+sidebar:
+  order: 4
+---
+
+import { Steps, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_results_1_campaign from '~/assets/merchant/results/1-campaign.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Every message you send shows how many customers it reached and what it actually cost. The numbers fill in by themselves in the first minutes after sending, and are final a day later.
+
+<Steps>
+
+1. Go to <UiPath path="Business › Bulk Messaging" />. Each sent message shows how many customers got it, for example **30 delivered of 36**, and its cost.
+
+2. Tap a message to see more.
+
+   <Screenshot src={shot_results_1_campaign} alt="A sent campaign: the message, Texts (36 customers) 83% delivered with Delivered 30, Waiting for report 3, Not delivered 3 and Not sent 0, then Emails (3 customers)" />
+
+</Steps>
+
+## What the numbers mean
+
+| | |
+| --- | --- |
+| **Delivered** | It reached the customer's phone or inbox. |
+| **Waiting for report** | Sent; the network hasn't said yet whether it arrived. |
+| **Not delivered** | Sent, but it didn't arrive, for example the phone was off or out of reach for too long. It's charged, like any text. |
+| **Not sent** | It couldn't be sent at all. It's refunded to your available balance. |
+
+**Cost** shows what you paid, what was refunded, and the actual cost.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Send a message to your customers" href="/merchant/bulk-messaging/send-a-message/" />
+	<LinkCard title="Understand fees" href="/merchant/money/fees/" />
+</CardGrid>

@@ -62,6 +62,7 @@ export default defineConfig({
             { label: "Products", collapsed: true, autogenerate: { directory: "merchant/products" } },
             { label: "Orders", collapsed: true, autogenerate: { directory: "merchant/orders" } },
             { label: "WhatsApp AI", collapsed: true, autogenerate: { directory: "merchant/whatsapp-ai" } },
+            { label: "Bulk Messaging", collapsed: true, autogenerate: { directory: "merchant/bulk-messaging" } },
             { label: "Website and apps", collapsed: true, autogenerate: { directory: "merchant/website" } },
             { label: "Money", collapsed: true, autogenerate: { directory: "merchant/money" } },
             { label: "Team", collapsed: true, autogenerate: { directory: "merchant/team" } },

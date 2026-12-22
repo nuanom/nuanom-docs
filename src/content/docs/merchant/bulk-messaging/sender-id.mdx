@@ -1,0 +1,60 @@
+---
+title: Set up your sender ID
+description: Choose the name your customers see as the sender of your texts, instead of a phone number, and get it approved.
+sidebar:
+  order: 2
+---
+
+import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
+import AppBadge from '~/components/AppBadge.astro';
+import PlanBadge from '~/components/PlanBadge.astro';
+import UiPath from '~/components/UiPath.astro';
+import BeforeYouBegin from '~/components/BeforeYouBegin.astro';
+import Screenshot from '~/components/Screenshot.astro';
+import shot_sender_id_1_set_up from '~/assets/merchant/sender-id/1-set-up.webp';
+import shot_sender_id_2_submit from '~/assets/merchant/sender-id/2-submit.webp';
+
+<AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
+
+Your **sender ID** is the name your customers see as the sender of your texts, for example **GadgetsShop**, instead of a phone number. You set it up once. The mobile networks approve it before texts can go out from it.
+
+<BeforeYouBegin>
+- You need to be the shop owner.
+- A name for your shop of 3 to 11 letters and numbers, with no spaces: your business name, your shop's web address, or something close to it. For example **GadgetsShop** for Gadgets Shop, or **BHDGh** for Best Hair Deals Gh.
+</BeforeYouBegin>
+
+<Steps>
+
+1. Go to <UiPath path="Business › Bulk Messaging" />. On [merchant.nuanom.com](https://merchant.nuanom.com), click **Bulk Messaging** in the menu.
+
+2. Next to **Set up your sender ID**, tap **Set up**.
+
+   <Screenshot src={shot_sender_id_1_set_up} alt="Bulk Messaging screen with Set up your sender ID (Your name instead of a phone number on texts.) and Set up circled" />
+
+3. Enter your sender ID. It starts with one made from your shop's name. The preview shows how it looks on your customers' phones. Tap **Submit**.
+
+   <Screenshot src={shot_sender_id_2_submit} alt="Sender ID screen with GadgetsShop entered (11/11), the preview of how it shows on customers' phones, the three notes on the brand check and approval, and Submit circled" />
+
+</Steps>
+
+Nuanom checks straight away that the name is your own brand. Then the mobile networks approve it, which usually takes a few days. You'll see **waiting for approval**, and you can write campaigns meanwhile. You get a notification when it's approved, and the screen shows **Texts come from** your sender ID.
+
+<Aside type="caution">
+A sender ID can't be another business's or organisation's name, such as a bank, a mobile network or a brand you don't own, or a plain word any shop could use, such as **Sales** or **Deals**. If you see "Sender ID does not match your brand, contact Nuanom support." and the name is your brand, contact Nuanom support and we'll check it for you.
+</Aside>
+
+## What happens next
+
+- **Your customers**: every text from your shop comes from your sender ID, including order updates.
+- **If it isn't approved**: you'll see that it wasn't approved. Contact Nuanom support and we'll sort it out, or tap **Try another**. If the networks approve it later, it shows as approved on its own.
+
+## Change your sender ID
+
+Tap **Change** and enter the new one. Your texts keep coming from the old one until the new one is approved. If you change back to the one you're using, it's approved straight away.
+
+## Next
+
+<CardGrid>
+	<LinkCard title="Send a message to your customers" href="/merchant/bulk-messaging/send-a-message/" />
+	<LinkCard title="Bulk Messaging" href="/merchant/bulk-messaging/" />
+</CardGrid>
