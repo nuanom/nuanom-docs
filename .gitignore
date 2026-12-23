@@ -19,3 +19,7 @@ pnpm-debug.log*
 
 # macOS-specific files
 .DS_Store
+.venv/
+
+# Playwright sign-in for website screenshots
+screenshots/scripts/profile/

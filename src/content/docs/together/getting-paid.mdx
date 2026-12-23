@@ -14,7 +14,7 @@ import shot_together_getting_paid_1_balances from '~/assets/together/getting-pai
 
 <AppBadge app="merchant" /> <AppBadge app="website" /> <PlanBadge from="free" />
 
-When customers pay through Nuanom (on your website, your app, the WhatsApp AI, or a Mobile Money prompt from POS), Nuanom collects the money for you. It goes to your shop's balance, and you withdraw it when you like.
+When customers pay through Nuanom (on your website, your app, the WhatsApp AI, a payment link you send when you create an order, or a Mobile Money prompt from POS), Nuanom collects the money for you. It goes to your shop's balance, and you withdraw it when you like.
 
 {/* diagram: money flow — customer pays (Mobile Money / card) → Nuanom fee taken → PENDING balance → daily settlement each morning (payments over a day old) → AVAILABLE balance → Withdraw → Mobile Money (GH₵ 2 fee) or bank (GH₵ 10 fee) */}
 
@@ -24,7 +24,7 @@ When customers pay through Nuanom (on your website, your app, the WhatsApp AI, o
    Yaw pays GH₵ 500 for an order with Mobile Money or a card. Payment always comes before delivery.
 
 2. **Nuanom takes its fee.**
-   The fee depends on how the customer paid. Paid by Mobile Money, it's 2% (at most GH₵ 30 on the free trial, Starter and Basic, GH₵ 20 on Pro and Pro+), so GH₵ 490 goes to your balance. Paid by card on your website or app, it's 2.99%, so GH₵ 485.05. See [Understand fees](/merchant/money/fees/) for every rate. To pass the fee on to customers instead, turn on <UiPath path="Business › Settings › Charge Customer Commission" />.
+   The fee depends on how the customer paid. Paid by Mobile Money, it's 2% (at most GH₵ 30 on the free trial, Starter and Basic, GH₵ 20 on Pro and Pro+), so GH₵ 490 goes to your balance. Paid by card on your website or app, it's 2.99%, so GH₵ 485.05. See [Understand fees](/merchant/money/fees/) for every rate. To cover the fee, raise your prices slightly rather than adding it at checkout (see [Pass payment fees on to customers](/merchant/money/fees/#pass-payment-fees-on-to-customers)).
 
 3. **The money is Pending.**
    It shows under **PENDING** in <UiPath path="Business › Account" />: money from orders that moves to Available when it settles.

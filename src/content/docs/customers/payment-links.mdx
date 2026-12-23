@@ -1,19 +1,16 @@
 ---
 title: Pay with a payment link
-description: Pay for an order the shop's WhatsApp AI Assistant created for you, using the link it sent in your chat.
+description: Pay for an order a shop created for you, using the link it sent you by text, email or in your WhatsApp chat.
 sidebar:
   order: 5
 ---
 
 import { Steps, Aside, LinkCard, CardGrid } from '@astrojs/starlight/components';
-import PlanBadge from '~/components/PlanBadge.astro';
 import Screenshot from '~/components/Screenshot.astro';
 import shot_customers_checkout_4_pay_now from '~/assets/customers/checkout/4-pay-now.webp';
 import shot_customers_checkout_5_pay_mobile_money from '~/assets/customers/checkout/5-pay-mobile-money.webp';
 
-**For shop owners:** when your WhatsApp AI Assistant creates an order for a customer, it sends them a payment link. This is what they see.
-
-<PlanBadge from="basic" />
+**For shop owners:** a payment link is what the customer gets when you create an order with **Link (Mobile Money & Card)** (see [Create an order](/merchant/orders/create-an-order/)), or when your WhatsApp AI Assistant (Basic and above) creates an order in a chat. This is what they see.
 
 A payment link is a link to your order on the shop's website. You open it and pay. You don't need to log in or have an app.
 
@@ -53,7 +50,7 @@ Something wrong on the order, like the wrong product or price? Don't pay. Tell t
 You get a text message saying **Thanks for ordering from** the shop. The shop owner gets a **New order** notification in the Merchant app, and the order moves on like any online order. You can then track it and get your receipt.
 
 <Aside type="note">
-Orders a shop makes for you in the shop (in the Merchant app or POS) don't use a payment link: you pay there, by a Mobile Money prompt on your phone or directly (cash, for example). You get a text message with a link to your receipt.
+When a shop makes an order for you in the Merchant app or POS, it can send you a payment link like this one (you get it by text or email), send a Mobile Money prompt straight to your phone, or take the payment directly (cash, for example). You get a text message with a link to your receipt.
 </Aside>
 
 ## Next
