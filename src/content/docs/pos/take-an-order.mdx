@@ -18,13 +18,13 @@ import shot_pos_take_an_order_5_create from '~/assets/pos/take-an-order/5-create
 
 <AppBadge app="pos" /> <PlanBadge from="free" />
 
-Create an order for a customer in the shop or on the phone. Either send a Mobile Money payment prompt to their phone (MTN MoMo, Telecel Cash or AT Money), or record it as **Direct** when they've already paid you (cash or Mobile Money to the shop) and send a receipt.
+Create an order for a customer in the shop or on the phone. Send a Mobile Money payment prompt to their phone (MTN MoMo, Telecel Cash or AT Money), send them a payment link to pay by Mobile Money or card, or record it as **Direct** when they've already paid you (cash or Mobile Money to the shop) and send a receipt.
 
 <BeforeYouBegin>
 - Any POS device can take orders. No role is needed.
 - The shop's plan must be active. If it has ended, you see **Subscription Required**: ask the owner to renew.
 - For a Mobile Money prompt: the customer's Mobile Money number and network, and their phone with them.
-- For Direct: the customer's name and mobile number (or email), for example **Ama Mensah, 0241234567**.
+- For a payment link or Direct: the customer's name and mobile number (or email), for example **Ama Mensah, 0241234567**.
 </BeforeYouBegin>
 
 ## Create the order
@@ -58,11 +58,16 @@ Create an order for a customer in the shop or on the phone. Either send a Mobile
 5. To give a discount, tap **No discount applied** under **Discount (optional)** and enter the amount in **Reduce by (GHS)**.
 6. Under **Payment**, choose how the customer pays:
    - **MTN MoMo**, **Telecel Cash** or **AT Money**: Nuanom sends a payment prompt to the customer's phone. The customer pays the **TOTAL** plus the Mobile Money transaction fee (about 2%, or 2.5% on Telecel Cash): see [Understand fees](/merchant/money/fees/#mobile-money-transaction-fee).
+   - **Link (Mobile Money & Card)**: Nuanom sends the customer a link to the order by SMS (or email), and they pay on it by Mobile Money or card.
    - **Direct**: the customer has already paid you. Nuanom records it and sends a receipt.
 
-   <Screenshot src={shot_pos_take_an_order_4_payment} alt="Create Order scrolled down, with the Payment pills (Direct, MTN MoMo, Telecel Cash), MTN MoMo selected and circled (6), TOTAL: GHS 700 and the Mobile Money Number 0241234567" />
+   **MTN MoMo** is chosen when the screen opens.
+
+   <Screenshot src={shot_pos_take_an_order_4_payment} alt="Create Order scrolled down, with the Payment pills (MTN MoMo selected, Telecel Cash, AT Money, Link (Mobile Money & Card), Direct) circled (6), TOTAL: GHS 700 and the Mobile Money Number 0241234567" />
 
 7. For a Mobile Money prompt, enter the **Mobile Money Number** and tap **Send Payment Prompt**. Check the number, network, **Transaction fee** and **Customer pays about**, then tap **Create & Send Payment Prompt**. The order opens, waiting for the customer.
+
+   For a payment link, enter the **Customer Mobile/Email** and **Customer Name**, then tap **Create & Send Payment Link**. You see **Payment link sent**, and the order opens.
 
    For Direct, enter the **Customer Mobile/Email** and **Customer Name** (filled in for you when the shop knows the customer), then tap **Create & Send Receipt**. You see **Order created**.
 
@@ -79,6 +84,7 @@ Only choose **Direct** when you have the money in hand. It counts towards your [
 ## What happens next
 
 - **Mobile Money prompt**: the order shows **Waiting for the customer to approve…** while the customer approves the prompt with their Mobile Money PIN. Once they pay, the order is confirmed by itself with the name registered on the number, and moves to **In-Store** (no delivery) or **To Deliver** (with delivery), whatever your device's roles: no approval is needed. If they don't approve it, the order shows why; tap **Trigger Mobile Money Payment** to send another. An order that isn't paid is canceled after about 3 hours.
+- **Payment link**: the customer gets the order's link by text (or email) and pays on it by Mobile Money or card (see [Pay with a payment link](/customers/payment-links/)). The order is **UNPAID** and shows **Waiting for the customer to pay with the order's link** until they pay; one that isn't paid is canceled after about 3 hours. Keep it open: it shows **Payment received** and updates by itself as soon as they do, then moves to **In-Store** or **To Deliver**, with no approval needed. To show the link again, tap **View QR Code** for the customer to scan, or **Copy Order Link** to send it yourself.
 - **Direct**: if your device has the **Orders Manager** role, the order goes straight to **In-Store** or **To Deliver**. If not, it waits in **Orders › POS** as NEEDS-APPROVAL until the owner or an Orders Manager approves it. See [Approve orders from POS](/merchant/orders/approve-pos-orders/).
 - The owner gets a notification for each new paid order, with your device's name.
 - The customer gets a link to their receipt when the order is finished (delivered or completed). A receipt also shows on the order as **View Receipt**.
